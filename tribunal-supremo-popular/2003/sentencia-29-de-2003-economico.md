@@ -1,0 +1,41 @@
+---
+court: "Tribunal Supremo Popular"
+date: 2003-05-20
+number: "Sentencia No. 29"
+url: "https://web.archive.org/web/20160430085406/http://www.tsp.cu/sites/default/files/divulga_cendij/2003_Boletin_0.pdf"
+source: "Boletín del Tribunal Supremo Popular 2003 (copia del Internet Archive de http://www.tsp.cu/sites/default/files/divulga_cendij/2003_Boletin_0.pdf)"
+original_url: "http://www.tsp.cu/sites/default/files/divulga_cendij/2003_Boletin_0.pdf"
+sala: "Sala de lo Económico"
+materia: "Materia Laboral"
+topic: "Interpretación del contrato"
+---
+
+# Sentencia No. 29, de 20 de mayo de 2003, Sala de lo Económico
+
+**Interpretación del contrato**
+
+Toda interpretación de un acto o contrato debe basarse en la lógica y racionalidad que le es inherente; de manera que no se aprecian errores de interpretación en la decisión tomada.
+
+VISTO: por la Sala de lo Económico del Tribunal Supremo Popular el escrito de Revisión presentado por el Licenciado SPMC, a nombre y en representación del productor GMÁ de la Cooperativa de Créditos y Servicios «RM», en relación con la Sentencia número dos de tres de enero del dos mil dos, dictada por la Sala de lo Económico del Tribunal Provincial Popular de Granma, recaída sobre el expediente número trescientos noventa y siete del dos mil uno, siendo la otra parte la Empresa de Acopio y Beneficio del Tabaco Granma.
+
+RESULTANDO: Que la Sentencia objeto de impugnación por la promovente declaró con lugar en parte la demanda interpuesta por la misma en su condición de demandante en el proceso original ante el Tribunal de instancia, apreciando la validez del daño producido a dicha actora como productor por el descuento del cinco por ciento deducido a la entrega del producto, al no haber sido refrendado dicho descuento por la voluntad de las partes, contradiciendo además lo pactado en el contrato al respecto y desestimándose lo relacionado con la divisa por responder a un sistema de estimulación que no forma parte del contrato, así como tampoco acoge las pretensiones en cuanto a la entrega de los envases, al no considerarla legitimada en el sentido en que les interesa.
+
+RESULTANDO: Que en su escrito de revisión, la promovente se fundó en lo dispuesto en el artículo ciento once inciso c) al considerar que ha existido en el caso apreciación inadecuada de elementos de hecho y de derecho, alegando que la Sala de instancia actuó desacertadamente en relación a no acceder a la sanción pecuniaria al no estar fijada la fecha para la entrega de las cajas, lo que es de inferir en el momento en que eran necesarias acorde al instructivo técnico, siendo reclamados en tiempo y forma y confundiendo la cláusula tres punto dos del contrato; señalando que la demandada en el acto de comparecencia de una interpretación distinta a la que siempre ha dado a estas cláusulas del contrato, llamando a observar las contestaciones a las reclamaciones y documentos que admiten por su parte la demora en la entrega de las cajas.
+
+RESULTANDO: Que asimismo la promovente precisa que si bien en relación con el descuento del cinco por ciento del peso del tabaco, la Sala restituyó la legalidad al devolver al productor lo suyo en moneda nacional, no actuó correctamente en relación a la divisa ya que no ordenó su reposición.
+
+RESULTANDO: Que admitida la solicitud de revisión, se le dio traslado a la otra parte, la cual en su escrito de contestación alegó que la Sala obró con arreglo a derecho, pues el asunto de la supuesta entrega tardía de las cajas se pactó mediante el Decreto número ciento siete, al ser un insumo a servir a cada productor, por lo que se infiere la prescripción en cuanto a la reclamación comercial que el presunto afectado a su consideración debió realizar y no como plantea a la luz del Decreto número ochenta, pues mediante esta legislación sólo se realiza el acto de compra del producto agropecuario pactado –tabaco– y que por demás por sus características, cumpliéndose las instrucciones técnicas no hay riesgo a que se pierda, ya que en el pilón pierde peso pero aumenta la calidad y el pago se hace en correspondencia a la misma; significando que las cajas como un medio de difícil obtención se entregan por lo regular cuarenta y ocho horas antes a la recogida del producto; pero puede, existiendo el principio de colaboración entre ambas partes buscar medios alternativos para el traslado hacia la escogida que es donde se beneficia y en realidad el productor sabe en el momento oportuno el rendimiento de su vega, el precio antes calculado es un estimado que no siempre resulta igual pues en la referida escogida se aprecia o no la disciplina técnica de cultivo que el mismo hubo de cumplir durante la campaña; interesando como prueba documental el Informe y acuerdos que resultaron de la reunión de la Comisión Nacional de Tabaco Tapado que se encuentra adjunto en un expediente del trescientos noventa y tres al cuatrocientos cuarenta, todos del dos mil uno, en posesión de esta instancia, objeto también de revisión.
+
+LA SALA DE LO ECONÓMICO DEL TRIBUNAL SUPREMO POPULAR RESOLVIÓ:
+
+CONSIDERANDO: Que es de señalar que la calificación jurídica que las partes hagan de un acto o contrato no vincula al Tribunal, pues no se trata de premisas obligadas de hecho, sino de un problema doctrinal, de interpretación, de competencia privativa del juzgador.
+
+CONSIDERANDO: Que en tal sentido, toda interpretación de una norma, acto o pacto entre las partes ha de atenerse a la lógica y racionalidad que le es inherente; de manera que no es dable apreciar error de interpretación de la cláusula tres punto dos del contrato, pues de lo que se trata no es de determinar la extemporaneidad o no de la reclamación establecida por demora en la entrega de las cajas –envases– sino de la pertinencia o no de la sanción pecuniaria por dicho concepto.
+
+CONSIDERANDO: Que a juicio de este Tribunal la sanción pecuniaria está razonablemente excluida y adecuadamente fundamentada, sin que exista ningún elemento que denote error de apreciación al respecto, máxime cuando no consta como probada afectación patrimonial por la presunta demora en la entrega de las cajas que justifiquen su aplicación.
+
+CONSIDERANDO: Que en cuanto a las normas sustantivas de aplicación sostenidas por la contraparte, le asiste razón a la misma, en cuanto a la pertinencia del Decreto número ciento siete de treinta de septiembre de mil novecientos ochenta y dos, «Reglamento de las Condiciones Especiales del Contrato de Compraventa de Insumos y otros Bienes para el Sector Campesino» en relación a la reclamación para exigir por el incumplimiento en la entrega –con demora– de las cajas; sin perjuicio de la procedencia del Decreto número ochenta de mil novecientos ochenta y uno, «Reglamento de las Condiciones Generales del Contrato de Compraventa Especial de Productos Agropecuarios» en las relaciones jurídico-económicas de compraventa entre ambos sujetos.
+
+CONSIDERANDO: Que en cuanto al pago de la divisa que se interesa, ello corresponde –tal y como se valoró– a un mecanismo de estimulación, conforme a lo expuesto por la propia promovente y por ende, careciendo del carácter de contraprestación no puede ser deducido en este proceso.
+
+CONSIDERANDO: Que, examinados los elementos aportados por las partes en el proceso original, y constatada la valoración de las mismas efectuada por el Tribunal de instancia, no es posible fallar de forma diferente a la contenida en la Sentencia objeto de impugnación. CONSIDERANDO: Que, conforme consta de los fundamentos contenidos en los considerandos precedentes, en propiedad no se ha configurado ninguna de las causales de revisión a que se contrae el artículo ciento once del Decreto número ochenta y nueve de mil novecientos ochenta y uno, «Reglas de Procedimiento del Arbitraje Estatal», no tipificándose por tanto apreciación inadecuada de elementos de hecho, ni de derecho, que permitan acoger la revisión interesada por la promovente. FALLAMOS: Declarar Sin Lugar la solicitud de revisión interpuesta por la Cooperativa de Créditos y Servicios «RM» contra la Sentencia número dos de tres de enero del dos mil dos, dictada por la Sala de lo Económico del Tribunal Provincial Popular de Granma, la cual se ratifica en todas sus partes, en mérito a los fundamentos expuestos en el cuerpo de esta Resolución. Sin imposición de costas.
