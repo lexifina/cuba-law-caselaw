@@ -1,0 +1,54 @@
+---
+court: "Tribunal Supremo Popular"
+date: 2005-02-10
+number: "Sentencia No. 15"
+url: "https://web.archive.org/web/20160430090447/http://www.tsp.cu/sites/default/files/divulga_cendij/2005_Boletin_0.pdf"
+source: "Boletín del Tribunal Supremo Popular 2005 (copia del Internet Archive de http://www.tsp.cu/sites/default/files/divulga_cendij/2005_Boletin_0.pdf)"
+original_url: "http://www.tsp.cu/sites/default/files/divulga_cendij/2005_Boletin_0.pdf"
+sala: "Sala de lo Laboral"
+materia: "Materia Laboral"
+topic: "Idoneidad"
+ponente: "Nancy Morales González"
+---
+
+# Sentencia No. 15, de 10 de febrero de 2005, Sala de lo Laboral
+
+**Idoneidad**
+
+El trabajador no ha perdido las condiciones o requisitos que lo hacen idóneo o apto para el desempeño de su labor, y tampoco ha incurrido en conducta impropia o constitutiva de delito que afecte la actitud ética que debe mantener en la entidad.
+
+VISTO: por la Sala de lo Laboral del Tribunal Supremo Popular el Expediente número trescientos ocho de dos mil cuatro formado para conocer del Procedimiento de Revisión promovido por NRD, trabajador de la UB de A y SC, sita en G, C y vecino de Carretera G, provincia C, representado por el Lic. RLAP, contra la sentencia firme número ochenta y seis de fecha diecinueve de agosto de dos mil tres, dictada por el Tribunal Municipal Popular de C, en el expediente número noventa y ocho de dos mil tres, resolutoria de la demanda presentada por el referido trabajador, contra la resolución número uno de fecha dieciocho de julio de dos mil tres, dictada por el Órgano de Justicia Laboral de Base de dicho centro, en el proceso radicado en el número uno de dos mil tres, el que tiene por objeto la reposición inmediata del trabajador a su ocupación de Custodio en la entidad.
+
+RESULTANDO: que en la sentencia combatida se dictó el siguiente fallo: “Que debemos declarar y declaramos SIN LUGAR la demanda establecida por el trabajador NRD y en consecuencia se confirma la Resolución número uno de dos mil tres, del Órgano de Justicia Laboral de Base que dispuso su Separación Definitiva del centro por falta de idoneidad y sin imposición de costas procesales.” RESULTANDO: que el promovente formuló solicitud de revisión razonada en la forma que mejor convino a sus derechos que según sostiene le asisten y protegen.
+
+RESULTANDO: que admitida la solicitud que nos ocupa, se dispuso por la Sala la prueba documental consistente en que las organizaciones políticas y de masas del centro emitan sus opiniones sobre el hecho imputado al trabajador; se le confirió traslado al Fiscal quien lo evacuó en su oportunidad y comunicada la admisión a quien fue contraparte del solicitante en el proceso antecedente, no mostró oposición y sin que se celebrara vista por no haberse solicitado ni estimarse necesario disponerla de oficio, se declaró el proceso concluso para sentencia.
+
+LA SALA DE LO LABORAL DEL TRIBUNAL SUPREMO POPULAR RESOLVIÓ:
+
+CONSIDERANDO: que teniendo en cuenta que los hechos que son inculpados al trabajador NRD por la administración, son los de cometer un hurto en su vecindad, imponiéndose una multa administrativa por la Policía Nacional Revolucionaria equivalente a doscientos pesos, dada la escasa peligrosidad social, tanto por las condiciones personales del infractor como por las características y consecuencia del hecho, acontecimientos que sirvieron de argumentos a la administración para solicitar a la Comisión, creada al amparo de la Resolución número dieciocho dictada el nueve de noviembre de mil novecientos noventa por el entonces Comité Estatal de Trabajo y Seguridad Social, hoy Ministerio de Trabajo y Seguridad Social, la falta de idoneidad del trabajador para continuar ejerciendo la plaza que ocupa de Custodio del Cuerpo de Vigilancia de la entidad, hecho este que en realidad fue perpetrado por uno de sus hijos, el cual se apropió indebidamente de una gallina, cuya propietaria reside en una vivienda colindante al domicilio del peticionario, acción ilegítima que nunca fue de conocimiento del trabajador, hasta la denuncia efectuada por la perjudicada, que sin medir las consecuencias y trascendencia de su actuar el peticionario decidió asumir la responsabilidad del suceso narrado, como se ha demostrado en las actuaciones que constan en los antecedentes de este proceso de revisión.
+
+CONSIDERANDO: que por lo expresado en considerando precedente y observándose, que si bien es cierto, la Comisión que conoció de la solicitud de la administración de la falta de idoneidad del trabajador NRD, no hubo de incurrir en violaciones en procedimiento instituido en la aludida Resolución número dieciocho, no es menos cierto, que el análisis efectuado por dicha Comisión, se puede reputar de improcedente, arbitrario e inexacto, como manifiestamente incongruente y contradictorio con los resultados obtenidos, ya que en el caso que nos ocupa el trabajador NRD, no ha perdido las condiciones o requisitos que lo hacen idóneo o apto para el desempeño de su labor, toda vez que, con toda certeza, el postulante no ha incurrido en ninguna conducta impropia o constitutiva de delito que afecte la actitud ética que debe mantener un trabajador de la entidad, que todo lo contrario de lo que afirma la precitada administración, el demandante tiene un elevado prestigio social y político, como se acredita en las pruebas que constan en los antecedentes de este proceso de revisión y las unidas al expediente de esta Sala, perteneciendo el trabajador al Partido Comunista de Cuba y por lo tanto, es incuestionable que goza de buen concepto público, además que posee la calificación necesaria, pericia, destreza o habilidades para la realización de su trabajo, por lo que sin dudas, la decisión de la mentada Comisión fue desacertada, como lo resuelto por los órganos de justicia que tramitaron y resolvieron la reclamación del postulante y contrapuesto con lo normado en derecho, teniendo en cuenta además, que el mencionado RD, fue impedido de realizar su contenido de trabajo de la plaza que ocupa y recibir su remuneración, de acuerdo con la calidad y cantidad del trabajo ejecutado o del rendimiento del tiempo laborado, conforme a lo establecido en el artículo ciento dos de la Ley cuarenta y nueve, Código de Trabajo, del veintiocho de diciembre de mil novecientos ochenta y cuatro, todo ello causado por el resultado infundado al que arribó la referida Comisión, siendo así, resulta factible disponer la reubicación del trabajador en su puesto y centro de trabajo, como el abono de los salarios dejados de percibir, son razones que nos conducen a fallar como a continuación se dirá.
+
+FALLAMOS: HABER LUGAR a la solicitud de Procedimiento de Revisión formuladas por el trabajador NRD, representado por el Lic. RLAP. SE ANULA la sentencia combatida, debiéndose dictar otra para resolver lo que proceda en cuanto al fondo del asunto con advertencia a las partes de que contra lo resuelto no cabe la interposición de recurso alguno, conforme a lo prevenido en el artículo setecientos treinta y ocho de la Ley de Procedimiento Civil, Administrativo y Laboral. Sin imposición de costas.
+
+SEGUNDA SENTENCIA VISTA: por la Sala de lo Laboral del Tribunal Supremo Popular la demanda laboral establecida por el trabajador NRD, representado por el Lic. RLAP, de las generales que constan en el encabezamiento contra la Resolución número uno de fecha dieciocho de julio de dos mil tres dictada por el Órgano de Justicia Laboral en el proceso común radicado en el número uno de dos mil tres, al objeto de que se ordene la reposición inmediata del trabajador a su ocupación de custodio en la entidad.
+
+RESULTANDO: que al no acogerse por el Tribunal de instancia la demanda se dispuso: la Separación Definitiva del centro por falta de idoneidad.
+
+SE DAN por reproducidos, en lo pertinente, los Resultandos y Considerandos de la sentencia de revisión.
+
+FALLAMOS: HABER LUGAR la demanda establecida por el trabajador NRD, representado por el Lic. RLAP, se revoca la Resolución dictada por el Órgano de Justicia Laboral de Base y en su lugar se dispone la reubicación del trabajador en su puesto y centro de trabajo, así como el pago de los salarios dejados de percibir. Sin imposición de costas.
+
+Presidente: A. Raudilio Martín Sánchez. Jueces: Pablo Hinojosa Bermúdez (Ponente) y Félix Ramírez Grau Pierre.
+
+Auto No. 51, de 14 de febrero de 2005 IDONEIDAD El procedimiento de falta de idoneidad demostrada se aplica, según sus normas, cuando la administración considera la falta de aptitud de un trabajador ante el cumplimiento de las funciones del puesto de trabajo que desempeña.
+
+VISTO: por la Sala de lo Laboral del Tribunal Supremo Popular el procedimiento de revisión radicado en el número ochocientos seis del año dos mil cuatro, promovido por LRB, de las generales que constan en los autos del proceso, en su carácter de trabajadora de la U DE P, perteneciente a la CORPORACIÓN C, quien alegó lo que mejor convino a sus derechos.
+
+RESULTANDO: que a reserva de resolver oportunamente lo que procediera, se acordó solicitar las actuaciones del Tribunal correspondiente.
+
+CONSIDERANDO: que del examen de este expediente y sus antecedentes no se aprecia que la sentencia impugnada se resienta de improcedencia, ilegalidad, arbitrariedad o injusticia notoria, causas que para la admisión de la solicitud que nos ocupa, franquea el artículo setecientos treinta y cuatro de la Ley de Procedimiento Civil, Administrativo y Laboral, habida cuenta que revisado el proceso seguido para resolver el asunto cuestionado se concluye que, si bien es cierto que esta Sala se ha pronunciado en reiteradas ocasiones en cuanto al erróneo actuar administrativo de aplicar el procedimiento establecido para la idoneidad al empleo de los trabajadores en casos derivados de una violación de la disciplina del trabajo, no lo es menos que así hemos resuelto cuando se ha demostrado un hecho concreto de indisciplina cometido por un trabajador, lo que no acontece en el caso en cuestión, pues el procedimiento de idoneidad demostrado se aplica, según sus normas, cuando la administración considera la falta de ineptitud de un trabajador ante el cumplimiento de las funciones del puesto de trabajo que desempeña, tal y como ocurrió en el asunto que se ventila y como bien se expuso en la sentencia sindicada, al señalársele en ocasiones reiteradas errores en caja, sobrantes y faltantes, no cometidas intencionalmente sino por no tener la capacidad necesaria para la actividad que cumple de Cajera Dependiente, y siendo así, no aportando prueba ante esta Sala que evidencie incumplimiento alguno de las normas del procedimiento establecidas para resolver sobre la idoneidad, no existen razones para que su pretensión pueda prosperar.
+
+SE DECLARA INADMISIBLE LA REVISIÓN SOLICITADA.
+
+Presidente: A. Raudilio Martín Sánchez. Jueces: Nancy Morales González (Ponente) y Mercedes Sosa Enríquez.
