@@ -1,0 +1,14 @@
+---
+court: "Tribunal Supremo Popular, Consejo de Gobierno"
+date: 2003-03-28
+number: "Instrucción No. 172"
+url: "https://web.archive.org/web/20160430085406/http://www.tsp.cu/sites/default/files/divulga_cendij/2003_Boletin_0.pdf"
+source: "Boletín del Tribunal Supremo Popular 2003 (copia del Internet Archive de http://www.tsp.cu/sites/default/files/divulga_cendij/2003_Boletin_0.pdf)"
+original_url: "http://www.tsp.cu/sites/default/files/divulga_cendij/2003_Boletin_0.pdf"
+---
+
+# Instrucción No. 172 del Consejo de Gobierno del Tribunal Supremo Popular
+
+< Uniforma la realización de diligencias previas en procesos ejecutivos. Licenciada Caridad M. Fernández González, Secretaria del Tribunal Supremo Popular. CERTIFICO: que el Consejo de Gobierno del Tribunal Supremo Popular, en sesión ordinaria celebrada el día 28 de marzo de 2003, aprobó la Instrucción que es del tenor siguiente: POR CUANTO: La Ley de Procedimiento Civil, Administrativo y Laboral, de 19 de agosto de 1977, al establecer la realización de diligencias previas para preparar la acción ejecutiva, en los supuestos a que se contrae su artículo 486, incisos 2), 3) y 5), no alcanzó a regular la forma y oportunidad en que la parte ejecutante debía solicitar dicha actuación judicial. POR CUANTO: Por otra parte, el propio texto legal no estableció plazo alguno para, una vez practicadas las diligencias previas y preparada la acción ejecutiva, se presentara, en su caso, la correspondiente demanda ante el propio órgano jurisdiccional. POR CUANTO: La anterior situación ha dado lugar a una falta de uniformidad en la realización de las diligencias previas por las Salas de lo Económico de los Tribunales Provinciales Populares, llamadas a conocer de los procesos ejecutivos de conformidad con lo dispuesto en el artículo 1 apartado quinto del Decreto Ley No. 223 de 15 de agosto del 2001. POR CUANTO: Si bien las diligencias previas constituyen en rigor un requisito para el perfeccionamiento del título en cuestión, no por ello debe entenderse desligada de la presentación misma de la demanda, siendo su único cometido y resultado posible el de preparar la acción ejecutiva en que se hace soportar la misma. POR CUANTO: Al no establecer la Ley de Procedimiento Civil, Administrativo y Laboral la oportunidad para solicitar y practicar las diligencias previas, su realización debe tener lugar, como regla, de manera independiente y anterior al proceso ejecutivo cuya acción se pretende preparar, sin que su realización de-ba dar paso inmediato u obligado, al correspondiente proceso ejecutivo, cuya iniciación debe quedar expedita a la parte actora en cualquier momento posterior.
+
+POR TANTO: En uso de las facultades que le están conferidas a tenor de lo preceptuado en el artículo l9, apartado 1, inciso ch) de la Ley No. 82, Ley de los Tribunales Populares de once de julio del l997, el Consejo de Gobierno del Tribunal Supremo Popular, aprueba la siguiente:
