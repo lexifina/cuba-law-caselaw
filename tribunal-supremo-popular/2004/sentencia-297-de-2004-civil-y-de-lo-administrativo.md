@@ -1,0 +1,30 @@
+---
+court: "Tribunal Supremo Popular"
+date: 2004-04-22
+number: "Sentencia No. 297"
+url: "https://web.archive.org/web/20160430085430/http://www.tsp.cu/sites/default/files/divulga_cendij/2004_Boletin_0.pdf"
+source: "Boletín del Tribunal Supremo Popular 2004 (copia del Internet Archive de http://www.tsp.cu/sites/default/files/divulga_cendij/2004_Boletin_0.pdf)"
+original_url: "http://www.tsp.cu/sites/default/files/divulga_cendij/2004_Boletin_0.pdf"
+sala: "Sala de lo Civil y de lo Administrativo"
+topic: "Conflicto jurisdiccional"
+---
+
+# Sentencia No. 297, de 22 de abril de 2004, Sala de lo Civil y de lo Administrativo
+
+**Conflicto jurisdiccional**
+
+El recurso en el presente caso no puede prosperar, pues el artículo 1 del Decreto-Ley 223 preceptúa que son las Salas de lo Económico de los Tribunales Provinciales las que conocen en única instancia las demandas que se promuevan contra las personas a que se refiere dicho precepto, sobre procesos ejecutivos en relación con títulos de crédito que generan ejecución.
+
+VISTO: por la Sala de lo Civil y de lo Administrativo del Tribunal Supremo Popular el recurso de casación en Materia Civil interpuesto por IQC, representado y dirigido por la letrada Lic. AARF, contra el auto número once de fecha veinticuatro de febrero de dos mil cuatro, dictada por la Sala Primera de lo Civil y de lo Administrativo del Tribunal Provincial Popular de Ciudad de La Habana, en el Proceso Ejecutivo promovido por IQC representado y dirigido por la letrada Lic. AA de la RF en solicitud de una diligencia preparatoria de la acción ejecutiva.
+
+RESULTANDO: Que la referida Sala Primera de lo Civil y de lo Administrativo del Tribunal Provincial Popular de Ciudad de La Habana dictó el auto recurrido, que en su parte dispositiva dice: LA SALA ACUERDA: Rechazar la presente promoción hecha por IQC, por falta de competencia y en consecuencia, archívense las actuaciones.
+
+RESULTANDO: Que contra la expresada sentencia la parte recurrente estableció recurso de casación dentro del término legal, elevándose a esta Sala la que admitió el recurso haciendo constar que la parte recurrente se personó en tiempo y forma.
+
+RESULTANDO: Que el recurso consta de un solo motivo, al amparo del inciso diez del artículo seiscientos treinta de la Ley de Procedimiento Civil, Administrativo y Laboral, acusando como infringidos el artículo seis apartado primero de la Ley de Trámites Civiles, el doscientos treinta y tres del Código Civil y el uno apartado cinco del Decreto-Ley doscientos veintitrés en el concepto de que: La Sala de instancia rechazó la promoción, amparándose que es la Sala de lo Económico del Tribunal Provincial la competente para conocer del asunto, siendo criterio de la parte recurrente que la Sala de lo Civil es la competente atendiendo a que las personas jurídicas son sujetos de derecho civil y contraen obligaciones con las personas naturales que se salen del marco del derecho económico, siendo el espíritu de la materia económica, que se materializa en el marco de las relaciones monetario-mercantiles y en la esfera del comercio de personas naturales o jurídicas a partir de contratos económicos en los que participen las personas que se relacionan, cuestión bien especificada en el Decreto-Ley mencionado y que es inexistente entre quien recurre y la Agencia mencionada, el artículo uno apartado primero del Decreto-Ley invocado define los sujetos de la relación económica entre los que está relacionada la entidad obligada pero no el recurrente que no es de las personas naturales autorizadas por la ley como sujetos de este derecho, razones que justifican el conocimiento de este asunto en la esfera de lo civil.
+
+RESULTANDO: Que al no haberse solicitado vista, se pasaron las actuaciones al ponente para dictar sentencia.
+
+LA SALA DE LO CIVIL Y DE LO ADMINISTRATIVO DEL TRIBUNAL SUPREMO POPULAR RESOLVIÓ:
+
+CONSIDERANDO: Que el inciso diez del artículo seiscientos treinta de la Ley de Procedimiento Civil, Administrativo y Laboral está referido al abuso por exceso o defecto en el ejercicio de la jurisdicción, conociendo el Tribunal de materia que no le sea propia o dejando de conocer cuando debió hacerlo, y en el caso, se aduce por la casacionista en el único motivo de su recurso, que el auto combatido contiene infracción del artículo seis apartado primero de la Ley de Trámites Civiles, el doscientos treinta y tres del Código Civil y el artículo uno apartado cinco del Decreto-Ley doscientos veintitrés de quince de agosto de dos mil uno, aduciendo en esencia que es la Sala de lo Civil y no la de lo Económico la competente para conocer del asunto presentado, y es lo cierto que siendo la intención del ahora recurrente el reconocimiento de un documento y confesión de una deuda como diligencia preparatoria de un proceso ejecutivo contra la Agencia de Corretaje de Tripulación GCA, es evidente que, con independencia de que la resolución que rechazó su admisión no es de las que contra las mismas se autoriza el recurso de casación conforme a la letra del artículo seiscientos veintinueve de la mencionada Ley Procesal Civil, lo que hacía originalmente inadmisible el recurso, a fin de dejar sentada la posición de esta Sala de casación en este tipo de asunto, con el objetivo de uniformar la aplicación del derecho, es conveniente señalar que comoquiera que el citado artículo uno apartado quinto del Decreto-Ley doscientos veintitrés preceptúa que las Salas de lo Económico de los Tribunales Provinciales conocen en única instancia las demandas que se promuevan contra las personas a que se refiere dicho precepto, sobre procesos ejecutivos en relación con títulos de créditos que generan ejecución, hay que concluir en buena hermenéutica jurídica que la acción preparatoria de un título incompleto -como es el caso-, encaminada contra una persona jurídica de las relacionadas en dicha norma es competencia de la Sala de lo Económico correspondiente y al estimarlo así la Sala de instancia resolvió de manera acertada, por lo que el motivo examinado debe ser desestimado y en consecuencia declarado sin lugar el recurso establecido.
