@@ -1,0 +1,40 @@
+---
+court: "Tribunal Supremo Popular"
+date: 2005-04-29
+number: "Sentencia No. 297"
+url: "https://web.archive.org/web/20160430090447/http://www.tsp.cu/sites/default/files/divulga_cendij/2005_Boletin_0.pdf"
+source: "Boletín del Tribunal Supremo Popular 2005 (copia del Internet Archive de http://www.tsp.cu/sites/default/files/divulga_cendij/2005_Boletin_0.pdf)"
+original_url: "http://www.tsp.cu/sites/default/files/divulga_cendij/2005_Boletin_0.pdf"
+sala: "Sala de lo Civil y de lo Administrativo"
+materia: "Materia Civil"
+topic: "Impugnación de testamento ológrafo"
+ponente: "Isabel Arredondo Suárez"
+---
+
+# Sentencia No. 297, de 29 de abril de 2005, Sala de lo Civil y de lo Administrativo
+
+**Impugnación de testamento ológrafo**
+
+El documento privado cuya adveración como testamento ológrafo se pretende no reúne los presupuestos para que surta efectos como tal, al no haber sido totalmente escrito por la causante.
+
+VISTO: por la Sala de lo Civil y de lo Administrativo del Tribunal Supremo Popular el recurso de casación en materia civil interpuesto por JJPG, de las generales que constan en las actuaciones, quien apoderó a CMGM, representado y dirigido por la letrada RLGC, contra la sentencia número veintitrés de fecha veintiocho de febrero de dos mil cinco, dictada por la Sala Primera de lo Civil y de lo Administrativo del Tribunal Provincial Popular de Ciudad de La Habana en el recurso de apelación número veinticuatro de dos mil cinco establecido por el ahora recurrente contra la sentencia dictada en el proceso promovido por BBAP contra el mismo sobre Impugnación a la Adveración de Testamento Ológrafo en el Tribunal Municipal Popular de Centro Habana que se radicó en el número quinientos ochenta de dos mil tres.
+
+RESULTANDO: que la referida Sala de lo Civil y de lo Administrativo del Tribunal Provincial Popular de Ciudad de La Habana dictó la sentencia recurrida que en su parte dispositiva dice: SIN LUGAR el recurso de apelación interpuesto por JJPG, contra la sentencia mil ciento veinticuatro, de veintisiete de octubre de dos mil cuatro, dictada por el Tribunal Municipal Popular de Centro Habana, la que se ratifica, con costas.
+
+RESULTANDO: que contra la expresada sentencia la parte recurrente estableció recurso de casación dentro del término legal, elevándose por el Tribunal ante esta Sala, previo emplazamiento de las partes, la que admitió el recurso, haciendo constar que el recurrente se personó en tiempo y forma, al igual que la no recurrente BBAP, representada por la letrada LMR.
+
+RESULTANDO: que el recurso consta de dos motivos, el original al amparo del inciso uno del artículo seiscientos treinta de la Ley de Procedimiento Civil, Administrativo y Laboral, acusando como infringido el artículo cuatrocientos noventa y uno en relación con el cuatrocientos ochenta y cinco, ambos del Código Civil, en el concepto de que: el Tribunal en su fallo, solamente ha tenido en cuenta el artículo cuatrocientos ochenta y cinco del Código Civil en cuanto a la forma de redactar el testamento ológrafo el que debe ser escrito por el puño y letra del propio testador, pero omitido la aplicación del artículo cuatrocientos noventa y uno del mismo cuerpo legal en cuanto que éste claramente expresa que si el testador por enfermedad o impedimento físico no puede suscribir el testamento por sí, LO HACE A SOLICITUD DE CUALQUIER TESTIGO DE OTORGAMIENTO O UNA TERCERA PERSONA en expresión de la causa que le impide al otorgante suscribirlo personalmente. En el testamento claramente la testadora que ya (por su edad y estado) no puede escribir como antes, solicita que su amiga conocida por NANÁ le escriba su última voluntad, la cual debe ser respetada cabalmente; el motivo adicional, al amparo del número nueve del referido artículo de la Ley de Procedimiento alegando infringido el artículo cuatrocientos noventa y uno del Código Civil en relación con el doscientos ochenta y siete, doscientos ochenta y ocho, doscientos noventa y seis, doscientos noventa y siete, trescientos uno, trescientos treinta y uno y trescientos treinta y cuatro, todos de la ley de trámites, en el sentido de que: el Tribunal no tiene en cuenta la edad de la señora y como con tales años, ya tiene caprichos y actuaciones que responden a su voluntad sean o no sean mejores, es lo que dice y desea y hay que darlas por hechas. Fue así que la causante envió a buscar a su amiga «NANÁ» y los testigos que obran estuvieron presentes en el acto en el que esta dictara o decidiera. Fue su última voluntad su último deseo el cual fue cumplido por las personas que la causante interesó que estuvieran presentes y obraran según su pedido o solicitud, voluntad que tanto el Tribunal Municipal como el Tribunal Provincial en la sentencia que casamos no reconocen como cierta y procedente.
+
+RESULTANDO: que habiéndose solicitado vista, se señaló fecha para su celebración la que se efectuó en la forma que aparece en el acta levantada al efecto.
+
+LA SALA DE LO CIVIL Y DE LO ADMINISTRATIVO DEL TRIBUNAL SUPREMO POPULAR RESOLVIÓ:
+
+CONSIDERANDO: que el motivo adicional del recurso, amparado en el apartado noveno del artículo seiscientos treinta de la Ley de Procedimiento Civil, Administrativo y Laboral no puede prosperar, porque las pruebas de peritos, de testigos y de documentos a que hace referencia el recurrente, han sido apreciadas de conformidad con sus específicos resultados, las que aportaron una situación de hecho que, sometida al análisis por la Sala juzgadora, se hizo evidente su falta de virtualidad jurídica para determinar un pronunciamiento distinto del fallo que acertadamente se funda en que el documento privado cuya adveración como testamento ológrafo se pretende no reúne los presupuestos para que surta efectos como tal, al no haber sido totalmente escrito por la causante y en tal virtud se impone el rechazo del motivo examinado.
+
+CONSIDERANDO: que en el motivo original del recurso, con amparo en el apartado primero del artículo seiscientos treinta de la Ley de Procedimiento Civil, Administrativo y Laboral, insiste el inconforme en la validez como testamento ológrafo del documento privado cuya adveración solicita a pesar de no haber sido escrito por la testadora, teniendo como base el texto del artículo cuatrocientos noventa y uno del Código Civil, precepto que no se aviene a lo discutido en tanto se refiere al supuesto de que el testamento no pudiera ser firmado por el otorgante y, en el caso, el documento aludido consta rubricado por la causante, a lo que debe añadirse la inaplicabilidad de la norma en cuestión ante la claridad y precisión del artículo cuatrocientos ochenta y cinco del propio cuerpo legal en la que el legislador estableció como condición esencial para la validez del testamento ológrafo que estuviera todo él escrito y firmado por el testador y que se expresase año, mes y día en que fuese otorgado, sin que sea dable admitir como lícito, dados los términos de la norma en comento, establecer diferencias entre los expresados presupuestos, con mayor razón cuando, en sede de la doctrina de mayor aceptación, las condiciones que regulan la expresión de voluntad del testador hay que estimarlas igualmente esenciales pues no basta incluso que se conozca la voluntad de quien la otorga para que pueda prevalecer si no se encuentra revestida de todos los requisitos y formalidades exigidos por la ley sustantiva en la materia como medio de asegurar la veracidad de tal expresión garantizando así la autenticidad del acto, lo que resulta de especial aplicación en los testamentos ológrafos en que, no interviniendo el fedatario ni testigos que den fe de su otorgamiento, se ha de ser especialmente celoso en la exigencia de tales presupuestos como garantía única de su carácter auténtico, lo que conduce a que las prescripciones referidas a las solemnidades deban ser interpretadas en sentido restrictivo.
+
+CONSIDERANDO: que por los fundamentos precedentemente expuestos procede desestimar el recurso establecido.
+
+FALLAMOS: Declaramos SIN LUGAR EL RECURSO. Con costas.
+
+Presidente: María C. Carrasco Casi. Jueces: Isabel Arredondo Suárez (Ponente) y Migdalia Delgado Achon.
