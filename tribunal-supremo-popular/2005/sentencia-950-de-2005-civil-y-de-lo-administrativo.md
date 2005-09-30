@@ -1,0 +1,34 @@
+---
+court: "Tribunal Supremo Popular"
+date: 2005-09-30
+number: "Sentencia No. 950"
+url: "https://web.archive.org/web/20160430090447/http://www.tsp.cu/sites/default/files/divulga_cendij/2005_Boletin_0.pdf"
+source: "Boletín del Tribunal Supremo Popular 2005 (copia del Internet Archive de http://www.tsp.cu/sites/default/files/divulga_cendij/2005_Boletin_0.pdf)"
+original_url: "http://www.tsp.cu/sites/default/files/divulga_cendij/2005_Boletin_0.pdf"
+sala: "Sala de lo Civil y de lo Administrativo"
+materia: "Materia Administrativa"
+topic: "Falta de legitimación"
+ponente: "Isabel Arredondo Suárez"
+---
+
+# Sentencia No. 950, de 30 de septiembre de 2005, Sala de lo Civil y de lo Administrativo
+
+**Falta de legitimación**
+
+Los recurrentes no se encuentran facultados para sostener el interés público. Soslayan que el concreto fin del recurso de casación no es otro que lograr que las partes litigantes obtengan la reparación de los perjuicios que pudiera haberles ocasionado una sentencia no ajustada a derecho.
+
+VISTO: por la Sala de lo Civil y de lo Administrativo del Tribunal Supremo Popular el recurso de casación en materia administrativa interpuesto por EALR y EPOE, de las generales que constan de las actuaciones, representados y dirigidos por el Dr. MCA, contra la sentencia número cuarenta seis de fecha quince de junio de dos mil cinco, dictada por la Sala de lo Civil y de lo Administrativo del Tribunal Provincial Popular de Holguín en los expedientes acumulados números uno y seis, ambos de dos mil cinco, en los procesos administrativos respectivamente establecidos por YFCM y por EALR, GIF, EPOE y APAR contra la resolución número mil ochenta y tres de trece de mayo de dos mil cuatro, dictada por la Dirección Municipal de la Vivienda de Holguín de la provincia de igual nombre, por la que se declaró: confiscar a favor del Patrimonio Estatal la vivienda situada en calle A número nsa entre C y NL y cuantos derechos pudieran tener sobre el inmueble los ciudadanos MSV y YFCM. Declarar ocupantes ilegales a los señores EALR y GIF de la vivienda de litis.
+
+RESULTANDO: que la referida Sala de lo Civil y de lo Administrativo del Tribunal Provincial Popular de Holguín dictó la sentencia recurrida que en su parte dispositiva dice: FALLAMOS: Que debemos declarar SIN LUGAR la demanda administrativa establecida por EALR, GIF, EPOE y APAR y CON LUGAR la establecida por YFCM contra la resolución número mil ochenta y tres de trece de mayo de dos mil cuatro, dictada por la Dirección Municipal de la Vivienda de Holguín, la que se revoca en el sentido de no confiscar a favor del Estado Cubano los derechos de propiedad de CM sobre el inmueble de calle A número nsa entre C y NL, H, firme que sea la presente resolución devuélvanse los expedientes a la Dirección Municipal de la Vivienda de Holguín para que en el término de treinta días dicte nueva resolución ajustada a lo que en la presente se dispone, sin costas.
+
+RESULTANDO: que contra la expresada sentencia la parte recurrente estableció recurso de casación dentro del término legal, elevándose por el Tribunal ante esta Sala, previo emplazamiento de las partes, la que admitió el recurso, haciendo constar que la parte recurrente se personó en tiempo y forma e igualmente la parte no recurrente YFCM, representada y dirigida por la Lic. VPK.
+
+RESULTANDO: que el recurso consta de tres motivos, el primero al amparo del inciso uno del artículo seiscientos treinta de la Ley de Procedimiento Civil, Administrativo y Laboral, acusando como infringido el artículo ciento catorce del Código Civil en el concepto de que: el Tribunal erró con trascendencia al fallo al interpretar el artículo ciento catorce del Código Civil, ya que la demandante Y no aportó prueba alguna al proceso que pudiera demostrar que desde el año mil novecientos noventa a mil novecientos noventa y cinco realizara acto alguno. Es evidente el ánimo engañoso de la mencionada cuando en el año dos mil uno solicita la donación de la vivienda de su propiedad a favor de su padre a fin de que no fuera objeto de aplicación del artículo dos de la Ley General de la Vivienda; el segundo motivo, al amparo del número uno del referido artículo de la Ley de Procedimiento, alegando infringida la Disposición Especial Séptima de la Ley General de la Vivienda en el sentido de que: la sentencia impugnada contiene vulneración de la citada Disposición toda vez que considera que no debe aplicarse dicho precepto a la demandante Y cuando obvio resulta que la misma obtuvo beneficios de la cesión ilícita de la vivienda; y por el tercer motivo, al amparo del número nueve del expresado artículo de la referida Ley de Procedimiento, señalando infringidos los artículos cuarenta y tres, doscientos sesenta y dos y doscientos ochenta y uno de la mencionada Ley de Trámites Civiles en el sentido de que: la sentencia ha dejado de reconocer la eficacia que la ley le atribuye a la prueba de confesión judicial de la demandante YFC donde reconoce que adquirió una vivienda en propiedad que a su vez le donó a su padre, ratificando lo planteado en la resolución combatida, demostrándose la prescripción de la acción porque en mil novecientos noventa y nueve obtiene un inmueble en propiedad y lo dona en el dos mil dos con evidente mala fe para adjudicarse el que reclama.
+
+RESULTANDO: que habiéndose solicitado vista, se señaló fecha para su celebración la que se efectuó en la forma que aparece en el acta levantada al efecto.
+
+LA SALA DE LO CIVIL Y DE LO ADMINISTRATIVO DEL TRIBUNAL SUPREMO POPULAR RESOLVIÓ:
+
+CONSIDERANDO: que el recurso que nos ocupa, a pesar de contar con amparos distintos debe ser desestimado in integrum, habida cuenta que si bien quienes recurren poseen legitimación para interponerlo al haber sido parte tanto en la vía gubernativa como en el proceso administrativo en que se dictó la sentencia interpelada, no lo es menos que, dirigido el recurso no al restablecimiento ni al reconocimiento de un derecho subjetivo vulnerado por la susodicha resolución cuestionada sino a impugnarla en cuanto favorece a la también accionante CM, inequívocamente deviene improcedente, porque además de no haber sido cuestionada la mentada sentencia por la Administración, no se encuentran facultados los recurrentes para sostener el interés público, lo que permite colegir que, con la argumentación expuesta en cada uno de los tres motivos expuestos, los inconformes soslayan que el concreto fin del recurso de casación no es otro que lograr que las partes interesadas en el litigio obtengan la reparación de los perjuicios que pudiera haberles ocasionado una sentencia no ajustada a derecho, situación que no se corporifica en el subjúdice en que no puede ser compulsado el órgano administrativo a concertar el arrendamiento interesado y, por ende, no han sido lesionados en sus intereses legítimos.
+
+Presidente: Carlos M. Díaz Tenreiro. Jueces: Isabel Arredondo Suárez (Ponente) y Agustín Mesa Hechevarría.
