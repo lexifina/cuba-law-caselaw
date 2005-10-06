@@ -1,0 +1,40 @@
+---
+court: "Tribunal Supremo Popular"
+date: 2005-10-06
+number: "Sentencia No. 636"
+url: "https://web.archive.org/web/20160430090447/http://www.tsp.cu/sites/default/files/divulga_cendij/2005_Boletin_0.pdf"
+source: "Boletín del Tribunal Supremo Popular 2005 (copia del Internet Archive de http://www.tsp.cu/sites/default/files/divulga_cendij/2005_Boletin_0.pdf)"
+original_url: "http://www.tsp.cu/sites/default/files/divulga_cendij/2005_Boletin_0.pdf"
+sala: "Sala de lo Civil y de lo Administrativo"
+materia: "Materia Civil"
+topic: "Nulidad de escritura pública"
+ponente: "Carlos M. Díaz Tenreiro"
+---
+
+# Sentencia No. 636, de 6 de octubre de 2005, Sala de lo Civil y de lo Administrativo
+
+**Nulidad de escritura pública**
+
+El Tribunal, al fundamentar su fallo en el análisis del conjunto de las pruebas practicadas a instancia de ambas partes en el proceso, no le niega su verdadero carácter ni le disminuye su alcance y valor probatorio.
+
+VISTO: por la Sala de lo Civil y de lo Administrativo del Tribunal Supremo Popular el recurso de casación en materia civil interpuesto por GMHS de las demás generales que constan en las actuaciones, representada y dirigida por el letrado Lic. LEAW, contra la sentencia número setenta y dos de fecha treinta de junio de dos mil cinco, dictada por la Sala Primera de lo Civil y de lo Administrativo del Tribunal Provincial Popular de Ciudad de La Habana, en el Proceso Ordinario sobre Nulidad de Escritura Pública promovido por ZERR representada y dirigida por la letrada Lic. EMOG, en solicitud de que se declare con lugar la demanda y se decrete la nulidad de la escritura pública número quinientos noventa de trece de junio de dos mil tres sobre Aceptación de Herencia y Adjudicación de Vivienda.
+
+RESULTANDO: que la referida Sala Primera de lo Civil y de lo Administrativo del Tribunal Provincial Popular de Ciudad de La Habana, dictó la sentencia recurrida, que en su parte dispositiva dice: FALLAMOS: Declarar como declaramos Haber Lugar la presente demanda en Proceso Civil sobre Nulidad de Escritura Pública establecida por ZERR contra las Lic. MRB y GMHS y en consecuencia se dispone la nulidad del acto jurídico contenido en la escritura Pública número quinientos noventa y uno de trece de junio de dos mil tres sobre Aceptación y Adjudicación de Vivienda. Sin costas.
+
+RESULTANDO: que contra la expresada sentencia la parte recurrente estableció recurso de casación dentro del término legal, elevándose a esta Sala la que admitió el recurso haciendo constar que la parte recurrente se personó en tiempo y forma e igualmente la parte no recurrente ZERR representada y dirigida por la letrada Lic. EMOG.
+
+RESULTANDO: que el recurso consta de dos motivos, uno original y otro de ampliación, el primero al amparo del inciso nueve del artículo seiscientos treinta de la Ley de Procedimiento Civil, Administrativo y Laboral, acusando como infringidos los artículos cuarenta y tres, doscientos noventa y uno, doscientos noventa y tres, doscientos noventa y cuatro, doscientos noventa y seis y trescientos cuarenta y ocho de la Ley Procesal Civil en el concepto de que: el Tribunal no concedió el debido valor probatorio al conjunto de pruebas documentales aportadas a instancia de la parte demandada con las que se acreditó que la misma era residente oficial y ocupante de la vivienda de la litis. Prueba de lo anterior es el certifico expedido por el Órgano Provincial de Direcciones de Ciudad de La Habana en relación con la prueba de libros practicada en presencia de dirigente del Comité de Defensa de la Revolución de la localidad de los que se prueba de manera indubitada que la demandada causó alta en los controles de rigor con fecha anterior al veintidós de mayo de dos mil tres que cuando ocurre el fallecimiento del titular de la vivienda del conflicto, tampoco fueron apreciados los ingresos hospitalarios del señor LH entre los días ocho y quince de abril y del veintiocho de abril al veintidós de mayo lo que le impidió a la demandada una mayor permanencia en el recinto del municipio Playa. No fueron igualmente considerados los documentos relacionados y admitidos como prueba para mejor proveer en los que resalta la baja registral en fecha trece de mayo de dos mil tres de la señora HS de la localidad de Boyeros y de las atenciones que tuvo que cubrir simultáneamente en la persona de su cónyuge HMTH; y el segundo motivo de ampliación, al amparo del número uno del referido artículo de la Ley de Procedimiento, alegando infringido el artículo sesenta y siete inciso ch) del Código Civil y el setenta y seis de la Ley General de la Vivienda en el sentido de que: el artículo setenta y seis de la Ley General de la Vivienda no contiene prohibición legal alguna debiéndose entenderse esta como la actuación violando el mandato de la norma que prohíbe tal actuar, esto es cuando el acto es contrario a lo que el ordenamiento jurídico impone con carácter imperativo, lo que se describe en el considerando de la sentencia es en todo el incumplimiento de una norma dispositiva a partir de la adjudicación que se estima indebida ejecutada por la demandada por no ocupar el inmueble en el momento del fallecimiento de su padre propietario lo que fuerza considerar que se aplicó de manera indebida lo preceptuado en el artículo sesenta y siete inciso ch) del Código Civil.
+
+RESULTANDO: que habiéndose solicitado vista, se señaló fecha para su celebración la que se efectuó en la forma que aparece en el acta levantada al efecto.
+
+LA SALA DE LO CIVIL Y DE LO ADMINISTRATIVO DEL TRIBUNAL SUPREMO POPULAR RESOLVIÓ:
+
+CONSIDERANDO: que el primer motivo del recurso amparado en el ordinal noveno del artículo seiscientos treinta de la Ley de Procedimiento Civil, Administrativo y Laboral, no puede prosperar, porque el Tribunal de instancia no comete error al valorar las pruebas documentales, de Libros y Testifical propuesta por la demandada, pues al fundamentar su fallo en el análisis del conjunto de las pruebas practicadas a instancia de ambas partes en el proceso, no le niega su verdadero carácter ni le disminuye su alcance y valor probatorio al examinarle en concordancia con los demás medios; por lo que al no demostrarse que hayan sido infringidos los artículos cuarenta y tres, doscientos noventa y uno, doscientos noventa y tres, doscientos noventa y cuatro, doscientos noventa y seis y trescientos cuarenta y ocho de la Ley Procesal Civil, se impone la desestimación del motivo.
+
+CONSIDERANDO: que el éxito de un motivo de casación con base en el apartado uno del artículo seiscientos treinta de la Ley de Procedimiento Civil, Administrativo y Laboral debe pasar necesariamente porque se produzca una vulneración de la norma jurídica aplicable al caso controvertido, bien porque el Tribunal haya elegido mal la norma y como lógica consecuencia haya dejado de aplicar la correspondiente, o que habiéndola elegido bien, la haya interpretado erróneamente, y en el presente asunto alegada por la casacionista la infracción por aplicación indebida del artículo sesenta y siete inciso ch) del Código Civil en relación con el setenta y seis de la Ley General de la Vivienda ello no acontece, ya que en el caso, instada la nulidad de la Escritura Pública número quinientos noventa y uno de fecha trece de junio de dos mil tres sobre Aceptación de Herencia y Adjudicación de Vivienda sobre la base de que la heredera del propietario del inmueble no ocupaba la vivienda al ocurrir el fallecimiento de aquel, en buena hermenéutica jurídica habría que colegir que era prohibitivo otorgar la escritura cuando no se cumple con uno de los requisitos que exige la ley especial en la materia, de todo lo que es forzoso colegir que el motivo segundo de ampliación del recurso debe correr igual suerte que el anterior y por tanto, ser desestimado.
+
+CONSIDERANDO: que por lo expuesto en los considerandos precedentes es forzoso colegir que el recurso establecido debe ser desestimado.
+
+FALLAMOS: Declaramos SIN LUGAR el recurso. Con costas.
+
+Presidente: Carlos M. Díaz Tenreiro (Ponente). Jueces: Andrés R. Bolaños Gassó y Martha Suárez López.
