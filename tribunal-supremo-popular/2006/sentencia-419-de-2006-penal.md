@@ -1,0 +1,40 @@
+---
+court: "Tribunal Supremo Popular"
+date: 2006-02-14
+number: "Sentencia No. 419"
+url: "https://web.archive.org/web/20160430090447/http://www.tsp.cu/sites/default/files/divulga_cendij/2005_Boletin_0.pdf"
+source: "Boletín del Tribunal Supremo Popular 2005 (copia del Internet Archive de http://www.tsp.cu/sites/default/files/divulga_cendij/2005_Boletin_0.pdf)"
+original_url: "http://www.tsp.cu/sites/default/files/divulga_cendij/2005_Boletin_0.pdf"
+sala: "Sala de lo Penal"
+materia: "Materia Penal"
+topic: "Falsificación de documentos públicos"
+ponente: "Héctor Fidel Hernández Sosa"
+---
+
+# Sentencia No. 419, de 14 de febrero de 2006, Sala de lo Penal
+
+**Falsificación de documentos públicos**
+
+El arrepentimiento espontáneo se aprecia cuando se estima conveniente premiar las conductas de ayuda a las víctimas o que favorecen la acción de la justicia en la persecución de los delitos, lo que no significa que esa actitud pueda considerarse de carácter extraordinaria.
+
+VISTO: ante la Sala de lo Penal del Tribunal Supremo Popular el recurso de casación por Infracción de Ley, establecido por el acusado RAHR, contra la sentencia número ciento sesenta y siete de veintidós de agosto de dos mil cinco, dictada por la Sala de los Delitos Contra la Seguridad del Estado en función de lo penal del Tribunal Provincial Popular de Camagüey, en la causa número doscientos sesenta y cinco del año dos mil cuatro, seguida por los delitos de Falsificación de Documentos Públicos de carácter continuado y Falsificación de Documentos Públicos de carácter simple.
+
+RESULTANDO: que se da por reproducido el hecho declarado probado por el tribunal de instancia, pues su conocimiento no resulta indispensable para la resolución del recurso.
+
+RESULTANDO: que el Tribunal Provincial Popular calificó los hechos que declaró probados como constitutivos de los delitos de Falsificación de Documentos Privados de carácter continuado y Falsificación de Documentos Públicos de carácter simple, previstos y sancionados en los artículos doscientos cincuenta y siete inciso a, en relación con el once apartado uno y doscientos cincuenta apartado uno inciso a, todos del Código Penal, con la concurrencia de la circunstancia atenuante de la responsabilidad penal prevista en el artículo cincuenta y dos inciso ch, del citado texto penal sustantivo, e impuso al acusado RAHR la sanción de Cuatro años de privación de libertad por el delito de Falsificación de Documentos Públicos de carácter simple, un año de privación de libertad por el delito de Falsificación de Documentos Privados de carácter continuado y como sanción conjunta y única la de Cinco años de Privación de Libertad, con las accesorias del caso.
+
+RESULTANDO: que el recurso de casación por Infracción de Ley se establece al amparo de los ordinales quinto y sexto del artículo sesenta y nueve de la Ley de Procedimiento Penal.
+
+RESULTANDO: que el recurrente RAHR solicitó la celebración de vista.
+
+RESULTANDO: que revisadas las actuaciones judiciales de la causa y habiéndose cumplido los trámites y requisitos procesales establecidos en la Ley de Procedimiento Penal, el recurso fue admitido oportunamente y dada la índole y características del caso que se analiza, se acuerda no celebrar vista en cumplimiento de lo establecido en los artículos setenta y cuatro y setenta y cinco de la expresada norma procesal.
+
+LA SALA DE LO PENAL DEL TRIBUNAL SUPREMO POPULAR RESOLVIÓ:
+
+CONSIDERANDO: que la circunstancia atenuante de la responsabilidad penal prevista en el inciso ch del artículo cincuenta y dos del Código penal, comprende cuatro directrices objetivas, que son las de reparar o disminuir los efectos del delito o de dar satisfacción a la víctima o de confesar a las autoridades la participación en el hecho o ayudar al esclarecimiento de los mismos, las que a su vez tienen un componente de índole subjetivo, que es el sentimiento de pesar por el actuar ilícito, que provoca espontáneamente el deseo de borrar, hacer desaparecer, el mal comportamiento, evitando o reparando los efectos causados u ofreciendo satisfacciones a la víctima, o confesándose ante la autoridad o sus agentes o ayudando al esclarecimiento, demostrando de esa manera su arrepentimiento y pretensión de enmendar la ruptura con las normas de derecho y justicia. Que con frecuencia esta Sala ha aceptado la estimación de esta circunstancia atenuante en casos en los que, sin concurrir todos los elementos, objetivos y subjetivos, exigidos por el inciso ch del referido artículo, sin embargo se ha producido una conducta postdelictual por parte del acusado consistente en alguno de los supuestos objetivos que constituyen la razón de ser de la atenuante de arrepentimiento espontáneo, porque se ha estimado conveniente premiar las conductas que ayudan a las víctimas o favorecen la acción de la justicia en la persecución de los delitos, lo que no significa que esa actitud pueda considerarse de carácter extraordinario como pretende el recurrente en el primer motivo del recurso, por infracción de ley, establecido al amparo del ordinal quinto del artículo sesenta y nueve de la Ley de Procedimiento Penal, pues en el caso en examen el enjuiciado no se presentó voluntariamente ante la autoridad después de cometer los ilícitos, ni antes de que esta tuviera conocimiento de los mismos y de sus autores, por lo que faltarían antecedentes que demostraran que lo hizo a impulsos de pesar por su conducta ilícita, en consecuencia no existe el error acusado en el motivo en examen, el que debe ser rechazado.
+
+CONSIDERANDO: que al amparo del artículo sesenta y nueve apartado sexto de la Ley de Procedimiento Penal sólo puede impugnarse el ejercicio de la facultad de adecuar la sanción que corresponde al Tribunal cuando haya violado de modo evidente las normas del artículo cuarenta y siete del Código Penal, ya imponiendo sanción más rigurosa cuantitativamente que la requerida, o adecuando la que cualitativamente resulta innecesariamente severa, o, de modo contrario, escogiendo la que no satisfaga, por su cantidad o calidad, la necesidad de dar respuesta justa a la conducta delictiva del acusado; y, por otra parte, no puede ser objeto de impugnación la decisión del tribunal al formar la sanción conjunta si no infringe lo dispuesto en el artículo cincuenta y seis del referido texto penal sustantivo. En el caso en examen el Tribunal de instancia adecuó sanción por los delitos calificados conforme a las reglas del artículo cuarenta y siete de la citada ley penal sustantiva, las que son justas y ponderadas, correspondiéndose con la peligrosidad social de los hechos y las características personales del acusado; y tampoco infringe el Tribunal de instancia el inciso b, del artículo cincuenta y seis del código penal pues acordó la sanción conjunta de privación de libertad en cuantía superior a la de mayor rigor y sin exceder el total de las que había fijado separadamente para cada delito; pero además, atendiendo a los fines de la sanción, previstos en el artículo veintisiete del código penal, no resulta procedente modificar la naturaleza de la medida impuesta por el tribunal de instancia, la que resulta adecuada y justa, por la pretendida por el acusado, ahora recurrente, toda vez que al mismo en ocasiones anteriores, por diversos delitos, de la misma especie del que se juzga, se le han impuesto penas alternativas de la privación de libertad que no implicaron el internamiento, las que no lograron la reeducación del reo ni la prevención especial que el referido artículo de la ley sustantiva se propone, por lo que no se puede acceder a lo pretendido, en consecuencia no puede prosperar el motivo de adecuación del recurso.
+
+FALLAMOS: Declarando SIN LUGAR el recurso de casación por Infracción de Ley, establecido por el acusado RAHR contra la sentencia número ciento sesenta y siete del año dos mil cinco, dictada por la Sala de los Delitos Contra la Seguridad del Estado del Tribunal Provincial Popular de Camagüey, la que se confirma en todas sus partes.
+
+Presidente: Eulogio Alberto Roque Díaz. Jueces: Héctor Fidel Hernández Sosa (Ponente) y Tiburcio Manuel Ramos Estévez.
