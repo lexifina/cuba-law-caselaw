@@ -1,0 +1,46 @@
+---
+court: "Tribunal Supremo Popular"
+date: 2008-06-17
+number: "Sentencia No. 538"
+url: "https://web.archive.org/web/20160430091940/http://www.tsp.cu/sites/default/files/divulga_cendij/2008_Boletin_0.pdf"
+source: "Boletín del Tribunal Supremo Popular 2008 (copia del Internet Archive de http://www.tsp.cu/sites/default/files/divulga_cendij/2008_Boletin_0.pdf)"
+original_url: "http://www.tsp.cu/sites/default/files/divulga_cendij/2008_Boletin_0.pdf"
+sala: "Sala de lo Civil y de lo Administrativo"
+materia: "Materia Administrativa"
+topic: "Derecho perpetuo de superficie"
+ponente: "María Carrasco Casí"
+---
+
+# Sentencia No. 538, de 17 de junio de 2008, Sala de lo Civil y de lo Administrativo
+
+**Derecho perpetuo de superficie**
+
+No es posible separar el derecho perpetuo de superficie sobre un solar, de aquel que sobre la vivienda que en el mismo ha sido construida fuera reconocido a favor de determinadas personas.
+
+VISTO: por la Sala de lo Civil y de lo Administrativo del Tribunal Supremo Popular el recurso de casación en materia administrativa interpuesto por JPS de las generales que constan de las actuaciones representada por la letrada OCZ, contra la sentencia número cuarenta y nueve de fecha diez de abril del dos mil ocho, dictada por la Sala de lo Civil, de lo Administrativo y de lo Laboral del Tribunal Provincial Popular de Granma en el expediente número doscientos cuarenta del dos mil siete, en el proceso administrativo establecido por la ahora recurrente contra la resolución número cinco mil trescientos diecisiete de fecha veintinueve de octubre del dos mil siete, dictada por la Dirección Municipal de la Vivienda de Bayamo de la provincia de Granma, por la que se declaró: Sin Lugar la solicitud de la aludida recurrente, consistente en que se transmita solo a su favor el Derecho Perpetuo de Superficie.
+
+RESULTANDO: que la referida Sala de lo Civil, de lo Administrativo y de lo Laboral del Tribunal Provincial Popular de Granma dictó la sentencia recurrida que en su parte dispositiva dice: FALLAMOS: Declaramos Sin Lugar la demanda establecida por JPS y consecuentemente disponemos ratificar la resolución administrativa número cinco mil trescientos diecisiete de fecha veintinueve de octubre del dos mil siete, dictada por el referido Órgano, por los fundamentos de hechos y de derecho antes consignados. Sin imposición de costas.
+
+RESULTANDO: que contra la expresada sentencia la parte recurrente estableció recurso de casación dentro del término legal, elevándose por el Tribunal para ante esta Sala, previo emplazamiento de las partes, la que admitió el recurso, haciendo constar que la parte recurrente se personó en tiempo y forma.
+
+RESULTANDO: que el recurso consta de un motivo, al amparo del inciso uno del artículo seiscientos treinta de la Ley de Procedimiento Civil, Administrativo, Laboral y Económico acusando como infringidos los apartados Primero, Tercero, Séptimo y Octavo de la resolución número dos de mil novecientos noventa y uno del Presidente del Instituto Nacional de la Vivienda en el concepto de que: Se da por reproducido el único considerando de la sentencia impugnada y consideramos que se ha aplicado indebidamente el apartado séptimo de la Resolución número dos del noventa y uno dictada por el Presidente del Instituto Nacional de la Vivienda teniendo en cuenta que en el mismo se regula la transferencia del derecho perpetuo de superficie sobre el solar yermo, al exceptuar los casos de fallecimiento del superficiario en los cuales sus herederos lo sustituirán en sus derechos y obligaciones por lo que al narrarse en la propia sentencia que en el terreno se encuentra edificada una vivienda, obvio resulta que no se trata de un solar yermo como expresa la norma sino una situación diferente, quedando implícita la definición que regula el artículo seis inciso g) de la Ley General de la Vivienda en cuanto a ese término, sin embargo, la sala ha dejado de aplicar en este asunto el inciso b) del apartado octavo de la citada Resolución número dos del noventa y uno donde se establece que el Derecho Perpetuo de Superficie se extingue por fallecimiento del superficiario, si no existen herederos con derecho a que se les trasmita la vivienda. Por esta razón, aunque no tenga titularidad la vivienda, se debe estar y pasar por el tratamiento legal que se ofrece en la Ley General de la Vivienda para el fallecimiento del propietario en cada situación para determinar si el heredero tiene o no derecho a que se le trasmita la vivienda. Esta sería la única excepción a la extinción del derecho perpetuo de superficie y el caso de marras se subsume en dicho precepto, pues, tal como sucede, el heredero testamentario no ocupaba la vivienda, ni la misma quedó libre de ocupantes, de ahí que a este heredero no le asista derecho a adjudicarse la vivienda según lo establecido en el artículo setenta y seis en relación con el setenta y cinco de la Ley General de la Vivienda, por lo que al entenderse extinguido el derecho del fallecido, procedía su transferencia, tal y como lo interesé para que se le autorice al pago y describir la obra ante notario público como corresponde en derecho.
+
+RESULTANDO: que solicitada vista, se efectuó la misma conforme consta en el acta levantada al efecto.
+
+LA SALA DE LO CIVIL Y DE LO ADMINISTRATIVO DEL TRIBUNAL SUPREMO POPULAR RESOLVIÓ:
+
+CONSIDERANDO: que el único motivo del recurso, amparado en el apartado primero del artículo seiscientos treinta de la Ley de Procedimiento Civil, Administrativo, Laboral y Económico debe prosperar, porque le asiste razón a la recurrente cuando expresa que en el caso que nos ocupa no es posible separar el derecho perpetuo de superficie del derecho sobre la vivienda que se encuentra construida en el terreno a que el mismo se refiere y que fue reconocido a su favor y del causante mediante la Resolución mil seiscientos setenta y seis de dieciocho de octubre de mil novecientos noventa y cuatro, dictada por la Dirección Municipal de la Vivienda, dado que es claro y preciso el inciso b) de la Disposición Octava de la Resolución dos de catorce de enero de mil novecientos noventa y uno dictada por el Instituto Nacional de la Vivienda, en cuanto a que se extingue el aludido derecho de superficie, si no existieran herederos con derecho a que se les trasmita la vivienda; cuestión de la que se desentendió el Tribunal a quo, base legal aplicable en virtud de lo establecido en la Disposición Final Primera del Código Civil, razones suficientes para resolver como a continuación se dirá.
+
+FALLAMOS: Declaramos CON LUGAR el recurso de casación de JPS, en razón de nuestros fundamentos. Sin costas.
+
+SEGUNDA SENTENCIA VISTO: por la Sala de lo Civil y de lo Administrativo del Tribunal Supremo Popular el expediente del proceso en materia administrativa promovido por JPS representada por la letrada AVC, contra la resolución número cinco mil trescientos diecisiete de fecha veintinueve de octubre del dos mil siete, dictada por la Dirección Municipal de la Vivienda de Bayamo de la provincia de Granma, por la que se declaró: Sin Lugar la solicitud de la aludida recurrente, consistente en que se transmita solo a su favor el Derecho Perpetuo de Superficie, el cual proceso pende de dictarse sentencia por haber sido casada y anulada por la precedente de casación la que en el mismo dictó la mencionada Sala de lo Civil, de lo Administrativo y de lo Laboral del Tribunal Provincial Popular de Granma.
+
+DANDO por reproducidos los resultandos de la sentencia de casación.
+
+CONSIDERANDO: que por las expuestas razones en el Considerando de la sentencia de casación que se dan por reproducidas y visto que el derecho perpetuo de superficie en virtud del apartado Primero de la Resolución dos de catorce de enero de mil novecientos noventa y uno, dictada por el Instituto Nacional de la Vivienda se otorga a los particulares para la construcción de vivienda, no cabe dudas que al ser declarada la demandante conjuntamente con el causante superficiarios del terreno en cuestión y en el mismo se encuentra construida una vivienda, mediante la Resolución mil seiscientos setenta y seis de dieciocho de octubre de mil novecientos noventa y cuatro, dictada por la Dirección Municipal de la Vivienda, le asiste el derecho a ser declarada como única superficiaria, al extinguirse por fallecimiento con respecto al causante, y por tanto la resolución impugnada no se ajusta a Derecho, por lo que en virtud del artículo seiscientos noventa de la Ley de Procedimiento Civil, Administrativo, Laboral y Económico procede resolver como a continuación se dirá.
+
+FALLAMOS: Declaramos Con Lugar la demanda establecida por JPS y en consecuencia se revoca la resolución número cinco mil trescientos diecisiete de fecha veintinueve de octubre del dos mil siete, dictada por la Dirección Municipal de la Vivienda de Bayamo y se dispone que esta en el término de treinta días dicte nueva resolución en la que se declare a la demandante única superficiaria del terreno a que se contrae el pleito, en razón de nuestros fundamentos. Sin Costas.
+
+ASIMISMO: se dispone se devuelvan los expedientes gubernativos a la administración demandada a los efectos correspondientes.
+
+Ponente: María Carrasco Casí Jueces: Carlos M. Díaz Tenreiro y Facundo Rodríguez González
