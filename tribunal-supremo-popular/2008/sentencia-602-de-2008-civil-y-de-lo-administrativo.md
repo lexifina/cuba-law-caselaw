@@ -1,0 +1,38 @@
+---
+court: "Tribunal Supremo Popular"
+date: 2008-06-30
+number: "Sentencia No. 602"
+url: "https://web.archive.org/web/20160430091940/http://www.tsp.cu/sites/default/files/divulga_cendij/2008_Boletin_0.pdf"
+source: "Boletín del Tribunal Supremo Popular 2008 (copia del Internet Archive de http://www.tsp.cu/sites/default/files/divulga_cendij/2008_Boletin_0.pdf)"
+original_url: "http://www.tsp.cu/sites/default/files/divulga_cendij/2008_Boletin_0.pdf"
+sala: "Sala de lo Civil y de lo Administrativo"
+materia: "Materia Administrativa"
+topic: "Facultad revisora atribuida al tribunal"
+ponente: "Andrés R. Bolaños Gassó"
+---
+
+# Sentencia No. 602, de 30 de junio de 2008, Sala de lo Civil y de lo Administrativo
+
+**Facultad revisora atribuida al tribunal**
+
+Procede su ejercicio específicamente en supuesto de cuestionamiento a decisión adoptada por quien ostenta la representación del órgano de la administración que dictó la resolución impugnada en el proceso, no a dictamen emitido por quien no desempeña esa función.
+
+VISTO: por la Sala de lo Civil y de lo Administrativo del Tribunal Supremo Popular el recurso de casación en materia administrativa interpuesto por INAC, vecina de P ndts aou, V, representada y dirigida por el letrado FJRM, contra el Auto número 32 de fecha 3 de abril del actual año dictado por la Sala Primera de lo Civil y de lo Administrativo del Tribunal Provincial Popular de Ciudad de La Habana en el expediente número 4 del 2008, proceso administrativo establecido por la propia ahora recurrente impugnando Dictamen suscrito por la Subdirectora de Enfrentamiento a las Ilegalidades de la Dirección Provincial de la Vivienda de Ciudad de La Habana y la Jefa del Departamento Jurídico de este órgano.
+
+RESULTANDO: que la referida Sala del Tribunal Provincial Popular de Ciudad de La Habana dictó el Auto recurrido que en su parte dispositiva dice: LA SALA ACUERDA: Anular de Oficio el Auto número seis de fecha veintidós de enero de dos mil ocho y su asiento en el Libro que corresponde y todo cuanto se derive del mismo y en consecuencia, se dispone la no admisión de la demanda con el archivo de las actuaciones.
+
+RESULTANDO: que contra el expresado Auto la inconforme estableció recurso de casación dentro del término legal, elevándose por el Tribunal para ante esta Sala previo emplazamiento de las partes que lo admitió, constatándose que se personó en tiempo y forma.
+
+RESULTANDO: que el recurso consta de un solo motivo amparado en el apartado 10 del artículo 630 de la Ley de Procedimiento Civil, Administrativo, Laboral y Económico, acusando infringidos sus artículos 178 y 656, así como el artículo 137 y la Disposición Especial Decimotercera ambos de la Ley General de la Vivienda en el concepto de que la Dirección Provincial de la Vivienda de Ciudad de La Habana no tiene jurisdicción para proceder a la ejecución, pues la sentencia que se trata de ejecutar es la sentencia número veintiséis, de fecha veintisiete de febrero de mil novecientos noventa y ocho, dictada por la propia sala de instancia, en los procesos ordinarios números cincuenta y ocho y setenta y cuatro del año mil novecientos noventa y siete, sobre cumplimiento de contrato de permuta, cuya ejecución fue suspendida por el entonces Presidente de la Sala, licenciado RDH, en cuyos procesos civiles acumulados se declaró sin lugar la demanda establecida por la recurrente sobre nulidad de contrato de permuta y con lugar la demanda establecida por la señora MÁSL por la sentencia dictada en el Tribunal Supremo Popular, habiéndose suspendido la ejecución de la antes referida sentencia al acreditarse que por la Dirección Provincial de la Vivienda de Ciudad de La Habana, se dictó la resolución número dos mil ciento nueve del noventa y nueve, de fecha diecisiete de septiembre del noventa y nueve, en el expediente número treinta y nueve del noventa y nueve, mediante la cual fue aplicada la Disposición Especial Séptima de la Ley General de la Vivienda y se resolvió decretar la pérdida del derecho de titularidad de los inmuebles siguientes a sus actuales propietarios, pasando a ingresar los mismos el fondo estatal: cP ndts, acu, eAyB V, PR, CP ndts, aou, eAB, V, PR. Con el dictamen emitido por la Dirección Provincial de la Vivienda de Ciudad de La Habana, en un expediente sobre litigio, lo que se pretende es dejar en estado de indefensión a la recurrente, negándole la oportunidad de acudir ante el órgano jurisdiccional para combatir lo dispuesto por la administración, pues en el caso que se ventila por parte de la señora MÁ, representada por la Licenciada IFCF, se promovió la correspondiente reclamación ante la Dirección Provincial de la Vivienda de Ciudad de La Habana, al amparo de lo establecido en el artículo ciento treinta de la Ley General de la Vivienda, mediante escrito de fecha trece de diciembre del dos mil cinco y que, conforme a lo establecido en el artículo ciento treinta y uno de la referida ley, se emplazó a la recurrente por el término de diez días, con fecha cinco de julio de dos mil seis, contestando su representación letrada lo que a su derecho convino, mediante escrito de fecha diecisiete de julio del dos mil seis, a lo que no se hace mención en el cuestionado dictamen.
+
+RESULTANDO: que habiéndose solicitado vista se señaló fecha para su celebración, la que se efectuó en la forma que aparece del acta extendida al efecto.
+
+LA SALA DE LO CIVIL Y DE LO ADMINISTRATIVO DEL TRIBUNAL SUPREMO POPULAR RESOLVIÓ:
+
+CONSIDERANDO: Que el único motivo de que consta el recurso con amparo en el apartado diez del artículo seiscientos treinta de la Ley de Procedimiento Civil, Administrativo, Laboral y Económico no puede prosperar, porque ciertamente la facultad revisora que en los artículos seiscientos cincuenta y cuatro y siguientes de la citada Ley de Trámites se le concede a la vía jurisdiccional, expresamente está referida a las decisiones y actos de la Administración, conceptualizada esta como los órganos contemplados en el artículo seiscientos cincuenta y cinco, y necesariamente emanados de funcionario que por disposición legal asume su representación, de ahí que tratándose lo que es objeto del debate de un mero dictamen, además emitido por personas que no ostentan el referido carácter, obvio resulta que la pretensión deducida ante la sala de instancia no solo no encuentra cabida en el referido supuesto, sino tampoco en la categoría de acto impugnable a que se contrae el artículo seiscientos setenta del citado cuerpo legal Adjetivo, lo cual fue acertadamente advertido por la sala a quo en el Auto interpelado; apreciación la expuesta que en modo alguno se traduce en reconocerle virtualidad jurídica al cuestionado Dictamen, habida cuenta que por propia naturaleza, en el orden del Derecho Administrativo, exclusivamente constituye elemento que pudiera o no ser observado su contenido por quien, en el ejercicio de sus funciones, le viene atribuida la consideración de que la Resolución que pronuncie se traduzca en acto del alcance y connotación a que se hizo mención, y que de algún modo trascienda la decisión que adopte a la situación a que aquel se contrae, la que en virtud de ello mantiene absoluta vigencia, por cuya razón obligado resulta concluir que carece de sustento legal la infracción que la recurrente aduce ha incurrido el órgano juzgador en el motivo bajo examen.
+
+CONSIDERANDO: que por lo antes expuesto es forzoso colegir que el recurso establecido debe ser desestimado.
+
+FALLAMOS: Declaramos SIN LUGAR el presente recurso de casación. Con costas.
+
+Ponente: Andrés R. Bolaños Gassó Jueces: Carlos M. Díaz Tenreiro y Facundo Rodríguez González
