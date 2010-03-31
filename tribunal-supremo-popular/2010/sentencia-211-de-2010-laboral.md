@@ -1,0 +1,34 @@
+---
+court: "Tribunal Supremo Popular"
+date: 2010-03-31
+number: "Sentencia No. 211"
+url: "https://web.archive.org/web/20260504234002/https://www.tsp.gob.cu/sites/default/files/documentos/boletin-2010_0.pdf"
+source: "Boletín del Tribunal Supremo Popular 2010 (copia del Internet Archive de https://www.tsp.gob.cu/sites/default/files/documentos/boletin-2010_0.pdf)"
+original_url: "https://www.tsp.gob.cu/sites/default/files/documentos/boletin-2010_0.pdf"
+sala: "Sala de lo Laboral"
+materia: "Materia Laboral"
+topic: "Inconformidad con las decisiones que designan a dirigentes"
+ponente: "Gustavo Méndez González"
+---
+
+# Sentencia No. 211, de 31 de marzo de 2010, Sala de lo Laboral
+
+**Inconformidad con las decisiones que designan a dirigentes**
+
+Dada la naturaleza de los cargos comprendidos en la categoría de dirigentes, los trabajadores que pudieran aspirar a ellos dependen del proceso que al efecto se regula en el Código de Trabajo y el Decreto-Ley 197, sin que los no escogidos puedan impugnar en la vía judicial ni administrativa las decisiones que al respecto se adopten.
+
+VISTO: por la Sala de lo Laboral del Tribunal Supremo Popular el expediente número once de dos mil diez, formado para conocer del Procedimiento de Revisión promovido por VNF, de las generales que constan en los autos del proceso antecedente, contra la sentencia firme número cuarenta y siete, de fecha siete de octubre del año dos mil nueve, dictada por el Tribunal Municipal Popular de Centro Habana, en el expediente número cuarenta y ocho de dos mil nueve, resolutoria de la demanda presentada por la mencionada trabajadora, contra la resolución número uno de fecha catorce de septiembre del año dos mil nueve, dictada por el Órgano de Justicia Laboral de Base de la Unidad Básica Taller Opina, en el proceso laboral radicado al número uno del año dos mil nueve, el que tiene por objeto que se anule la sentencia que se combate y en su lugar se dicte otra en la que se le reconozca el derecho de ser la Jefa de Unidad Básica.
+
+RESULTANDO: Que en la sentencia combatida se dictó el siguiente fallo: «Declarar Sin Lugar la reclamación de VNF en su condición de trabajadora y demandante, contra la resolución uno del dos mil nueve, dictada por el Órgano de Justicia Laboral de Base de la Empresa Comercializadora, Productora y de Servicios».
+
+RESULTANDO: Que la promovente formuló solicitud de revisión razonada en la forma que mejor convino a los derechos que según sostiene le asisten y protegen, concretándola en que: «Hace más de 15 años trabajo en el departamento de corte, cuando la jefa de taller faltaba, dejaba a otra compañera que no trabajaba directamente en el departamento, sustituyendo a MSPR, debo de señalar que aunque la compañera tiene talento para la costura, no ha trabajado como costurera, no tiene evaluación, por tanto ni tiene ningún estudio técnico, ni administrativo. Un año aproximadamente antes de jubilarse la jefa de taller, pidió la baja el compañero trazador y cortador, la administración me pidió que por ser la compañera que más tiempo llevaba en el departamento y por ser la de más experiencia, necesitaba que yo diera el paso al frente, que trazara y cortara, además de tender y preparar actividades que se realizan de pie y respondiendo al planteamiento acepté. No sabía que dicha plaza estaba ocupaba en platilla por MS como al año de ausente la jefa de taller durante unos meses sin que supieran los motivos. El día 14 de febrero de 2009, me plantea la compañera DR, jefa de recursos humanos que me quedara fija como trazadora y cortadora que así podía ganar 25 pesos más para nombrar a MS como jefa de taller, pero a partir de ese momento le cambiaron el nombramiento por jefa de turno y deciden que es plaza de dirigente, el día 15 a la directora LPR, me dijo, que la jubilada tenía la potestad para elegir la persona que podía sustituirla, y por tanto la que tenía expediente como reserva de cuadro es MS y tenía el derecho. Pero que la designación la hacía la comisión de cuadro de la empresa, pero que hiciera mi solicitud por escrito y le pidiera un aval a la secretaria del sindicato. La misma me lo dio señalando mi buena actitud ante el trabajo, así como las buenas relaciones con todos los compañeros, le entregué lo señalado, me dijo que esperara respuesta, estoy en espera todavía. Escribí a la fiscalía, me contestó que me dirigiera al órgano de justicia laboral, se declararon incompetentes, apelé al tribunal municipal, reclamando un mejor derecho por la plaza de jefa de taller, le concede el nombramiento a MS como jefa de turno».
+
+RESULTANDO: Que analizadas las razones invocadas por la recurrente para justificar la solicitud de revisión presentada y examinadas las actuaciones antecedentes del presente expediente, la Sala acordó traer los autos a la vista para resolver en cuanto al procedimiento interesado.
+
+LA SALA DE LO LABORAL DEL TRIBUNAL SUPREMO POPULAR RESOLVIÓ:
+
+CONSIDERANDO: Que el cargo que reclama la impugnante NF de Jefe de Unidad Básica está comprendido entre los de la categoría ocupacional de dirigente, cuya relación laboral se inicia por designación, conforme a los requisitos o condiciones que el puesto exige y al procedimiento establecido, que en el caso que nos ocupa se rige, según las normas generales previstas en los artículos sesenta y dos y siguientes, de la Ley número cuarenta y nueve, Código de Trabajo, de veintiocho de diciembre de mil novecientos ochenta y cuatro y las regulaciones especiales del Decreto-Ley ciento noventa y siete (modificado), de quince de octubre de mil novecientos noventa y nueve, en el que establece que la relación laboral de estas plazas se formaliza mediante nombramiento emitido por la autoridad facultada luego del proceso de selección que la propia norma dispone, de manera que, dada la naturaleza de estos puestos, los trabajadores que pudieran aspirar a ellos dependen del aludido proceso, sin que los no escogidos puedan impugnar en la vía judicial, ni administrativa las decisiones que al respecto se adopten, razones que impiden acoger la petición de revisión de la sentencia que se combate, en la que no se aprecia improcedencia, ilegalidad, arbitrariedad o injusticia notoria, causas que para la admisión de la solicitud que nos ocupa, franquea el artículo setecientos treinta y cuatro de la Ley de Procedimiento Civil, Administrativo, Laboral y Económico y consecuentemente acordar lo que se dirá.
+
+FALLAMOS: No haber lugar al Procedimiento de Revisión solicitado por VNF, con relación a la sentencia número cuarenta y siete del dos mil nueve, dictada por el Tribunal Municipal Popular de Centro Habana, en el Expediente número cuarenta y ocho del dos mil nueve; con la advertencia a las partes de que contra lo resuelto no procede recurso alguno. Sin imposición de costas.
+
+Ponente: Gustavo Méndez González Jueces: Vivian Aguilar Pascaud y Omar Álvarez Almirall
