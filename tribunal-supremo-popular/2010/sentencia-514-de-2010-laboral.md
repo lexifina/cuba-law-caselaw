@@ -1,0 +1,44 @@
+---
+court: "Tribunal Supremo Popular"
+date: 2010-07-30
+number: "Sentencia No. 514"
+url: "https://web.archive.org/web/20260504234002/https://www.tsp.gob.cu/sites/default/files/documentos/boletin-2010_0.pdf"
+source: "Boletín del Tribunal Supremo Popular 2010 (copia del Internet Archive de https://www.tsp.gob.cu/sites/default/files/documentos/boletin-2010_0.pdf)"
+original_url: "https://www.tsp.gob.cu/sites/default/files/documentos/boletin-2010_0.pdf"
+sala: "Sala de lo Laboral"
+materia: "Materia Laboral"
+topic: "Descanso retribuido"
+ponente: "Nancy Morales González"
+---
+
+# Sentencia No. 514, de 30 de julio de 2010, Sala de lo Laboral
+
+**Descanso retribuido**
+
+El descanso retribuido se encuentra sujeto a programación previa conjuntamente acordada por el trabajador y la administración y, de resultar necesario variarla, sin lugar a dudas debe esperarse la autorización de la administración y no partir de la seguridad en su concesión para su disfrute, so pena de incurrir en ausencias injustificadas.
+
+VISTO: por la Sala de lo Laboral del Tribunal Supremo Popular el expediente número ochocientos sesenta y cuatro de dos mil nueve, formado para conocer del Procedimiento de Revisión promovido por SGS, de las generales que constan en los autos del proceso antecedente, representada por la Lic. ZBQ, contra la sentencia firme número veinticinco de fecha treinta de abril de dos mil nueve dictada por el Tribunal Municipal Popular de Las Tunas en el expediente treinta, resolutoria de la demanda presentada por la referida trabajadora, contra la Resolución número uno de fecha veintisiete de marzo de dos mil nueve dictada por el Órgano de Justicia Laboral de Base de la Unidad Empresarial de Base Mayorista de Medicamentos y recaída en el expediente número dos de su radicación, el que tiene por objeto se declare la nulidad de la combatida sentencia para que en su lugar se dicte la que corresponda y disponga la adecuación de la medida disciplinaria aplicada por otra que restituya a la trabajadora en su centro de trabajo y el pago de la indemnización económica que corresponde.
+
+RESULTANDO: Que en la sentencia combatida se dictó el siguiente fallo: «Que debemos declarar y declaramos sin lugar la demanda establecida por SGS contra la Resolución número uno del dos mil nueve, dictada por el Órgano de Justicia Laboral de Base de la Unidad Empresarial de Base Mayorista de Medicamentos de Las Tunas, subordinada a la Empresa Comercializadora y Distribuidora de Medicamentos, la que se ratifica y en consecuencia se dispone mantenerle a la trabajadora la medida disciplinaria consistente en Separación Definitiva de la entidad. Sin imposición de costas procesales».
+
+RESULTANDO: Que la promovente formuló solicitud de revisión razonada en la forma que mejor convino a sus derechos que según sostiene le asisten y protegen, fundamentalmente alegó que: «la trabajadora demostró al Tribunal de instancia que solicitó sus vacaciones acumuladas desde un mes anterior a la fecha en que debía disfrutarla, reconociendo la administración este particular y que no fue hasta el día 21 de enero de 2009 que le comunicó a la trabajadora que no le serían concedidas, razón por la que debió estimarse ausente a partir de ese día y no desde el día 16 en que era de su apreciación que se encontraba en el disfrute de estas por no haber recibido ninguna información por parte de la administración de que no le habían sido concedidas. Lo que no midió la trabajadora fue la severidad de la medida aplicada, pues a pesar de admitir que fue un acto indisciplinado su inasistencia al trabajo a partir del día 23 de enero en que se le negó el tiempo solicitado para el cuidado de su hija recién parida, estima que pudo apreciarse su trayectoria laboral, moral y social, en la que goza de prestigio y reconocimiento social, de respeto, admiración y consideración del colectivo de trabajadores y porque siempre demostró en los 24 años de trabajo que tiene reconocidos, su abnegación y entrega a este».
+
+RESULTANDO: Que admitida la solicitud que nos ocupa y las pruebas documentales acompañadas, se dio traslado al Fiscal quien lo evacuó en su oportunidad y comunicada la admisión a quien fue contraparte del solicitante en el proceso antecedente no hizo uso de esta oportunidad procesal; y sin que se celebrara vista por no haberse interesado ni considerarla necesaria la Sala se declaró el proceso concluso para sentencia.
+
+LA SALA DE LO LABORAL DEL TRIBUNAL SUPREMO POPULAR RESOLVIÓ:
+
+CONSIDERANDO: Que en primer orden debe quedar sentado que las ausencias imputadas a la trabajadora promovente como violación de la disciplina laboral y por la que se le impuso la sanción disciplinaria se encuentra debidamente demostrada, habida cuenta que todos los trabajadores deben conocer que el descanso retribuido se encuentra sujeto a su programación previa conjuntamente acordada por el trabajador y la administración, y de resultar necesario variarla sin lugar a dudas debe esperarse la autorización de la administración, no partir de la seguridad en su concesión, como plantea la trabajadora presumió para no asistir al trabajo los días imputados como ausencias, hecho correctamente calificado y tipificado por el tribunal a quo en su sentencia; no obstante sin lugar a dudas la sentencia impugnada no realiza una valoración correcta de la trayectoria laboral de la trabajadora y fundamentalmente de la motivación de dichas ausencias a la actividad laboral, el parto de la hija y la atención que requiere por su progenitora, al disponer la aplicación de la más severa de las medidas disciplinarias, la separación definitiva de la entidad, razón sensible, pero que no puede eximirla de la medida disciplinaria que corresponde, porque debió prever esta situación y con tiempo canalizarla, consecuencias que la trabajadora asumió, por su voluntad, y debe responder por sus actos, de lo que se colige que la sentencia dictada debe ser anulada para en su lugar dictar otra mediante la cual se tengan en cuenta las circunstancias concurrentes así como que no le constan otros antecedentes negativos en su trayectoria laboral y adecuar la medida disciplinaria que corresponde aplicarle bajo los principios de justicia y equidad, tal y como se dirá.
+
+CONSIDERANDO: Que atendiendo a los hechos demostrados y expuestos en esta sentencia procede aplicarle la medida disciplinaria establecida en el artículo catorce, inciso j) del referido Decreto Ley ciento setenta y seis de quince de agosto de mil novecientos noventa y siete, procediendo además el pago de la indemnización por daños y perjuicios ocasionados, conforme establecía el entonces vigente artículo ciento ochenta y dos del Código de Trabajo, actualmente derogado por el artículo dieciocho del Decreto Ley doscientos sesenta y ocho de veintiséis de junio del año dos mil nueve, resolviendo como se dirá.
+
+FALLAMOS: Haber lugar a la solicitud de Procedimiento de Revisión formulada por SGS contra la sentencia firme número veinticinco de fecha treinta de abril de dos mil nueve dictada por el Tribunal Municipal Popular de Las Tunas en el expediente treinta del año dos mil nueve y en consecuencia se anula la sentencia combatida, debiéndose dictar otra para resolver lo que proceda en cuanto al fondo del asunto con advertencia a las partes de que contra lo resuelto no cabe la interposición de recurso alguno. Sin imposición de costas.
+
+SEGUNDA SENTENCIA VISTO: por la Sala de lo Laboral del Tribunal Supremo Popular la demanda establecida por SGS contra la resolución número uno de fecha uno de fecha veintisiete de marzo de dos mil nueve dictada por el Órgano de Justicia Laboral de Base en el proceso laboral radicado al número dos del propio año, el que tiene por objeto se deje sin efecto la resolución mencionada para que en su lugar se dicte sentencia y disponga dejar sin efecto la medida disciplinaria de separación definitiva que se le impuso por la administración de la entidad.
+
+RESULTANDO: Que en la resolución combatida se dictó el siguiente fallo: «Declarar sin lugar la reclamación establecida por SGS, en su carácter de trabajadora de la entidad de EMCOMED perteneciente al MINBAS y en consecuencia se dispone a ratificar la medida impuesta por la administración».
+
+SE DAN por reproducidos, en lo pertinente, los Resultando y Considerando de la sentencia de revisión.
+
+FALLAMOS: Declarar con lugar en parte la demanda establecida por SGS, contra la resolución número uno de fecha veintisiete de marzo de dos mil nueve dictada por el Órgano de Justicia Laboral de Base, en el proceso laboral número dos del propio año, la que se modifica y en su lugar se dispone imponerle a la trabajadora SGS, el traslado definitivo a otra plaza de menor remuneración o calificación, o de condiciones laborales distintas, con derecho al pago de indemnización económica. Sin imposición de costas.
+
+Ponente: Nancy Morales González Jueces: Vivian Aguilar Pascaud y Emilio López Acosta
