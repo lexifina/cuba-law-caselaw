@@ -1,0 +1,46 @@
+---
+court: "Tribunal Supremo Popular"
+date: 2010-08-23
+number: "Sentencia No. 551"
+url: "https://web.archive.org/web/20260504234002/https://www.tsp.gob.cu/sites/default/files/documentos/boletin-2010_0.pdf"
+source: "Boletín del Tribunal Supremo Popular 2010 (copia del Internet Archive de https://www.tsp.gob.cu/sites/default/files/documentos/boletin-2010_0.pdf)"
+original_url: "https://www.tsp.gob.cu/sites/default/files/documentos/boletin-2010_0.pdf"
+sala: "Sala de lo Laboral"
+materia: "Materia Laboral"
+topic: "Aplicación incorrecta de la legislación disciplinaria"
+ponente: "Nancy Morales González"
+---
+
+# Sentencia No. 551, de 23 de agosto de 2010, Sala de lo Laboral
+
+**Aplicación incorrecta de la legislación disciplinaria**
+
+Los errores administrativos en la aplicación de la correcta legislación disciplinaria no pueden subsanarse con efecto retroactivo, lo que da lugar a la inseguridad jurídica, y el término sancionador sería una falacia fácil de vulnerar por quienes tienen la obligación del correcto conocimiento de la ley y su adecuada aplicación.
+
+VISTO: por la Sala de lo Laboral del Tribunal Supremo Popular el expediente número doscientos ochenta y cuatro de dos mil diez, formado para conocer del Procedimiento de Revisión promovido por RBR, de las generales que constan en los autos del proceso antecedente, contra la sentencia firme número cincuenta y ocho de fecha quince de octubre del año dos mil nueve dictada por el Tribunal Municipal Popular de La Habana Vieja en el expediente sesenta, resolutoria de la demanda presentada por el referido trabajador, contra la Resolución número seis de fecha siete de septiembre del dos mil nueve dictada por el Órgano de Justicia Laboral de Base de la entidad y recaída en el expediente número seis de su radicación, el que tiene por objeto se declare la nulidad de la combatida sentencia para que en su lugar se dicte la que corresponda y disponga su exoneración, la restitución en su puesto y centro de trabajo y el pago de la indemnización económica que corresponde.
+
+RESULTANDO: Que en la sentencia combatida se dictó el siguiente fallo: «Declaramos con lugar en parte la demanda establecida por el trabajador RBR, contra la Resolución número seis dictada por el Órgano de Justicia Laboral de Base de la Revista Mar y Pesca recaída en el expediente número seis de su propia radicación, modificándose al trabajador la medida de Separación Definitiva de la Entidad. Sin imposición de costas procesales».
+
+RESULTANDO: Que el promovente formuló solicitud de revisión razonada en la forma que mejor convino a sus derechos que según sostiene le asisten y protegen, fundamentalmente alegó que: «si analizamos todo lo anteriormente expuesto, con relación a la fecha del 6 de abril, es fácil comprender que la medida impuesta es extemporánea desde sus inicios ya que si tomamos o situamos la fecha del conocimiento del faltante por el Director que es en Mar y Pesca la única autoridad facultada para imponer medidas disciplinarias en el mes de febrero o Marzo, observamos que la medida fue impuesta el 21 de mayo, fecha de la notificación, no el 13 de mayo fecha de confeccionada, mediante Resolución 22/09 con mas de 30 días, violando lo establecido en el Decreto Ley 176».
+
+RESULTANDO: Que admitida la solicitud que nos ocupa la Sala admitió las pruebas documentales acompañadas; tras lo cual se le dio traslado al Fiscal quien lo evacuó en su oportunidad y comunicada la admisión a quien fue contraparte del solicitante en el proceso antecedente hizo uso del derecho otorgado representada por la Lic. LGV; y sin que se celebrara vista por no haberse interesado ni considerarla necesaria la Sala se declaró el proceso concluso para sentencia.
+
+LA SALA DE LO LABORAL DEL TRIBUNAL SUPREMO POPULAR RESOLVIÓ:
+
+CONSIDERANDO: Que analizada la demanda interpuesta en este procedimiento se impone resolver en cuanto a la cuestión formal que se sustenta en la solicitud de revisión, la que incuestionablemente impide conocer del fondo del asunto controvertido, tal cual es el argumento de la extemporaneidad en la aplicación de la medida disciplinaria por parte de la administración pues nos encontramos ante la aplicación incorrecta por parte de la administración de la legislación aplicable al trabajador infractor, considerándolo funcionario cuando en realidad no lo era, en consecuencia aplicó para reprimir la conducta violatoria el Decreto Ley ciento noventa y siete de quince de octubre de mil novecientos noventa y nueve en lugar del Decreto Ley ciento setenta y seis de quince de agosto de mil novecientos noventa y siete que no resultaba el aplicable por no estar considerado, el puesto de trabajo que desempeñaba el trabajador como cargo de funcionario, por lo que al ser conocida en vía de recurso ante la autoridad administrativa facultada, la misma conforme a derecho declaró la nulidad del acto y dispuso se le aplicara la sanción conforme a la legislación correcta al caso en cuestión, decisión que se ejecutó mediante la resolución de la cual trae causa esta litis, sustentando el trabajador su reclamación en la aplicación extemporánea de la medida disciplinaria, lo que no fue acogido por los órganos de Justicia Laboral precedentes, decisión que combate en este procedimiento de revisión.
+
+CONSIDERANDO: Que sin lugar a dudas, la resolución aplicada al amparo del Decreto Ley ciento noventa y siete resulta nula, al amparo del artículo sesenta y siete, inciso ch) del Código Civil, aplicable supletoriamente, y como tal sin efecto jurídico alguno, y el alcance de esta nulidad no puede ser retrotraer el tiempo para suplir el improcedente actuar administrativo con la resolución correcta y así amparar el incumplimiento de los términos que el Decreto Ley ciento setenta y seis establece para aplicar la medida disciplinaria correspondiente al infractor, en lo que le asiste razón al trabajador, porque solo tuviera eficacia de dictarse esta nueva resolución dentro de los treinta días, de haberse corregido el defecto con inmediatez, pero habiéndose rectificado y dictado la nueva resolución al amparo de la legislación correcta fuera del término legal que dispone el artículo dieciocho del citado cuerpo legal, no cabe dudar que le prescribió la acción a la administración para sancionar al presunto infractor, pues los errores administrativos no pueden engendrarle derecho alguno, de lo contrario existiría inseguridad jurídica y el término sancionador sería una falacia fácil de vulnerar por quienes tienen la obligación del correcto conocimiento de la Ley y su adecuada aplicación.
+
+CONSIDERANDO: Que el fundamento expresado exime de entrar a valorar el fondo del asunto controvertido y obliga a declarar la nulidad de la sentencia impugnada por resentirse de ilegalidad, causa que para la admisión de la solicitud que nos ocupa, franquea el artículo setecientos treinta y cuatro de la Ley de Procedimiento Civil, Administrativo, Laboral y Económico, por lo que la solicitud de revisión interesada debe prosperar.
+
+FALLAMOS: Haber lugar a la solicitud de Procedimiento de Revisión formulada por RBR contra la sentencia firme número cincuenta y ocho de fecha quince de octubre del dos mil nueve, en el expediente sesenta del año dos mil nueve y en consecuencia se anula la sentencia combatida, debiéndose dictar otra para resolver lo que proceda en cuanto al fondo del asunto con advertencia a las partes de que contra lo resuelto no cabe la interposición de recurso alguno. Sin imposición de costas.
+
+SEGUNDA SENTENCIA VISTO: por la Sala de lo Laboral del Tribunal Supremo Popular la demanda establecida por RBER, de las generales que constan en los autos del proceso, contra la resolución número seis de fecha siete de septiembre del año dos mil nueve dictada por el Órgano de Justicia Laboral de Base en el proceso laboral radicado al número seis del propio año, el que tiene por objeto se deje sin efecto la resolución mencionada para que en su lugar se dicte sentencia y disponga su exoneración, la restitución en su puesto y centro de trabajo y el pago de la indemnización económica que corresponde.
+
+RESULTANDO: Que en la resolución combatida se dictó el siguiente fallo: «Declarar con lugar en parte la reclamación establecida por RBR en su carácter de trabajador de la entidad Empresa Revista Mar y Pesca perteneciente al Sindicato MMPP perteneciente al Grupo Empresarial PESPORT y en consecuencia se dispone el traslado a una plaza de menor remuneración o calificación, o de condiciones distintas con pérdida de la que ocupaba anteriormente».
+
+SE DAN por reproducidos, en lo pertinente, los Resultado y Considerando de la sentencia de revisión.
+
+FALLAMOS: Declarar con lugar demanda establecida por RBR, contra la resolución número seis de fecha diete de septiembre de dos mil nueve dictada por el Órgano de Justicia Laboral de Base, en el proceso laboral número seis del propio año, la que se revoca y en su lugar se dispone dejar sin efecto legal alguno la medida disciplinaria aplicada al trabajador demandante, asistiéndole el derecho a ser restituido en su centro de trabajo así como al pago de indemnización económica. Sin imposición de costas.
+
+Ponente: Nancy Morales González Jueces: Gustavo Méndez González y Emilio López Acosta
