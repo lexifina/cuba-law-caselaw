@@ -1,0 +1,50 @@
+---
+court: "Tribunal Supremo Popular"
+date: 2010-09-13
+number: "Sentencia No. 817"
+url: "https://web.archive.org/web/20260504234002/https://www.tsp.gob.cu/sites/default/files/documentos/boletin-2010_0.pdf"
+source: "Boletín del Tribunal Supremo Popular 2010 (copia del Internet Archive de https://www.tsp.gob.cu/sites/default/files/documentos/boletin-2010_0.pdf)"
+original_url: "https://www.tsp.gob.cu/sites/default/files/documentos/boletin-2010_0.pdf"
+sala: "Sala de lo Civil y de lo Administrativo"
+materia: "Materia Administrativa"
+topic: "Relevancia de escritura notarial"
+ponente: "Carlos M. Díaz Tenreiro"
+---
+
+# Sentencia No. 817, de 13 de septiembre de 2010, Sala de lo Civil y de lo Administrativo
+
+**Relevancia de escritura notarial**
+
+La concurrencia de escritura pública en virtud de la que un heredero se adjudicó la propiedad de la vivienda que ostentaba su causante, deviene obstáculo insalvable para que la administración transfiriera ese título a otra persona, con sustento en el Artículo 78 de la Ley General de la Vivienda, a lo que no obsta que, mediante el proceso adecuado, pueda impugnarse por el interesado la eficacia del referido instrumento notarial.
+
+VISTO: por la Sala de lo Civil y de lo Administrativo del Tribunal Supremo Popular el recurso de casación en materia administrativa interpuesto por KMGCH, vecina de JS ndcyc RP, Las Tunas, representada y dirigida por el letrado MACA, contra la sentencia número treinta y nueve de fecha veinte de mayo del actual año dictada por la Sala de lo Civil, de lo Administrativo y de lo Laboral del Tribunal Provincial Popular de Las Tunas en el expediente número siete de dos mil diez, proceso administrativo establecido por la propia ahora recurrente impugnando la resolución número dos mil treinta y cuatro de tres de noviembre de dos mil nueve dictada por la Dirección Municipal de la Vivienda de Las Tunas de la provincia de igual nombre, por la que se le reconoció a su contrario en el proceso derecho a la transferencia de la titularidad del inmueble objeto del debate.
+
+RESULTANDO: Que la referida Sala del Tribunal Provincial Popular de Las Tunas dictó la sentencia recurrida que en su parte dispositiva dice: Declaramos sin lugar la demanda establecida por KMGCH contra la Resolución número dos mil treinta y cuatro de fecha tres de noviembre de dos mil nueve, dictada por la Dirección Municipal de la Vivienda de Las Tunas, la que se ratifica. Sin imposición de costas procesales.
+
+RESULTANDO: Que contra la expresada sentencia la inconforme estableció recurso de casación dentro del término legal, elevándose por el Tribunal para ante esta Sala previo emplazamiento de las partes que lo admitió, constatándose que se personó en tiempo y forma, al igual que el no recurrente RSRLl representado y dirigido por la letrada RHM.
+
+RESULTANDO: Que el recurso consta de tres motivos, de los que por la forma de resolver solo se transcribe el segundo amparado en el apartado nueve del artículo seiscientos treinta de la Ley de Procedimiento Civil, Administrativo, Laboral y Económico, acusando infringidos sus artículos cuarenta y tres, doscientos noventa y cuatro y doscientos noventa y siete de la citada Ley, en el concepto de que: La Escritura Pública Notarial número trescientos veinticinco de fecha tres de julio de dos mil nueve, de Aceptación de Herencia y Adjudicación de Bien que evidencia que el notario actuante teniendo a la vista los requisitos que se exigen para otorgar la misma transfirió la propiedad a favor de mi mandante en este sentido también la Prueba Documental Privada, consistente en documento de fecha seis de enero de dos mil diez, del Capitán RRM, Segundo jefe de investigaciones de Las Tunas, acredita los serios problemas que existen entre los litigantes del Director de la Asociación Culinaria, acredita los registros de mi mandante en dicha institución, teniendo como domicilio el de la litis para la época del fallecimiento, al igual que el Documento de fecha veintidós de febrero de dos mil diez, con cuño del Comité de Defensa de la Revolución Municipal Tunas, sobre los manejos incorrectos de la presidenta del Comité de Defensa de la Revolución de la cuadra de mi mandante, también la Prueba del Libro, tomados a los Registros de Oficoda y del Carné de Identidad y Registro de Población que acreditan el verdadero domicilio de mi mandante, que siempre fue la casa de su abuela, propietaria de la vivienda.
+
+RESULTANDO: Que habiéndose solicitado vista dicho acto se celebró con el resultado que aparece del acta extendida al efecto.
+
+LA SALA DE LO CIVIL Y DE LO ADMINISTRATIVO DEL TRIBUNAL SUPREMO POPULAR RESOLVIÓ:
+
+CONSIDERANDO: Que el segundo motivo del recurso con amparo en el apartado nueve del artículo seiscientos treinta de la Ley de Procedimiento Civil, Administrativo, Laboral y Económico debe prosperar, porque como con acierto afirma la recurrente, consta de las actuaciones Escritura notarial número trescientos veinticinco de fecha anterior a la en que fue promovido el expediente gubernativo en que se dictó la Resolución impugnada en el proceso, en virtud de la cual la ahora recurrente se adjudicó la titularidad de la vivienda debatida por transmisión testamentaria, lo cual constituye situación jurídica que en tanto no sea revocada mediante el adecuado proceso, impide al órgano de la Administración pronunciarse como lo hizo reconociendo la transferencia de esa propiedad a persona distinta, con sustento en lo previsto en el artículo setenta y ocho de la Ley General de la Vivienda, habida cuenta que ya en esa oportunidad, por lo antes expresado, había dejado de integrar el patrimonio del causante, y por consiguiente no le era dable disponer se transfiriera al Estado, que como paso previo para decidir en la forma que lo hizo exige el mentado precepto sustantivo, no viniéndole legalmente atribuida competencia a la Dirección Municipal de la Vivienda actuante para desentenderse del efecto que genera el referido instrumento notarial y remitir su cuestionamiento a acción que aduce ulteriormente debe ejercitar el favorecido por su resolución, ya que en tanto ello no se materialice, coexistirían dos títulos de diferente naturaleza sobre un mismo inmueble, investidas consecuentemente las personas que respectivamente lo ostentan de facultades domínicas que inequívocamente entran en conflicto, y de ahí que en Derecho lo que corresponde es que antes de que el órgano administrativo decida al respecto, debe lograrse por aquel, en la vía que corresponde, pronunciamiento judicial de ineficacia de acto contenido en la referida Escritura Pública, para cuya pretensión, por la naturaleza de lo que se trata, lo legitima el apartado uno del artículo sesenta y ocho del Código civil, lo que no advertido en la sentencia recurrida, pone de manifiesto que la sala que la dictó incurrió en la errónea valoración de la prueba que en el motivo bajo examen se denuncia.
+
+CONSIDERANDO: Que por lo antes expuesto y sin que resulte necesario el examen del resto de los motivos de que el recurso consta, procede acogerlo.
+
+FALLAMOS: Declaramos con lugar el presente recurso de casación, y consecuentemente se anula la sentencia interpelada, sin imposición de costas.
+
+SEGUNDA SENTENCIA VISTO: por la Sala de lo Civil y de lo Administrativo del Tribunal Supremo Popular el expediente del proceso en materia administrativa promovido por KMGCH, vecina de JS ndcyc, RP en Las Tunas, representada y dirigida por el letrado PÁO impugnando la Resolución número dos mil treinta y cuatro de tres de noviembre de dos mil nueve dictada por la Dirección Municipal de la Vivienda de Las Tunas, en solicitud que se revoque la misma y no se le reconozca a su contrario en el proceso derecho a la transferencia de la propiedad objeto del debate, habiéndose personado en autos con carácter de demandados la citada Dirección representada por la letrada ARP, así como RSRLl representado por la letrada MPR, cuyo proceso pende de dictarse sentencia por haber sido anulada por la precedente de casación la que en el mismo dictó la Sala de lo Civil, de lo Administrativo y de lo Laboral del Tribunal Provincial Popular de Las Tunas.
+
+DANDO por reproducidos los Resultando de la sentencia casada.
+
+DANDO por reproducidos, en lo pertinente los Considerando de la sentencia de casación.
+
+CONSIDERANDO: Que por los propios fundamentos del Considerando de la Sentencia de casación que se dan por reproducidos, se concluye que en la Resolución impugnada en el proceso se incurrió por la Administración en vulneración de lo preceptuado en el artículo setenta y ocho de la Ley General de la Vivienda, habida cuenta que decidió transferencia de titularidad que por Escritura notarial había pasado a persona distinta al fallecido, sin que previamente se hubiera ventilado en la vía correspondiente su eficacia, como documentalmente consta acreditado en las actuaciones, lo que atendiendo a la previsión del segundo párrafo del artículo seiscientos ochenta y nueve, así como el artículo seiscientos noventa ambos de la Ley de Procedimiento Civil, Administrativo, Laboral y Económico determina resolver como se dirá.
+
+FALLAMOS: Declaramos con lugar la presente demanda en materia Administrativa establecida por KMGCh impugnando la Resolución número dos mil treinta y cuatro de fecha tres de noviembre de dos mil nueve dictada por la Dirección Municipal de la Vivienda de Las Tunas en el expediente número mil quinientos treinta y dos del propio año, la que se revoca; debiendo la Administración en el plazo de treinta días dictar nueva Resolución en la que por las razones antes apuntadas desestime la solicitud de transferencia de titularidad interesada por RSRLl, en tanto mantenga virtualidad jurídica la Escritura notarial en virtud de la que la referida demandante hubo de adjudicársela. Sin imposición de costas.
+
+ASIMISMO: Se dispone se devuelvan los expedientes gubernativos a la Administración demandada a los efectos correspondientes.
+
+Ponente: Carlos M. Díaz Tenreiro Jueces: Andrés Bolaños Gassó y Arturo Tomás Sánchez
