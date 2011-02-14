@@ -1,0 +1,38 @@
+---
+court: "Tribunal Supremo Popular"
+date: 2011-02-14
+number: "Sentencia No. 53"
+url: "https://web.archive.org/web/20260508123053/http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2011.pdf"
+source: "Boletín del Tribunal Supremo Popular 2011 (copia del Internet Archive de http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2011.pdf)"
+original_url: "http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2011.pdf"
+sala: "Sala de lo Civil y de lo Administrativo"
+materia: "Materia Civil"
+topic: "Errores materiales"
+ponente: "Carlos M. Díaz Tenreiro"
+---
+
+# Sentencia No. 53, de 14 de febrero de 2011, Sala de lo Civil y de lo Administrativo
+
+**Errores materiales**
+
+Los errores u omisiones advertidos en una inscripción de nacimiento que no afectan sustancialmente el acto a que se refiere y que no alteran la identidad de la persona inscripta, hay que estimarlos comprendidos en el concepto de mate­ riales a que se contrae el Artículo 155 del Reglamento de la Ley del Registro del Estado Civil.
+
+VISTO: Por la Sala de lo Civil y de lo Administrativo del Tribunal Supremo Popular el recurso de casación en materia civil interpuesto por YSG casada, jubilada y de las demás generales que constan en las actuaciones repre­ sentada y dirigida por la letrada AESA, contra la sentencia número ciento veintiséis de fecha treinta de noviembre de dos mil diez, dictada por la Sala de lo Civil, de lo Administrativo y de lo Laboral del Tribunal Provincial Popular de Camagüey en el recurso de apelación número ciento cincuenta y cinco establecido por la ahora recurrente contra la sentencia dictada en el proceso promovido por YSG contra el Fiscal sobre Subsanación de Error Sustancial en el Tribunal Municipal Popular de Camagüey que se radicó con el número novecientos treinta y siete de dos mil diez.
+
+RESULTANDO: Que la referida Sala de lo Civil, de lo Administrativo y de lo Laboral del Tribunal Provincial Popular de Camagüey dictó la sentencia recu­ rrida que en su parte dispositiva dice: FALLAMOS: Que declaramos sin lugar el recurso de apelación. Con imposición de costas.
+
+RESULTANDO: Que contra la expresada sentencia la parte recurrente esta­ bleció recurso de casación dentro del término legal, elevándose por el tribunal a esta sala, previo emplazamiento de las partes, la que admitió el recurso, haciendo constar que la parte recurrente se personó en tiempo y forma e igual­mente la parte no recurrente el Fiscal.
+
+RESULTANDO: Que, habiéndose solicitado vista, se señaló fecha para su celebración la que se efectuó en la forma que aparece en el acta levantada al efecto.
+
+LA SALA DE LO CIVIL Y DE LO ADMINISTRATIVO DEL TRIBUNAL SUPRE­ MO POPULAR RESOLVIÓ:
+
+CONSIDERANDO: Que los motivos primero y segundo del recurso ampa­ rados en el ordinal noveno del artículo seiscientos treinta de la Ley de Pro­ cedimiento Civil, Administrativo, Laboral y Económico no pueden prosperar, ya que para apreciar la ocurrencia de error, con trascendencia al fallo en la apreciación de una prueba, es preciso demostrar que se haya dejado de reconocer la eficacia que la ley le atribuye o valorado de modo irracional o arbitrario, siempre que, en ambos casos, sea suficiente por sí o con relación a otras igualmente válidas para tener por justificada una situación de hecho a favor del recurrente distinta a la que se hubiera tomado en cuenta para dictar sentencia y, en el caso, no cabe admitir que aquellas a las que los motivos se refieren, consistentes en Certificaciones de Nacimiento de la recurrente y su madre y de Matrimonio de los padres de la inconforme obrantes en fojas tres, cinco y treinta y seis del proceso y Resolución número mil trescientos ochenta y cinco del Registro del Estado Civil de Camagüey, y la testifical, no hayan sido tenidas en cuenta por la Sala, ni que al valorarlas lo haya hecho de modo arbitrario, sino que reconociéndoles virtualidad probatoria a su con­ tenido deriva de estas distinta conclusión de la que deduce la recurrente, en cuanto a que no quedó acreditado el error que se aduce, amén del carácter material de los errores cuya subsanación se interesa en el acta de inscripción de nacimiento de YSG en cuanto al lugar de nacimiento de su progenitora, el primer apellido de esta que es Gt en lugar de Gl y su nombre A por E, siendo además en extremo significativo que dicha inscripción fue practicada en vir­ tud de declaración de sus padres, lo que indica claramente la necesidad de probar de manera contundente la existencia de los señalados errores, cuando precisamente es en el nombre y lugar de nacimiento de uno los progenitores, y en consecuencia deben desestimarse los motivos estudiados.
+
+CONSIDERANDO: Que, conforme se establece en el artículo ciento cincuen­ ta y cinco del Reglamento de la Ley del Registro del Estado Civil, se estiman materiales los errores u omisiones que no afectan sustancialmente el acto a que se refiere y que, por lo tanto, no alteran la identidad de la persona ins­ cripta, y para su determinación deben tenerse en cuenta múltiples factores, tales como: las circunstancias concurrentes, el momento cronológico en que se efectuó la inscripción, el valor de las pruebas aportadas y el principio de verdad material a la cual, en todos los supuestos, debe arribar el registrador, y si bien en este artículo el legislador ha querido precisar y ampliar la gama de los errores a subsanar, ello no significa que no existan otros que puedan clasi­ ficarse como materiales, pues la realidad cotidiana es más rica que cualquier norma jurídica; a tales efectos se consideran materiales los advertidos en el asiento de nacimiento, los errores u omisiones referidos al lugar del nacimien­ to, que dada su formulación general, puede aplicarse tanto al inscripto como a los padres o abuelos y los errores u omisiones de letras o sílabas en los nombres y apellidos del inscripto o de sus padres o abuelos; a tales efectos el registrador podrá subsanar cualquier error u omisión en letras o sílabas tanto en los nombres como en los apellidos del inscripto, de sus padres o abuelos, bajo los siguientes presupuestos: que la rectificación pretendida en los nom­ bres o apellidos guarden semejanza en cuanto a su pronunciación con los originalmente registrados y que existan elementos de prueba suficientes que permitan al funcionario actuante llegar a la verdad, previa valoración y con­ cordancia de otros datos del asiento registral; por otra parte el artículo ciento cincuenta y seis establece que el Registrador, a su juicio, podrá subsanar los errores u omisiones que, sin estar relacionados en el artículo ciento cincuen­ ta y cinco, no alteren sustancialmente el hecho o acto registrado o produzca confusión o duplicidad en la identidad de la persona; de lo expresado se ad­ vierte que el motivo tercero del recurso razonado sobre la base del apartado primero del artículo seiscientos treinta de la Ley de Procedimiento, Civil, Ad­ ministrativo, Laboral y Económico es infundado, pues al aducirse la vulnera­ ción por falta de aplicación del último precepto citado no tiene en cuenta la recurrente que la potestad calificadora del Registrador no puede enervar la facultad del juzgador de decidir de manera contraria, cuando en el ejercicio de tal facultad se han vulnerado los preceptos que la fundamentan como en el presente ocurre al calificar como sustanciales errores que no lo son, de ahí que sea forzoso declarar la improcedencia del motivo que se examina.
+
+CONSIDERANDO: Que, por lo expuesto en los considerandos precedentes es forzoso colegir que el recurso establecido debe ser desestimado.
+
+FALLAMOS: Declaramos sin lugar el recurso de casación. Con costas.
+
+Ponente: Carlos M. Díaz Tenreiro Jueces: Andrés R. Bolaños Gassó y Rosa Salas Polledo
