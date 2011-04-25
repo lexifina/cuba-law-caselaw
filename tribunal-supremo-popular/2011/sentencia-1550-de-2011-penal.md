@@ -1,0 +1,46 @@
+---
+court: "Tribunal Supremo Popular"
+date: 2011-04-25
+number: "Sentencia No. 1550"
+url: "https://web.archive.org/web/20260508123053/http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2011.pdf"
+source: "Boletín del Tribunal Supremo Popular 2011 (copia del Internet Archive de http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2011.pdf)"
+original_url: "http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2011.pdf"
+sala: "Sala de lo Penal"
+materia: "Materia Penal"
+topic: "No correspondencia entre hechos y pruebas"
+ponente: "Tomás Betancourt Peña"
+---
+
+# Sentencia No. 1550, de 25 de abril de 2011, Sala de lo Penal
+
+**No correspondencia entre hechos y pruebas**
+
+Constituye una falta de las garantías esenciales del proceso que las afirmaciones de los hechos declarados probados en la sentencia tengan una base totalmente subjetiva, al no existir la debida correlación entre lo que consta consignado en el acta de juicio oral y lo devenido de las pruebas practicadas.
+
+VISTO: Ante la Sala de lo Penal del Tribunal Supremo Popular el recurso de casación por quebrantamiento de forma e infracción de ley establecido por el acusado YTM contra la sentencia número quinientos treinta y uno de dos mil diez, dictada por la Sala de lo Penal del Tribunal Provincial Popular de Cienfuegos en la causa número cuatrocientos ochenta del año dos mil diez, seguida por los delitos de homicidio y lesiones en ocasión de conducir vehículos por la vía pública.
+
+RESULTANDO: Que la Sala de lo Penal del Tribunal Provincial Popular de Cienfuegos declaró probado el siguiente hecho: Probado que el acusado YTM el día quince de junio del pasado año dos mil ocho en el horario aproximado de las ocho y treinta de la noche conducía un jeep modelo GAZ sesenta y nueve con matrícula de circulación FSB seiscientos noventa y seis que pertenecía a la Empresa de Piensos de Cienfuegos amparado en la licencia de conducción número seis, cero, dos, nueve, cero, ocho, de categoría A y B, por la carretera que conduce de CaC en su senda derecha a una velocidad de cincuenta kilómetros por hora, con destino a C y específicamente en el lugar conocido por “EG” ubicado en el propio mdC, pdC, lugar donde existe una vía recta, con doble sentido de circulación, con senda o carril para ambos lados de siete metros con diez centímetros de ancho, pavimentada en regular estado de conservación, discurría en sentido contrario al que circulaba este acusado un vehículo, que no pudo ser determinado durante las investigaciones, con las luces encendidas, lo que hizo que el acusado TM se deslumbrara y en ese preciso momento descuidó la permanente atención que debe mantener todo conductor de vehículos frente al volante e impactó por la parte trasera a una bicicleta de color naranja, de fabricación rusa, que transitaba por el propio tramo de vía descrito pero en el mismo sentido de circulación del jeep, que era conducida por el también acusado OCV el cual lo hacía a una distancia de dos metros con ochenta y cinco centímetros de distancia con respecto al borde de la calzada, sin poseer los sistemas de freno e iluminación establecidos para su tráfico en el horario de la noche, por lo que no se encontraba apto para circular por las vías públicas de nuestro país. Producto del impacto mencionado salió despedida de la parte trasera del ciclo la pasajera AGP, esposa del acusado CV, y se proyectó contra la carretera a ocho metros de distancia del lugar del impacto y le ocasionó contusión cerebral severa y fractura de la base del cráneo que la llevó a la muerte inmediata, al también pasajero OACB le provocó fractura de tibia del miembro inferior derecho, la cual requirió tratamiento médico para su curación y en este caso el acusado CV sufrió una herida de aproximadamente cinco centímetros en región parietal del propio impacto. Debido al impacto descrito ambos vehículos sufrieron daños pero ninguno de los propietarios está afectado económicamente en este sentido.
+
+La ciudadana AGP al fallecer no tenía bajo su abrigo económico a ninguna persona y sus familiares no están afectados económicamente por ningún concepto.
+
+El acusado YTM, de las generales anteriormente consignadas, tiene buena conducta social, participa activamente en las actividades y tareas de las organizaciones de masas y sociales, se relaciona adecuadamente con los vecinos, posee una adecuada conducta en su lugar de residencia y no le constan antecedentes penales.
+
+El acusado ODEMI CV, de las generales anteriormente consignadas, tiene buena conducta social, participa activamente en las actividades y tareas de las organizaciones de masas y sociales, se relaciona adecuadamente con los vecinos, posee una adecuada conducta en su lugar de residencia y no le constan antecedentes penales.
+
+RESULTANDO: Que el Tribunal Provincial Popular calificó los hechos que declaró probados en cuanto al recurrente como constitutivos de los delitos de homicidio y lesiones en ocasión de conducir vehículos por la vía pública, previsto y sancionado en los artículos ciento setenta y siete y ciento setenta y ocho apartados uno y tres en relación con el artículo diez apartado uno inciso b), todos del Código Penal, con infracción de lo establecido en los artículos noventa y siete apartado uno y ciento setenta y tres apartado seis del Código de vialidad y tránsito, y sin la concurrencia de circunstancias modificativas de la responsabilidad penal, impuso al acusado TM la sanción de cinco años de privación de libertad subsidiada por trabajo correccional sin internamiento, con las accesorias del caso y sin que hiciera pronunciamiento en cuanto a responsabilidad civil.
+
+RESULTANDO: Que el recurso de casación por quebrantamiento de forma se establece al amparo del ordinal cuarto del artículo setenta de la Ley de Procedimiento Penal.
+
+RESULTANDO: Que el recurso de casación por infracción de ley se establece al amparo del ordinal primero del artículo sesenta y nueve de la Ley de Procedimiento Penal.
+
+RESULTANDO: Que el recurrente no solicitó la celebración de vista.
+
+LA SALA DE LO PENAL DEL TRIBUNAL SUPREMO POPULAR RESOLVIÓ:
+
+CONSIDERANDO: Que revisadas las actuaciones judiciales de la causa y habiéndose cumplido los trámites y requisitos procesales establecidos en la Ley de Procedimiento Penal, el recurso fue admitido oportunamente.
+
+CONSIDERANDO: Que una de las obligaciones que tienen los juzgadores, en aras de garantizar el equilibrio entre las partes y con ello cumplir con las exigencias del debido proceso penal, es que los hechos que establezca como probados en sus sentencias tengan especial coherencia e identificación con el resultado de las pruebas practicadas en el acto del juicio oral, momento cumbre del proceso, de tal suerte que se produzca una inquebrantable correspondencia entre el material probatorio obtenido en el plenario, los sucesos narrados y la evaluación crítica que de las pruebas se realicen, determinantes de la convicción a la que arribó la sala, garantizando de esta forma que se cumpla con las exigencias que impone el artículo trescientos cincuenta y siete de la Ley de Procedimiento Penal y su complementario acuerdo ciento setenta y dos de mil novecientos ochenta y cinco, del Consejo de Gobierno del Tribunal Supremo Popular, pero esa correlación también tiene como presupuesto la necesaria objetividad en los análisis que efectúen los jueces, desterrando cualquier valoración ilógica e incongruente de ese material probatorio obtenido. Y como en el caso sometido a nuestro examen se afirma por la sala que el acusado como consecuencia del deslumbramiento del que fue objeto por otro vehículo que en sentido contrario circulaba, no redujo ni detuvo la marcha y perdió el control del que guiaba, colocando una de las causas desencadenantes del fatal accidente, sin que esa aseveración haya emergido de ninguno de los medios de pruebas practicados en el juicio oral, ni se razone en la parte destinada a la evaluación de las pruebas por qué los juzgadores llegaron a esa convicción, toda vez que en el resultando destinado a ello solo se advierte una descripción de las pruebas practicadas, lo que es ajeno al espíritu y propósito del acuerdo antes apuntado que exige la motivación de esa convicción a los jueces, en tanto esas afirmaciones tienen una base totalmente subjetiva, al no existir la debida correlación entre lo que consta consignado en el acta de juicio oral devenido de las pruebas practicadas, el relato de los hechos declarados probados y la valoración de las pruebas practicadas, y como ello constituye una infracción de las garantías esenciales del proceso, resulta procedente acoger la casación de oficio conforme lo dispone el artículo setenta y nueve de la Ley de Procedimiento Penal; y dada la forma en que se resuelve no se entra a dilucidar el motivo de fondo alegado por el acusado.
+
+FALLAMOS: Declarar la casación de oficio y se dispone anular la sentencia número quinientos treinta y uno de dos mil diez, dictada por la Sala de lo Penal del Tribunal Provincial Popular de Cienfuegos en la causa número cuatrocientos ochenta del año dos mil diez, para que se dicte una nueva sentencia en la que se resuelvan las dificultades observadas.
+
+Ponente: Tomás Betancourt Peña Jueces: Héctor F. Hernández Sosa, Isabel Acosta Sánchez, Luis R. Molina Hernández y Consuelo Pérez Echeverría
