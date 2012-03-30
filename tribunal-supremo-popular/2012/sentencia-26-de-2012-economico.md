@@ -1,0 +1,33 @@
+---
+court: "Tribunal Supremo Popular"
+date: 2012-03-30
+number: "Sentencia No. 26"
+url: "https://web.archive.org/web/20260508123358/http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2012.pdf"
+source: "Boletín del Tribunal Supremo Popular 2012 (copia del Internet Archive de http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2012.pdf)"
+original_url: "http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2012.pdf"
+sala: "Sala de lo Económico"
+materia: "Materia Económica"
+topic: "La incongruencia de la sentencia"
+---
+
+# Sentencia No. 26, de 30 de marzo de 2012, Sala de lo Económico
+
+**La incongruencia de la sentencia**
+
+La incongruencia de la sentencia como causal de impugnación solo se produce cuando esta rebasa lo pretendido al conceder más o contraerse a cuestión distinta a la interesada o, por omisa al respecto, que no acontece cuando se acoge íntegramente la pretensión deducida por el actor, cuestión distinta a la eficacia probatoria de los documentos aportados al proceso.
+
+VISTO: Por la Sala de lo Económico del Tribunal Supremo Popular el expediente número cincuenta y nueve de dos mil doce, correspondiente al recurso de casación interpuesto por el M.Sc. MRON, a nombre y en representación de la Organización Básica Eléctrica de Camagüey (OBE), perteneciente a la Unión Eléctrica, con domicilio legal en Circunvalación Norte, kilómetro cuatro y medio, en la provincia de Camagüey, contra la Sentencia número doscientos sesenta y cinco, de veintiséis de diciembre de dos mil once, dictada por la Sala de lo Económico del Tribunal Provincial Popular de Camagüey, en el expediente de su radicación número trescientos cuarenta y cuatro del propio año, correspondiente al Proceso Ordinario promovido por la Empresa de Servicios Técnicos Industriales, Sucursal Camagüey (ZETI), subordinada al Ministerio de Comercio Interior, con domicilio legal en Avenida Finlay, kilómetro cuatro y medio, municipio Camagüey y provincia de igual nombre, el cual tuvo por objeto el reintegro de suma de dinero por cobro indebido.
+
+La Sala de lo Económico del Tribunal Supremo Popular resolvió:
+
+CONSIDERANDO: Que el motivo primero del recurso, al amparo del inciso uno del artículo seiscientos treinta de la Ley de Procedimiento Civil, Administrativo, Laboral y Económico, no puede prosperar habida cuenta de que no padece la sentencia impugnada la infracción en la aplicación de la norma que acusa el recurrente; ante todo, porque no precisa el precepto infringido, como ha menester, con alusión genérica a la Ley Eléctrica número mil doscientos ochenta y siete, de dos de enero de mil novecientos setenta y cinco, en la que respecto a la cuestión objeto de la litis, la rescisión del contrato de servicio eléctrico se produce por voluntad del usuario o por decisión de la empresa eléctrica con motivo del incumplimiento, por parte de aquel, de cualesquiera de las obligaciones que le incumben de conformidad con dicha norma y los reglamentos, sin sujeción a otros requerimientos, de ahí que no comprenda presuntas ilegalidades concomitantes en que incurriera el usuario del servicio, en cuyo caso, además, se le exigirá la responsabilidad penal, civil o administrativa correspondiente, conforme a los dictados del artículo veinte de la norma que se reputa infringida, a más de que sustentada la relación entre las partes en el contrato de servicio eléctrico a los consumidores no residenciales, número ciento ocho cero uno treinta y dos cuarenta y cinco, de dos de febrero de dos mil diez, no comprendida en el anexo la dependencia a que se remite el cobro de la tarifa mensual correspondiente por el servicio recibido, cuya devolución por indebido fue el objeto del proceso, al resultar dicho contrato la ley material de aplicación entre las partes, carece de sustento legal la posición asumida por la entidad ahora recurrente, otrora demandada en la instancia, que inútilmente ahora procura hacer valer con el motivo de impugnación objeto de examen que, en consecuencia debe ser desestimado.
+
+CONSIDERANDO: Que el motivo tercero del recurso, al amparo del ordinal noveno del artículo seiscientos treinta de la Ley de Procedimiento Civil, Administrativo, Laboral y Económico, debe correr igual suerte que el anterior, habida cuenta de que el cuestionamiento sobre la estimación de la resultancia de las pruebas aportadas al proceso carece de entidad suficiente como para desmerecer el juicio de los juzgadores en la instancia, sustentado válidamente este último en los fundamentos de la resolución controvertida, con cuya impugnación pretende infructuosamente la recurrente suplir con su criterio el de los jueces de instancia, desconociendo que es exclusivamente a ellos a quienes único les viene atribuida dicha facultad, que no tenido en cuenta provoca forzosamente su desestimación.
+
+CONSIDERANDO: Que el segundo de los motivos del recurso, al amparo del ordinal segundo de la Ley de Procedimiento Civil, Administrativo, Laboral y Económico, corre igual suerte que los anteriores, habida cuenta de que la sentencia recurrida no padece de la incongruencia a que se refiere la causal esgrimida por el recurrente, autorizante de la impugnación deducida, que solo se produce cuando el pronunciamiento resolutivo de la sentencia impugnada rebasa lo pretendido al conceder más o contraerse a cuestión distinta a la interesada o por omisa al respecto, que no acontece en el presente caso en que, en la parte dispositiva de la sentencia de instancia, se acogió íntegramente la pretensión deducida por el actor con la demanda, que es cuestión distinta a la eficacia probatoria de los documentos aportados al proceso que en su estimación o desestimación, corren la suerte indicada en el apartado precedente, que no tenido en cuenta, impide el éxito del motivo.
+
+CONSIDERANDO: Que por lo precedentemente expuesto es procedente la desestimación del recurso establecido.
+
+FALLAMOS: Declarar sin lugar, el recurso de casación interpuesto por el M.Sc. MRON, en representación de la Organización Básica Eléctrica de Camagüey (OBE), perteneciente a la Unión Eléctrica, contra la sentencia número doscientos sesenta y cinco, de veintiséis de diciembre de dos mil once, dictada por la Sala de lo Económico del Tribunal Provincial Popular de Camagüey, en el expediente de su radicación número trescientos cuarenta y cuatro del propio año, correspondiente al proceso ordinario promovido por la Empresa de Servicios Técnicos Industriales Sucursal Camagüey (ZETI), subordinada al Ministerio de Comercio Interior. Con imposición de costas.
+
+Jueces: Liliana Hernández Díaz y Arelys Mendoza Calzado
