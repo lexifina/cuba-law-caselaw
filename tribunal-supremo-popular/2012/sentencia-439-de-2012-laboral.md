@@ -1,0 +1,28 @@
+---
+court: "Tribunal Supremo Popular"
+date: 2012-05-31
+number: "Sentencia No. 439"
+url: "https://web.archive.org/web/20260508123358/http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2012.pdf"
+source: "Boletín del Tribunal Supremo Popular 2012 (copia del Internet Archive de http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2012.pdf)"
+original_url: "http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2012.pdf"
+sala: "Sala de lo Laboral"
+materia: "Materia Laboral"
+topic: "Principio de primacía de la realidad"
+ponente: "Nancy O. Morales González"
+---
+
+# Sentencia No. 439, de 31 de mayo de 2012, Sala de lo Laboral
+
+**Principio de primacía de la realidad**
+
+Ante discordancia entre lo ocurrido en la práctica y lo que surge de documentos o acuerdos, debe darse preeminencia a lo que acontece en el terreno de los hechos.
+
+VISTO: Por la Sala de lo Laboral del Tribunal Supremo Popular el expediente número doscientos noventa y seis de dos mil doce, formado para conocer del procedimiento de revisión promovido por OLP en su carácter de trabajador del Taller de Mantenimiento Fabril perteneciente a la Empresa de Productos Lácteos de Camagüey, de ocupación “Chofer C” y de las generales que constan en los autos del proceso antecedente, representado por el licenciado AGM, contra la sentencia firme número doscientos noventa y nueve de fecha quince de noviembre de dos mil once dictada por el Tribunal Municipal Popular de Camagüey en el expediente número trescientos treinta y seis del año dos mil once resolutoria de la demanda presentada por el referido promovente contra la resolución número uno de fecha treinta y uno de agosto de dos mil once dictada por el órgano de justicia laboral de base correspondiente en el proceso laboral radicado con el número uno de dos mil once, el que tiene por objeto que se declare la nulidad de la combatida sentencia y en su lugar se dicte otra mediante la cual se acceda a su pretensión y se le exonere revocando la sanción de separación definitiva, sea restituido en su centro laboral e indemnizado económicamente.
+
+La Sala de lo Laboral del Tribunal Supremo Popular resolvió:
+
+CONSIDERANDO: Que del examen de este expediente y sus antecedentes no se aprecia que la sentencia impugnada se resienta de improcedencia, ilegalidad, arbitrariedad o injusticia notoria, causas que para la admisión de la solicitud que nos ocupa franquea el artículo setecientos treinta y cuatro de la Ley de Procedimiento Civil, Administrativo, Laboral y Económico, habida cuenta de que el promovente no puede negar su responsabilidad en el hecho imputado porque se demostró fehacientemente con las pruebas de documentos y testifical practicadas, donde consta, en el libro de incidencias de los custodios, que el vehículo que salió del frigorífico de la entidad con los sesenta bultos de cuajada con destino a la Fábrica de Quesos “La Vaquita” era el que conduce el promovente en sus funciones de chofer con matrícula número CSW setecientos noventa y uno, lugar este en el que nunca se recepcionó el referido producto lo que dio lugar a la reclamación por la citada fábrica, al Informe Especial de la Fiscalía Provincial y a la investigación pormenorizada, previa aplicación de la medida cautelar dispuesta por la administración a partir de la fecha de conocimiento de los hechos, y es esta la fecha que debe considerarse a los efectos del dies a quo para contabilizar el término de prescripción, tal y como fue razonado para desestimar el argumento de prescripción de la acción administrativa por el tribunal en la sentencia sindicada y que releva de su reproducción en esta sentencia, hecho que también fue corroborado con la testifical de los agentes de Seguridad y Protección que le dieron salida del frigorífico al referido vehículo, pruebas todas que no se desvirtúan con el conduce emitido a nombre de otro chofer, porque el principio de la primacía de la realidad, que prima en las soluciones de los conflictos en el derecho del trabajo, establece que en caso de discordancia entre lo que ocurre en la práctica y lo que surge de documentos o acuerdos, debe darse preferencia a lo que sucede en el terreno de los hechos, realidad fáctica que tampoco se desvirtúa con el conduce emitido a nombre de otro chofer para proceder al traslado del perdido y sustraído producto; por último resta decirle al promovente que la resolución dictada por la Fiscalía en cuanto a disponer el sobreseimiento del expediente en la jurisdicción penal no incide en el fallo dictado y combatido porque la jurisdicción laboral es independiente de la penal, conforme establece el artículo diecisiete del Decreto-Ley ciento setenta y siete de fecha quince de agosto de mil novecientos noventa y siete, de ahí que no pueda cuestionarse por el revisionista la actuación del tribunal a quo, en consecuencias los hechos fueron valorados por el tribunal de forma justa y adecuada en su sentencia y correctamente tipificada y calificada de grave la violación de la disciplina laboral en la que incurrió el impugnante, razones que nos conducen a desestimar la solicitud de revisión interesada y fallar como a continuación se dirá.
+
+EL TRIBUNAL ACUERDA EL SIGUIENTE FALLO: No haber lugar al procedimiento de revisión solicitado por OLP contra la sentencia número doscientos noventa y nueve del año dos mil once, dictada por el Tribunal Municipal Popular de Camagüey, en el Expediente número trescientos treinta y seis del año dos mil once; con la advertencia a las partes de que contra lo resuelto no procede recurso alguno. Sin imposición de costas.
+
+Ponente: Nancy O. Morales González Jueces: Vivian Aguilar Pascaud y Belarmino Domínguez Almaguer
