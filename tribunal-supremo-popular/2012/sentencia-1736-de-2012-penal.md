@@ -1,0 +1,40 @@
+---
+court: "Tribunal Supremo Popular"
+date: 2012-07-19
+number: "Sentencia No. 1736"
+url: "https://web.archive.org/web/20260508123358/http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2012.pdf"
+source: "Boletín del Tribunal Supremo Popular 2012 (copia del Internet Archive de http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2012.pdf)"
+original_url: "http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2012.pdf"
+sala: "Sala de lo Penal"
+materia: "Materia Penal"
+topic: "Sacrificio ilegal de ganado mayor"
+ponente: "Gladys M. Hernández de Armas"
+---
+
+# Sentencia No. 1736, de 19 de julio de 2012, Sala de lo Penal
+
+**Sacrificio ilegal de ganado mayor**
+
+Acusado que, luego de romper una cerca, entró a un cuarto de una vaquería y dio muerte en el lugar a cinco vacas, con el propósito de adueñarse de sus carnes.
+
+VISTOS: Ante la Sala de lo Penal del Tribunal Supremo Popular los recursos de casación por Quebrantamiento de Forma e Infracción de Ley, establecidos por los acusados MRP y YGMO, contra la sentencia número 7 del 2012, dictada por la Sala Primera de lo Penal del Tribunal Provincial Popular de Matanzas, en la causa número 388 del año 2011, seguida por los delitos de robo con fuerza en las cosas y sacrificio ilegal de ganado mayor y venta de sus carnes.
+
+RESULTANDO: Que se da por reproducido el hecho declarado probado por el tribunal de instancia, pues su conocimiento no resulta indispensable para la resolución de recurso.
+
+RESULTANDO: Que el Tribunal Provincial Popular calificó los hechos que declaró probados como constitutivos de los delitos de robo con fuerza en las cosas y sacrificio ilegal de ganado mayor y venta de sus carnes previstos y sancionados en los artículos 328 apartado 1 inciso a) y apartado 2 inciso ch) y 240 apartados 1, 2 y 5 en relación con el Artículo 11 apartado 1 respectivamente del Código Penal con la concurrencia de la circunstancia agravante de la responsabilidad penal del Artículo 53 inciso h) del Código Penal e impuso al acusado MRP por el delito de robo con fuerza en las cosas cinco años de privación de libertad, por el delito de sacrificio ilegal de ganado mayor y venta de sus carnes de carácter continuado ocho años de privación de libertad y como sanción conjunta ocho años de privación de libertad y al acusado YGMO por el delito de robo con fuerza en las cosas tres años de privación de libertad, por el delito de sacrificio ilegal de ganado mayor y venta de sus carnes de carácter continuado cinco años de privación de libertad y como sanción conjunta seis años de privación de libertad con las accesorias del caso.
+
+LA SALA DE LO PENAL DEL TRIBUNAL SUPREMO POPULAR RESOLVIÓ:
+
+CONSIDERANDO: Que no puede estimarse que la sentencia combatida haya incurrido en los vicios de omisión como lo atribuye el recurrente YGMO, ya que de su resultancia probatoria, constan todos aquellos detalles necesarios para hacer la calificación jurídica procedente, asimismo, la expresada sentencia contiene la descripción de cada uno de los actos ejecutados por el acusado en su acción antijurídica, de forma tan comprensiva que no ofrece dudas, sin que viniera obligado a la minuciosidad del detalle, en consecuencia se rechaza el motivo de forma que al amparo del ordinal cuarto del Artículo setenta de la Ley de Procedimiento Penal interpuso.
+
+CONSIDERANDO: Que el motivo de forma del recurso, establecido por el recurrente MRP al amparo del ordinal sexto del Artículo setenta de la Ley de Procedimiento Penal, no puede prosperar, porque su fundamentación se basa en la apreciación muy subjetiva de la prueba hecha por la Sala de instancia, la cual es colegiada y libre para acoger aquellas pruebas que le hayan formado convicción sobre la comisión del hecho punible ventilado, y como en casación no es factible atacar el resultando probado de la sentencia y en el caso que nos ocupa, en la sentencia no se penó un delito más grave que el cometido, sino que el relato de hechos guarda relación con la primera de las conclusiones hechas por el fiscal, resulta improcedente el motivo de forma alegado.
+
+CONSIDERANDO: Que habiendo narrado el Tribunal de instancia en el apartado A que el recurrente YGMO con conocimiento de que una vaca de su propiedad tenía fracturada la pelvis y la pata izquierda trasera, procedió, sin ponerlo en conocimiento de la autoridad competente a darle muerte, es evidente que tal actuar corporifica el delito de sacrificio ilegal de ganado mayor y venta de sus carnes del apartado cinco del Artículo doscientos cuarenta del Código Penal calificado, pero subsumido dentro de la modalidad del delito continuado apreciada por la Sala del juicio por haber realizado este recurrente otra acción comprendida en el mismo precepto legal, sucesiva, perfecta y objetivamente independiente, en tiempos distintos y obedeciendo a una sola determinación criminal y no el de otras conductas que implican peligro para la salud pública que sin razón alguna alega, lo que obliga a rechazar el motivo de fondo que al amparo del ordinal tercero del Artículo sesenta y nueve de la Ley de Procedimiento Penal interpuso este impugnante.
+
+CONSIDERANDO: Que la acción del recurrente MRP de cortar el lateral izquierdo de la cerca perimetral de un cuartón de una vaquería creando una oquedad por donde entró junto al otro acusado y darle muerte en el lugar a cinco vacas con el propósito de apoderarse de sus carnes, evidencia que ha dispuesto de manera ilegal de bienes que no le pertenecen y, por tanto, viola dos preceptos legales distintos, primero comete el delito de robo cuando entra al lugar por una vía no destinada al efecto y se adueña de animales pertenecientes a una vaquería y después el de sacrificio cuando les da muerte y se apodera de sus carnes; de manera que no puede alegarse la inexistencia del delito de robo como pretende el impugnante, sin embargo le asiste razón cuando plantea que no se corporifica en ese actuar el delito de carácter continuado como calificó erradamente la Sala, pues en el caso en examen sí consta que el recurrente en horas de la madrugada le dio muerte a cinco vacas en un mismo lugar y aunque no lo precisa, se infiere que fue de manera sucesiva, en tales hechos estamos en presencia del delito único, con pluralidad de actos, o sea, de diversos momentos o etapas de una acción integrada por cinco actos materiales de sacrificio que guardan entre sí una perfecta cohesión y que juntos lo constituyen, y no el de sacrificio de carácter continuado, pero como ese yerro no tuvo trascendencia al fallo, porque tratándose de un delito cuyo marco penal discurre de tres a ocho años de privación de libertad, en el que luego de apreciar todas las reglas de adecuación concurrentes en el caso, no resulta excesiva la sanción de ocho años de privación de libertad impuesta, por el contrario, es justa y merecida, procede rechazar los dos motivos del recurso interpuesto en virtud del ordinal tercero del Artículo sesenta y nueve de la ley de trámites.
+
+CONSIDERANDO: Que como en el caso del recurrente YGMO la sanción de seis años de privación como conjunta por los delitos de robo con fuerza en las cosas y sacrificio ilegal de ganado mayor y venta de sus carnes de carácter continuado calificados, se adecua a las circunstancias del hecho y las condiciones personales del acusado, no puede alegarse con éxito que el tribunal no actuó con ponderación y equidad al hacer uso de su arbitrio punitivo, lo que conlleva a la desestimación del motivo de fondo establecido con amparo en el ordinal sexto del artículo sesenta y nueve de la ley rituaria.
+
+EL TRIBUNAL ACUERDA EL SIGUIENTE FALLO: Declarar sin lugar los recursos de casación por Quebrantamiento de Forma e Infracción de Ley, establecidos por los acusados MRP y YGMO contra la sentencia número 7 del año 2012, dictada por la Sala Primera de lo Penal del Tribunal Provincial Popular de Matanzas, la que se confirma en todas sus partes.
+
+Ponente: Gladys M. Hernández de Armas Jueces: Maricela Sosa Ravelo, Vicente J. Peguero Pérez, Jacinto Calderín Linares y Yolanda de Jesús Galbán
