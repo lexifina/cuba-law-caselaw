@@ -1,0 +1,34 @@
+---
+court: "Tribunal Supremo Popular"
+date: 2013-05-20
+number: "Sentencia No. 1115"
+url: "https://web.archive.org/web/20260508123309/http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2013.pdf"
+source: "Boletín del Tribunal Supremo Popular 2013 (copia del Internet Archive de http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2013.pdf)"
+original_url: "http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2013.pdf"
+sala: "Sala de lo Penal"
+materia: "Materia Penal"
+topic: "Semejanzas y diferencias entre los delitos de malversación y apropiación indebida"
+ponente: "Maricela Sosa Ravelo"
+---
+
+# Sentencia No. 1115, de 20 de mayo de 2013, Sala de lo Penal
+
+**Semejanzas y diferencias entre los delitos de malversación y apropiación indebida**
+
+Ambas tipicidades delictivas tienen como elementos comunes la posesión de los bienes, se ubican en el título de los delitos contra los derechos patrimoniales, se cometen intencionalmente, y los verbos rectores son apropiarse o consentir que otro se apropie de los bienes; sin embargo, cuando los bienes muebles que recibía el acusado no están basado en un acto de confianza temporal, sino motivados por un acto impuesto por razón de su cargo y de su contenido de trabajo, el delito que se configura es el de malversación y no el de apropiación indebida.
+
+VISTO: Ante la Sala de lo Penal del Tribunal Supremo Popular los recursos de casación por Quebrantamiento de Forma e Infracción de Ley, establecidos por los acusados JLCC y RGS, contra la sentencia número nueve de dos mil trece, dictada por la Sala de los Delitos contra la Seguridad del Estado del Tribunal Provincial Popular de Santiago de Cuba, en la causa número doscientos treinta y ocho del año dos mil doce, seguida por los delitos de malversación e incumplimiento del deber de preservar los bienes de entidades económicas.
+
+RESULTANDO: Que el Tribunal Provincial Popular calificó los hechos que declaró probados como constitutivos de los delitos de malversación e incumplimiento del deber de preservar los bienes de entidades económicas, previstos en los artículos 336.1.2 y 222.1 todos del Código penal, sin la concurrencia de circunstancias modificativas de la responsabilidad penal e impuso al acusado JLCC la sanción de diez años de privación de libertad y al acusado RGS la sanción de un año de privación de libertad subsidiada por limitación de libertad, con las accesorias del caso.
+
+LA SALA DE LO PENAL DEL TRIBUNAL SUPREMO POPULAR RESOLVIÓ:
+
+CONSIDERANDO: Que una sentencia es oscura, cuando en la narrativa del primero de los resultandos omite elementos trascendentes para la calificación de los hechos, de la participación o de cualesquiera de las otras circunstancias que deben ser calificadas; o cuando sin omitirlos, los describe de forma confusa, incomprensible o contradictoria, de modo que dificulta su cabal entendimiento, e impide al órgano de casación ejercer el control que de acuerdo con la ley y los principios rigen este recurso, sin embargo, la oscuridad que el recurrente RGS señala que no está presente en el caso, porque consta descrito en el componente histórico de la resolución, que estando obligado a hacerlo por razón de su cargo, no mantuvo el seguimiento y control de los movimientos y salidas de los productos, no supervisó ni registró como le correspondía las operaciones económicas en el submayor del inventario y estados financieros, no realizó las conciliaciones de las transferencias realizadas en el almacén central con los diferentes distritos y unidades básicas, conductas omisivas que facilitaron la actuación del coacusado JLCC, aspectos que son suficientes para evaluar y considerar de acertadas las consideraciones jurídicas que realizó el tribunal de juicio sobre su responsabilidad penal y la afirmación que realizara sobre el desconocimiento de los actos ilícitos del reo JL, solo tienen trascendencia para exonerarlo de la responsabilidad de un delito de mayor entidad como el de malversación, pero no para el calificado por la sala de juicio, en consecuencia se rechaza el único motivo de forma interpuesto al amparo del Artículo 70.4 de la Ley de Procedimiento Penal.
+
+CONSIDERANDO: Que no le asiste razón al recurrente JLCC, en el motivo que alega a tenor de lo establecido en el ordinal tercero del artículo sesenta y nueve de la Ley de Procedimiento Penal, al plantear que los hechos narrados por el tribunal de juicio no integran el delito de malversación del Artículo 336.1.2 del Código penal sino el de apropiación indebida del Artículo 335 del propio cuerpo legal, porque si bien ambas tipicidades delictivas tienen como elementos comunes la posesión de los bienes, se ubican en el título de los delitos contra los derechos patrimoniales, se cometen intencionalmente, y los verbos rectores son apropiarse o consentir que otro se apropie de los bienes; en el caso de autos los bienes muebles que recibía el acusado no estaban basados en un acto de confianza temporal que es lo característico en la apropiación indebida, sino que tal y como consta en el hecho probado el cuidado de estos estaba motivado, por un acto impuesto por razón de su cargo y de su contenido de trabajo, por tanto es correcta la calificación de malversación otorgada por el tribunal de instancia.
+
+CONSIDERANDO: Que no le asiste razón al acusado RGS, en el motivo establecido por infracción de ley al amparo del Artículo 69.6 de la Ley de Procedimiento Penal, en el que denuncia el incumplimiento de las reglas de adecuación, porque en el caso en examen, para el delito calificado por el tribunal de instancia no concurren las reglas previstas en los artículos 9.3 y 48 del Código penal, porque las acciones omisivas desarrolladas por él, no fueron por imprudencia sino por negligencia en el cumplimiento de sus funciones establecidas por razón del cargo, en consecuencia también fue correcta la apreciación en su contra de la multirreincidencia prevista en el Artículo 55.2.3ch), y visto que la sanción principal impuesta en extensión y cualidad es adecuada y que las accesorias también están en correspondencia con los hechos cometidos y su conducta, se desestima el recurso. Igual suerte debe correr el presentado por el acusado JLCC, en tanto constando de la sentencia que el tribunal no dio por sentado la procedencia lícita del dinero decomisado, es correcta la decisión de despojo adoptada.
+
+EL TRIBUNAL ACUERDA EL SIGUIENTE FALLO: Declarar sin lugar los recursos de casación por Quebrantamiento de Forma e Infracción de Ley, establecidos por los acusados JLCC y RGS contra la sentencia número nueve del año dos mil trece, dictada por la Sala de los Delitos contra la Seguridad del Estado del Tribunal Provincial Popular de Santiago de Cuba, la que se confirma en todas sus partes.
+
+Ponente: Maricela Sosa Ravelo Jueces: Gladys Cabrera Bermúdez, Isabel Acosta Sánchez, Guillermo M. Hernández Miret y Ezequiel Ramírez Ayala
