@@ -1,0 +1,33 @@
+---
+court: "Tribunal Supremo Popular"
+date: 2013-06-12
+number: "Sentencia No. 89"
+url: "https://web.archive.org/web/20260508123309/http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2013.pdf"
+source: "Boletín del Tribunal Supremo Popular 2013 (copia del Internet Archive de http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2013.pdf)"
+original_url: "http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2013.pdf"
+sala: "Sala de lo Económico"
+materia: "Materia Económica"
+ponente: "Ranulfo A. Andux Alfonso"
+---
+
+# Sentencia No. 89, de 12 de junio de 2013, Sala de lo Económico
+
+Conflicto entre cooperativistas y Cooperativa La demanda interpuesta por el cooperativista dirigida contra la Cooperativa de Créditos y Servicios Fortalecida, a la que está integrado como socio, no puede tener cauce en la vía judicial; corresponde su conocimiento y solución a la Asamblea General, por lo que los tribunales no tienen competencia jurisdiccional, por razón de la materia, para resolver el asunto objeto del conflicto.
+
+VISTO: Por la Sala de lo Económico del Tribunal Supremo Popular, el expediente número ciento sesenta de dos mil trece, correspondiente al recurso de casación interpuesto por HMS, ciudadano cubano, mayor de edad, soltero, pequeño agricultor y vecino de X, Yara, provincia de Granma, representado por la letrada MGA, contra la sentencia número cuarenta y tres, de seis de febrero de dos mil trece, dictada por la Sala de lo Económico del Tribunal Provincial Popular de Granma, en el expediente del proceso ordinario número cuatrocientos cuarenta y cinco de dos mil doce, en el que figuró como demandada la Cooperativa de Créditos y Servicios Fortalecida “Rubén Martínez Villena”, con domicilio legal en calle Ignacio Agramonte número treinta-A, entre Máximo Gómez y Eliodover Áreas, Yara, también en la provincia de Granma, que tuvo por objeto el resarcimiento por incumplimiento de obligación contractual.
+
+RESULTANDO: Que la referida Sala de lo Económico del Tribunal Provincial de Granma, dictó la resolución combatida, cuya parte dispositiva expresa: “FALLAMOS: Declarar sin lugar la demanda interpuesta por el Señor HMS, ciudadano cubano, mayor de edad, usufructuario, vecino de X, Yara, Granma, contra Cooperativa de Créditos y Servicios Fortalecida “Rubén Martínez Villena”, con domicilio legal en calle Ignacio Agramonte número treinta, Yara, Granma, en mérito a los elementos de hecho y fundamentos de derecho expuestos. No se imponen costas procesales”.
+
+RESULTANDO: Que contra la expresada sentencia se estableció recurso de casación dentro del término legal, elevándose las actuaciones a esta Sala, previo emplazamiento a las partes para que se personaran a sostener u oponerse al recurso, lo cual fue verificado oportunamente solo por el recurrente.
+
+RESULTANDO: Que el recurso consta de un único motivo; con amparo en el inciso uno, del artículo seiscientos treinta de la Ley de Procedimiento Civil, Administrativo, Laboral y Económico; acusando infringido el artículo treinta y uno, inciso uno del Decreto Ley trescientos cuatro del dos mil doce, cuyo concepto de la infracción no se reproduce, por la forma en que se resolverá.
+
+RESULTANDO: Que habiéndose solicitado la celebración de vista, efectuada que lo fue esta con la intervención de la representante de la parte recurrente, en la forma que consta en el acta levantada al efecto, quedó el proceso concluso para sentencia.
+
+LA SALA DE LO ECONÓMICO DEL TRIBUNAL SUPREMO POPULAR RESOLVIÓ:
+
+CONSIDERANDO: Que comoquiera que se está en el supuesto de demanda interpuesta por cooperativista dirigida contra la Cooperativa de Créditos y Servicios Fortalecida, a la que está integrado como socio, no puede tener cauce en la vía judicial, como se ha dejado sentado en reiterados pronunciamientos recientes de esta Sala, en razón de que aquella constituye una entidad económico-social, que en su gestión goza de autonomía con respecto al Estado, formada por un colectivo de campesinos cooperativistas, unidos en asociación voluntaria, que tienen la propiedad o el usufructo de sus respectivas tierras, demás medios y de la producción que obtienen y se rige por el principio de decisión colectiva, en la medida en que todos sus actos económicos y sociales, se analizan y deciden en forma democrática, donde la minoría acata y se subordina a lo aprobado por la mayoría en Asamblea General, integrada por todos ellos en igualdad de condiciones, que devienen además de propietarios usuarios de los servicios que generan, controladores de la gestión colectiva y beneficiarios directos de los resultados de la misma, por lo que, constituye el gobierno de esta forma asociativa y, a la vez, es el órgano competente para dirimir sus conflictos internos, que no hayan cabida fuera de ese ámbito, con independencia de la forma o denominación con que se formalicen los compromisos de los cooperativistas, a los fines productivos, que no pueden reputarse de naturaleza contractual, pues su objeto se remite a elementos de una relación previamente determinados por la ley, controlados en su ejecución por el órgano de dirección, subordinado a la aludida Asamblea General, que además ostenta la representación de la persona jurídica que conforman, de cara a otros sujetos económicos con los que se interrelacionan, por lo que de conformidad con la expresa atribución de su conocimiento y solución a la Asamblea General contenida en el artículo sesenta y nueve de la Ley número noventa y cinco, de dos de noviembre de dos mil dos “De las Cooperativas de Producción Agropecuaria y las Cooperativas de Créditos y Servicios” y el procedimiento dispuesto en los artículos setenta y cuatro al setenta y seis del Reglamento General de las últimas, los tribunales no tienen jurisdicción para resolver el asunto objeto del conflicto, en cuya virtud, es procedente, conforme a los dictados del artículo ciento setenta y ocho de la Ley de Procedimiento Civil, Administrativo, Laboral y Económico, decretar la nulidad de todo lo actuado, hasta el trámite de admisión de la demanda y declarar la incompetencia de jurisdicción por razón de la materia a que se refiere el artículo cuatro, de la norma procesal aludida.
+
+FALLAMOS: Declarar LA NULIDAD DE TODO LO ACTUADO, hasta la admisión de la demanda, incluida esta y, retrotraído el proceso hasta ese trámite, declarar la incompetencia de jurisdicción de esta sala y de la de instancia, para conocer del asunto, por razón de la materia. Todo lo que se resuelve en mérito a los fundamentos anteriormente expuestos. Sin imposición de costas procesales.
+
+Ponente: Ranulfo A. Andux Alfonso Jueces: Liliana Hernández Díaz, Adis T. Moiset Hurtado
