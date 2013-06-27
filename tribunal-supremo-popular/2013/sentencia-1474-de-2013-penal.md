@@ -1,0 +1,32 @@
+---
+court: "Tribunal Supremo Popular"
+date: 2013-06-27
+number: "Sentencia No. 1474"
+url: "https://web.archive.org/web/20260508123309/http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2013.pdf"
+source: "Boletín del Tribunal Supremo Popular 2013 (copia del Internet Archive de http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2013.pdf)"
+original_url: "http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2013.pdf"
+sala: "Sala de lo Penal"
+materia: "Materia Penal"
+topic: "Distinción entre los delitos de malversación y de incumplimiento del deber de preservar bienes en entidades económicas"
+ponente: "Maricela Sosa Ravelo"
+---
+
+# Sentencia No. 1474, de 27 de junio de 2013, Sala de lo Penal
+
+**Distinción entre los delitos de malversación y de incumplimiento del deber de preservar bienes en entidades económicas**
+
+Si la acusada, valiéndose de sus funciones de administración, cuidado y disponibilidad, de manera intencional hizo suyos los dineros provenientes de la venta de productos y por concepto de salario, son elementos objetivos y subjetivos que corporifican el delito de malversación y no el de incumplimiento del deber de preservar bienes en entidades económicas, porque este ilícito está reservado para cuando se quebrantan medidas que por su cargo debe observar, y estas omisiones ocasionan daños y perjuicios, pero nunca para quien de manera consciente se apropia de dineros que tiene bajo su custodia.
+
+VISTO: Ante la Sala de lo Penal del Tribunal Supremo Popular el recurso de casación por Quebrantamiento de Forma e Infracción de Ley, establecido por la acusada MIRC, contra la sentencia número cuarenta de dos mil trece, dictada por la Sala Segunda de lo Penal del Tribunal Provincial Popular de Granma, en la causa número cuatrocientos del año dos mil once, seguida por el delito de falsificación de documentos bancarios y de comercio para cometer malversación.
+
+RESULTANDO: Que el Tribunal Provincial Popular calificó los hechos que declaró probados como constitutivos de los delitos de falsificación de documentos bancarios y de comercio para cometer malversación previsto y sancionado en los Artículos 251.1, en relación con el Artículo 250.1, inciso a) y el 336.1.2 en relación con el 10.1 a) del Código penal, con la concurrencia de circunstancias modificativas de la responsabilidad penal e impuso a la acusada MIRC, la sanción de ocho años de privación de libertad con las accesorias del caso.
+
+LA SALA DE LO PENAL DEL TRIBUNAL SUPREMO POPULAR RESOLVIÓ:
+
+CONSIDERANDO: Que del examen de la sentencia y resultado del juicio oral se constata que no le asiste razón a la recurrente en el recurso interpuesto al amparo del Artículo 70.4 de la Ley de Procedimiento Penal, en cuanto no se advierten las contradicciones que denuncia, porque en el hecho probado no se dice que no se entregaran los slips bancarios por las otras tres personas que además de la acusada estaban autorizadas a realizar los depósitos bancarios, porque lo afirmado es que no se dejaba constancia escrita de la devolución y entrega de las copias de los slips bancarios, obrando en la parte destinada a la valoración de las pruebas, visibles en foja 141 del rollo, página 6, renglones cinco, seis y siete de la resolución, que el tribunal de juicio acogió las declaraciones de los testigos RPRB, MMM y LMRS, respecto a la devolución por estos a la encartada de las copias de los slips citados, figurando además en los peritajes caligráficos cómo la acusada falsificó en recibos de efectivo el nombre y firma de otras personas, cómo esos dineros y otros, no fueron depositados en banco. En los apartados A y C de la sentencia no se aprecian omisiones, ni contradicciones, estimándose que lo consignado en ambos permite establecer la forma en que acontecieron los sucesos, el valor que de acuerdo con la documentación contable tenía cada producto incluyendo las aves, cuántas fueron vendidas, cantidad de dinero recaudado en cada venta, la cifra que debía depositarse y la real entregada en banco, funciones de la acusada y los actos que realizó para evitar ser descubierta, el valor que consignó por concepto de salario en el cheque original y su diferencia con la copia que dejó como constancia en la entidad, la extracción del dinero y apropiación del sobrante por parte de la recurrente, y comoquiera que también obra en el segundo resultando y en el acta de juicio oral, cómo este dinero excedente no se reintegró en ninguna de las cuentas contables de la entidad, y por qué otras personas ajenas a la acusada ayudaron a reponer parte de lo defraudado, permiten a este órgano de casación evaluar de forma íntegra la resolución, la responsabilidad penal de la acusada y las consecuencias jurídicas que constan en esta.
+
+CONSIDERANDO: Que en los recursos por infracción de ley es necesario que la recurrente realice sus inconformidades a partir de los hechos declarados probados lo que no acontece en el caso que nos ocupa, toda vez que, estando narrados y valorados los elementos que el tribunal de instancia tuvo en cuenta para declarar que la acusada, valiéndose de sus funciones de administración, cuidado y disponibilidad, de manera intencional hizo suya la totalidad de 108 026 pesos moneda nacional, provenientes de la venta de productos y por concepto de salario, y los actos que de manera consciente realizó en la adulteración de documentos, movimientos contables de manera documental para ocultar sus actos, son elementos objetivos y subjetivos que corporifican el delito de malversación calificado por la sala de instancia y no el de incumplimiento del deber de preservar bienes en entidades económicas planteado porque este ilícito está reservado para cuando por el comisor o comisora se quebrantan medidas que por su cargo debe observar y estas omisiones ocasionan daños y perjuicios, pero nunca para quien de manera consciente se apropia de dineros que tiene bajo su custodia.
+
+EL TRIBUNAL ACUERDA EL SIGUIENTE FALLO: Declarar sin lugar el recurso de casación por Quebrantamiento de Forma e Infracción de Ley, establecido por la acusada MIRC contra la sentencia número cuarenta del año dos mil trece, dictada por la Sala Segunda de lo Penal del Tribunal Provincial Popular de Granma, la que se confirma en todas sus partes.
+
+Ponente: Maricela Sosa Ravelo Jueces: Eulogio A. Roque Díaz, Gladys M. Hernández de Armas, Emilio R. Alfonso Medrano y Domingo Pérez Alonso
