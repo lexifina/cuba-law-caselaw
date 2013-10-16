@@ -1,0 +1,31 @@
+---
+court: "Tribunal Supremo Popular"
+date: 2013-10-16
+number: "Sentencia No. 722"
+url: "https://web.archive.org/web/20260508123309/http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2013.pdf"
+source: "Boletín del Tribunal Supremo Popular 2013 (copia del Internet Archive de http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2013.pdf)"
+original_url: "http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2013.pdf"
+sala: "Sala de lo Laboral"
+materia: "Materia Laboral"
+ponente: "Gustavo Méndez González"
+---
+
+# Sentencia No. 722, de 16 de octubre de 2013, Sala de lo Laboral
+
+Disponibilidad laboral La determinación de las plazas de perfil ocupacional afín al objeto del procedimiento sobre disponibilidad laboral ha de realizarse a partir del análisis de los requisitos establecidos a tal efecto en la legislación vigente.
+
+VISTO: Por la Sala de lo Laboral del Tribunal Supremo Popular el expediente número trescientos cincuenta y tres de dos mil trece, formado para conocer del procedimiento de revisión promovido por la administración de la DIRECCIÓN MUNICIPAL DE JUSTICIA en Perico, representada por su directora, la letrada CAR, contra la sentencia firme número dos, dictada el dieciocho de marzo de dos mil trece, por el Tribunal Municipal Popular de Perico, en el expediente número uno de igual año, que fuera resolutoria de la demanda presentada por la trabajadora NSP, de ocupación “Auxiliar de Registro Civil” contra la resolución número dos, de seis de diciembre de dos mil doce, dictada por el Órgano de Justicia de Base de la referida entidad, en el proceso laboral del mismo número y año de radicación, solicitud cuyo objeto es que se revoque la sentencia combatida y que se dicte otra en su lugar en la que se confirme el proceso de disponibilidad seguido contra la trabajadora.
+
+RESULTANDO: Que en la sentencia combatida se dictó el siguiente fallo: “Que debemos declarar y declaramos con lugar la demanda establecida por NSP en su carácter de trabajadora, contra la resolución número dos de dos mil trece del Órgano de Justicia Laboral de Base perteneciente a la Dirección Municipal de Justicia y por consiguiente contra la resolución de disponibilidad y, en consecuencia, se declara la nulidad de la declaración de disponibilidad de la trabajadora NSP, se retrotrae el procedimiento hasta el momento en que se produjo la declaración de disponibilidad a fin de que se restablezca la legalidad quebrantada, y se dispone el pago de la indemnización correspondiente por el salario dejado de devengar”.
+
+RESULTANDO: Que la promovente formuló la solicitud de revisión razonada en la que mejor convino a los derechos que, según sostiene, le asisten y protegen, esencialmente, que el órgano judicial de instancia se adentró en el derecho de la trabajadora a ocupar la plaza amortizada en relación con las otras dos trabajadoras del mismo perfil analizadas, lo que constituye una cuestión de fondo que le estaba impedida por la naturaleza del proceso de disponibilidad.
+
+RESULTANDO: Que analizadas las razones invocadas por la impugnante para justificar la solicitud de revisión presentada y las actuaciones que obran en los expedientes del Órgano de Justicia Laboral de Base y del Tribunal Municipal Popular, antecedentes del presente expediente, la Sala acordó traer los autos a la vista para resolver en cuanto al procedimiento interesado.
+
+LA SALA DE LO LABORAL DEL TRIBUNAL SUPREMO POPULAR RESOLVIÓ:
+
+CONSIDERANDO: Que durante el proceso de reordenamiento laboral en la Dirección Municipal de Justicia en Perico, fue amortizada una plaza de Oficinista, ante lo cual la administración solicitó al comité de expertos la evaluación de la idoneidad de la trabajadora que la ocupaba, conjuntamente con otras dos trabajadoras que se desempeñaban como Auxiliares de Registro Civil, por considerar que las tres plazas tenían un perfil ocupacional similar, determinación que se opone a lo dispuesto en el inciso b) del artículo uno del Reglamento sobre el tratamiento laboral y salarial aplicable a los trabajadores disponibles e interruptos, regulado en la Resolución treinta y cuatro, de seis de septiembre de dos mil once, del Ministerio de Trabajo y Seguridad Social, en el cual se establecen como plazas de perfil de cargo aquellas en las que se cumplen las tareas afines en determinadas ramas o actividad laboral, con igual nivel de formación técnico-profesional y similares condiciones de trabajo, con independencia de su denominación, circunstancias que deben estar presentes en su totalidad y por esto, en sentido inverso, la carencia de alguna de ellas excluye la posibilidad de enmarcar los puestos en el mismo perfil. Y es que, del examen de la plantilla aprobada, resulta claro que la plaza de “Oficinista”, pese a estar inscrita en la misma categoría ocupacional que las de “Auxiliar de Registro”, requiere el nivel medio, mientras estas exigen poseer nivel medio superior, por lo que no puede ser enmarcada en las de similar perfil a que se refiere el precepto legal antes invocado, extremo que fue analizado con acierto por el órgano judicial de instancia para acoger la demanda presentada por una de las trabajadoras que ocupaba las mencionadas plazas de “Auxiliar de Registro”, declarada disponible. De ahí, que la sentencia combatida en modo alguno padece la improcedencia, arbitrariedad, ilegalidad e injusticia notoria que le atribuye la promovente y que el artículo setecientos treinta y cuatro de la Ley de Procedimiento Civil, Administrativo, Laboral y Económico, establece como causales para la admisión del procedimiento de revisión, en atención a lo que se resuelve como se dirá.
+
+EL TRIBUNAL ACUERDA EL SIGUIENTE FALLO: No haber lugar al procedimiento de revisión solicitado por la administración de la DIRECCIÓN MUNICIPAL DE JUSTICIA en Perico, contra la sentencia firme número dos, dictada el dieciocho de marzo de dos mil trece, por el Tribunal Municipal Popular de Perico, en el expediente número uno de igual año, con el apercibimiento a las partes de que, contra lo resuelto por esta sala, no procede recurso alguno, sin imposición de costas.
+
+Ponente: Gustavo Méndez González Jueces: Nancy O. Morales González y Juan C. Camejo Miranda
