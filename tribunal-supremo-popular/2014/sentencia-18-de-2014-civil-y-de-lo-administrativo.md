@@ -1,0 +1,40 @@
+---
+court: "Tribunal Supremo Popular"
+date: 2014-02-17
+number: "Sentencia No. 18"
+url: "https://web.archive.org/web/20260508123332/http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2014.pdf"
+source: "Boletín del Tribunal Supremo Popular 2014 (copia del Internet Archive de http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2014.pdf)"
+original_url: "http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2014.pdf"
+sala: "Sala de lo Civil y de lo Administrativo"
+materia: "Materia Civil"
+topic: "Sucesión intestada"
+ponente: "Orlando González García"
+---
+
+# Sentencia No. 18, de 17 de febrero de 2014, Sala de lo Civil y de lo Administrativo
+
+**Sucesión intestada**
+
+La vivienda adjudicada al ahora no recurrente califica como bien agropecuario, de conformidad con lo previsto en el Artículo 2 b), del Decreto Ley No. 125, cuya sección tercera otorga exclusiva facultad al Ministerio de la Agricultura para conocer de la transmisión mortis causa de la tierra y bienes agropecuarios y, en consecuencia, no incurrió la sala de instancia en el defecto de jurisdicción que denuncia el recurrente.
+
+VISTO: Por la Sala de lo Civil y de lo Administrativo del Tribunal Supremo Popular, el recurso de casación en materia civil interpuesto por PAD, de profesión pequeño agricultor y vecino de x, Güira de Melena, Artemisa, representado por el licenciado RCD, contra la sentencia número veintitrés, de veintisiete de septiembre de dos mil trece, dictada por la Sala de lo Civil y de lo Administrativo del Tribunal Provincial Popular de Artemisa en el proceso civil ordinario número treinta y uno de dos mil trece, sobre cobro de pesos; promovido por el propio recurrente contra VJAD, de profesión pequeño agricultor y vecino de x, Güira de Melena, Artemisa, que compareció como no recurrente representado por el licenciado CARV.
+
+RESULTANDO: Que la parte dispositiva de la sentencia recurrida dice: FALLAMOS: Que declaramos falta de jurisdicción en el proceso interpuesto por PAD en proceso ordinario sobre cobro de pesos por enriquecimiento indebido contra el demandado VJAD. Sin especial condena de costas.
+
+RESULTANDO: Que contra la expresada sentencia, la parte recurrente estableció recurso de casación dentro del término legal, que fue elevado a esta sala y admitido; por lo que se hace constar que la parte recurrente se personó en tiempo y forma y también la parte no recurrente.
+
+RESULTANDO: Que el recurso consta de un motivo original invocado al amparo del ordinal décimo del artículo seiscientos treinta de la Ley de procedimiento civil, administrativo, laboral y económico, en el que se acusan como infringidos los artículos seis, apartado primero y doscientos veintitrés, apartado primero, ambos de la ley rituaria; veinticuatro del decreto ley número ciento veinticinco; ciento ocho, apartados b) y c) de la Ley general de la vivienda según fueran modificados por el artículo primero del decreto ley número doscientos treinta y tres, en el concepto sucinto de que la sentencia interpelada vulnera los señalados preceptos, aun cuando la vivienda adjudicada a la contraparte constituya un bien agropecuario, ello no desnaturaliza el carácter civil de la acción encaminada al cobro de la participación hereditaria que en relación con dicho inmueble corresponde al recurrente y, en consecuencia, considera que el tribunal incurrió en defecto de jurisdicción; por lo que estima que la sentencia dictada no se ajusta a derecho y debe revocarse.
+
+RESULTANDO: Que solicitada vista, se señaló fecha para su celebración y no se efectuó por la injustificada incomparecencia del recurrente, según consta en el acta levantada al efecto.
+
+LA SALA DE LO CIVIL Y DE LO ADMINISTRATIVO DEL TRIBUNAL SUPREMO POPULAR RESOLVIÓ:
+
+CONSIDERANDO: Que el motivo único de que consta el recurso de casación interpuesto, invocado al amparo del ordinal décimo del artículo seiscientos treinta de la Ley de procedimiento civil, administrativo, laboral y económico, en el que se acusan como infringidos los artículos seis, apartado primero y doscientos veintitrés, apartado primero, ambos de la ley rituaria; veinticuatro del decreto ley número ciento veinticinco; ciento ocho, apartados b) y c) de la Ley general de la vivienda, según fueran modificados por el artículo primero del decreto ley número doscientos treinta y tres, debe desestimarse, porque el recurrente realiza una inadecuada abstracción de la acción encaminada al cobro de la indemnización que, como participación hereditaria, aduce que le debe corresponder, soslayando que en todo caso dicha acción tiene como génesis la transmisión mortis causa del patrimonio rústico y demás bienes agropecuarios que pertenecieran a su titular fallecido, de quien los contendientes resultan sucesores abintestato; así como que la vivienda adjudicada al ahora no recurrente y que genera la aludida participación califica como bien agropecuario de conformidad con lo previsto en el artículo dos, apartado b), del decreto ley número ciento veinticinco, contentivo del Régimen de posesión, propiedad y herencia de la tierra y bienes agropecuarios, de treinta de enero de mil novecientos noventa y uno, dictado por el Consejo de Estado, por lo que no se encuentra incluida entre los demás bienes no agropecuarios a que se refiere el artículo veinticuatro de la citada norma, que son transmisibles a los herederos del titular de tierra fallecido mediante la legislación sucesoria común, dada la expresa inclusión que entre los bienes de carácter agropecuario realiza el mencionado artículo dos, apartado b), del mencionado cuerpo legal, cuya sección tercera otorga exclusiva facultad al Ministerio de la Agricultura para conocer de la transmisión mortis causa de la tierra y bienes agropecuarios con motivo del deceso de su titular y de todas sus incidencias, incluida la debatida reclamación referida al cobro de determinada participación sucesoria y, en consecuencia, no incurrió la sala de instancia en el defecto de jurisdicción que denuncia el recurrente.
+
+CONSIDERANDO: Que si bien la resolución número once, dictada el once de enero de dos mil trece por el delegado provincial del Ministerio de la Agricultura en Artemisa, dispuso la adjudicación de la tierra y demás bienes agropecuarios del causante, contiene en su cuarto por cuanto alusión al artículo ciento ocho de la Ley general de la vivienda, según fuera modificado por el decreto ley número doscientos treinta y tres, que establece el derecho del heredero no adjudicatario de vivienda ubicada en finca rústica, propiedad de pequeño agricultor fallecido, para percibir como indemnización su participación hereditaria en el precio legal del referido bien inmueble, pagadera por los herederos adjudicatarios con derecho a heredar la tierra, es lo cierto que en su parte dispositiva no efectuó pronunciamiento alguno en tal sentido a favor de quien ahora acciona, lo que resulta clara consecuencia de la postura adoptada por ambos litigantes al comparecer ante la autoridad administrativa, en la que ambos convinieron en que la vivienda le fuera adjudicada al ahora no recurrente, según refiere el séptimo por cuanto de la aludida resolución número once, sin que entonces reclamara el demandante indemnización alguna, lo que interpretó la administración como inequívoca cesión de derechos, apreciándose que dicho acto administrativo no fue interpelado en el término de ley, por lo que causó estado y no le es permisible al recurrente reproducir tal cuestión indemnizatoria ante jurisdicción distinta e inadecuada cual resulta la civil escogida.
+
+CONSIDERANDO: Que por los fundamentos expuestos, se concluye que el recurso de casación interpuesto debe desestimarse y confirmarse la sentencia objeto de impugnación.
+
+EL TRIBUNAL ACUERDA EL SIGUIENTE FALLO: Declarar sin lugar el recurso de casación. Con costas. Asimismo, por su incomparecencia injustificada a la vista oral que interesara, se le impone al licenciado RCD una corrección disciplinaria consistente en multa de cincuenta pesos.
+
+Ponente: Orlando González García Jueces: Carlos M. Díaz Tenreiro, Marta Acosta Ricart, Orestes Cárdenas Oviedo y Rosa Salas Polledo
