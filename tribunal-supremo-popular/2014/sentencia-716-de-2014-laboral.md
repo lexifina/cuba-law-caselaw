@@ -1,0 +1,36 @@
+---
+court: "Tribunal Supremo Popular"
+date: 2014-07-28
+number: "Sentencia No. 716"
+url: "https://web.archive.org/web/20260508123332/http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2014.pdf"
+source: "Boletín del Tribunal Supremo Popular 2014 (copia del Internet Archive de http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2014.pdf)"
+original_url: "http://www.tsp.gob.cu/sites/default/files/documentos/boletin-2014.pdf"
+sala: "Sala de lo Laboral"
+materia: "Materia Laboral"
+topic: "Idoneidad demostrada"
+ponente: "Vivian Aguilar Pascaud"
+---
+
+# Sentencia No. 716, de 28 de julio de 2014, Sala de lo Laboral
+
+**Idoneidad demostrada**
+
+La apreciación y valoración de los requisitos de discreción y confiabilidad, como componentes de la idoneidad demostrada de los trabajadores designados, competen a la autoridad que realiza su nombramiento, más allá del procedimiento que, con ese fin, establece el ordenamiento jurídico para la mayoría de los trabajadores en el país.
+
+VISTO: Por la Sala de lo Laboral del Tribunal Supremo Popular, el expediente número quinientos treinta y seis de dos mil catorce, formado para conocer del procedimiento de revisión promovido por LDM, en su carácter de trabajadora del hotel Meliá “Las Antillas”, de ocupación Camarera de habitaciones-jefa de brigada, de las demás generales que constan en los autos del proceso antecedente, contra la sentencia firme número sesenta y cuatro, de fecha treinta y uno de octubre de dos mil trece, dictada por el Tribunal Municipal Popular de Cárdenas, en el expediente número sesenta y ocho del año dos mil trece, resolutoria de la demanda presentada por la trabajadora, contra la resolución número uno de dos mil trece, dictada por el Órgano de Justicia Laboral de Base de la entidad, en el proceso laboral radicado con el número uno del año dos mil trece; solicitud que tiene por objeto la revocación de la referida sentencia y que, en su lugar, se dicte otra, mediante la cual se le re­ conozca el derecho que le asiste a permanecer en la plaza de Camarera de habitaciones-jefa de brigada.
+
+RESULTANDO: Que, en la sentencia combatida, se dictó el siguiente fallo: “Que debemos declarar y declaramos sin lugar la demanda establecida por LDM, contra la resolución número uno de dos mil trece, dictada por el Órgano de Justicia Laboral de Base de la entidad y, en consecuencia, se ratifica la pérdida de la idoneidad demostrada para ocupar la plaza de Camarera de habitaciones-jefa de brigada. Sin imposición de costas procesales”.
+
+RESULTANDO: Que la promovente formuló solicitud de revisión razonada en la forma que mejor convino al derecho que, según sostiene, le asiste y prote­ ge, la que se concreta en que la declaración de pérdida de su idoneidad de­ mostrada, como Camarera de habitaciones-jefa de brigada, la administración la ha sustentado en un hecho constitutivo de una violación de la disciplina laboral, el que no le fue probado, ante lo cual se optó por uti­liz­ ar dicho proce­ der que, por otro lado, los hechos que se dice que cometía la extra­bajadora del centro nombrada L obedecen a chismes, toda vez que su manera de proceder en su desempeño laboral era del conocimiento de trabajadores y directivos del hotel.
+
+RESULTANDO: Que, analizadas las razones invocadas por la impugnante, para justificar la solicitud de revisión presentada, y examinadas las actua­ ciones que obran en el expediente del Órgano de Justicia Laboral de Base y en el radicado por el tribunal municipal popular actuante, antecedentes del presente expediente, la sala acordó traer los autos a la vista, para resolver en cuanto al procedimiento interesado.
+
+LA SALA DE LO LABORAL DEL TRIBUNAL SUPREMO POPULAR RESOLVIÓ:
+
+CONSIDERANDO: Que la inconformidad de la trabajadora con la decisión ad­ ministrativa de declarar la pérdida de su idoneidad para continuar desempe­ ñándose como Camarera de habitaciones-jefe de brigada, ha de ser atendida y resuelta en los estrictos términos y argumentos esgrimidos por los órganos que intervinieron precedentemente en su conocimiento, particularmente, por el órgano judicial actuante y es que, tratándose de una plaza ocupada por la trabajadora, en virtud de un acto de designación administrativa, al amparo de la resolución número dieciocho de dos mil doce, dictada por la ministra de Trabajo y Seguridad Social, es claro que, entre los requisitos determinantes de su idoneidad, para tal desempeño, figura el de la confiabilidad, cuyos com­ ponentes no han sido establecidos taxativamente por el legislador, pero cons­ tituye sinónimo de seguridad y confianza en el trabajador, con prevalencia de aspectos objetivos relacionados con su desempeño laboral, que no excluyen la apreciación que al respecto tenga la máxima dirección de la entidad, a par­ tir de las características y responsabilidades que entrañan esas actividades laborales, las que presuponen una relación trabajador-empleador, con carác­ ter especial, de ahí que su valoración y determinación hayan sido confiadas por el legislador a dicha autoridad administrativa, más allá del procedimiento común establecido para la admisión y permanencia en el empleo del resto de los trabajadores en el país.
+
+CONSIDERANDO: Que, sentado lo que antecede, consta debidamente acre­ ditado, en los antecedentes de la solicitud de revisión objeto de análisis, que la declaración de pérdida de la idoneidad demostrada exigida a la trabajadora, en modo alguno descansa, de manera absoluta, en el hecho de sustracción, por el que se inició en su contra un proceso disciplinario –el que, dicho sea de paso, quedó trunco, ante la ausencia de elementos demostrativos de su responsabili­ dad–, sin embargo, en ocasión de la investigación realizada, en virtud de dicho proceso, por parte de una comisión creada a ese efecto, afloraron criterios y elementos negativos con relación a su desempeño como jefa de brigada, a par­ tir del testimonio de varios trabajadores del centro, algunos de los cuales eran subordinados de la trabajadora; elementos que, valorados de conjunto con el incidente antes referido, llevaron a la dirección del hotel a considerar que la trabajadora ha dejado de ser confiable para el desempeño de tales funciones, sin que se hayan aportado y acreditado argumentos y pruebas con entidad suficiente para el cuestionamiento de tal decisión, máxime cuando consta que, como parte del tratamiento laboral derivado de esta, la recurrente fue reubicada en otra plaza dentro de la propia entidad; tales razones devienen suf­icientes para no apreciar, en la sentencia impugnada, alguno de los requi­ sitos exigidos pa­ra el éxito de su revisión, en el artículo setecientos treinta y cuatro de la ley de procedi­miento civil, administrativo, laboral y económico, lo que conlleva a resolver como se dirá.
+
+LA SALA ACUERDA EL SIGUIENTE FALLO: Declarar no haber lugar a la solicitud de procedimiento de revisión presentada por la trabajadora LDM, contra la sentencia número sesenta y cuatro del año dos mil trece, dictada por el Tribunal Municipal Popular de Cár­de­nas, en el expediente número sesenta y ocho del año dos mil trece, la que se confirma; con la advertencia a las partes de que, contra lo resuelto, no procede recurso alguno. Sin imposición de costas.
+
+Ponente: Vivian Aguilar Pascaud Jueces: Aymee Fernández Toledo y Pablo M. Palacios Ramírez
