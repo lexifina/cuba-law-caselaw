@@ -1,0 +1,37 @@
+---
+court: "Tribunal Supremo Popular"
+date: 2016-05-31
+number: "Sentencia No. 103"
+url: "https://web.archive.org/web/20260508160825/http://www.tsp.gob.cu/sites/default/files/documentos/2016boletin_0.pdf"
+source: "Boletín del Tribunal Supremo Popular 2016 (copia del Internet Archive de http://www.tsp.gob.cu/sites/default/files/documentos/2016boletin_0.pdf)"
+original_url: "http://www.tsp.gob.cu/sites/default/files/documentos/2016boletin_0.pdf"
+sala: "Sala de lo Económico"
+materia: "Materia Económica"
+topic: "Seguro sobre bienes agrícolas"
+---
+
+# Sentencia No. 103, de 31 de mayo de 2016, Sala de lo Económico
+
+**Seguro sobre bienes agrícolas**
+
+A solo días de firmado el contrato de seguro de bienes agrícolas en la modalidad de rendimiento, la asegurada reclamó por el riesgo de sequía, suceso que, por su naturaleza, no aconteció dentro del período de vigencia de la póliza, ni tampoco podía en ese momento verificarse el resultado de la modalidad asegurada, consistente en el rendimiento de la cosecha, presupuesto indispensable para cumplir la prestación reclamada.
+
+VISTO: Por la Sala de lo Económico del Tribunal Supremo Popular, el expediente número ciento dieciocho, de dos mil dieciséis, formado para conocer del recurso de casación interpuesto por la Cooperativa de Créditos y Servicios Nguyen Van Troi, con domicilio legal en x, Santiago de Cuba, provincia de igual nombre, representada por el letrado JMS, contra la sentencia número noventa, de treinta y uno de marzo de dos mil dieciséis, dictada por la Sala de lo Económico del Tribunal Provincial Popular de Santiago de Cuba, en el ex­pediente número novecientos treinta, de dos mil quince, correspondiente al proceso ordinario promovido por la ahora recurrente, contra la Empresa de Seguros Nacionales, Unidad Empresarial de Base de Santiago de Cuba, con domicilio legal en x, del municipio y provincia antes mencionados, representada por el letrado AAM, que tuvo por objeto el cumplimiento de la obligación de pago derivada del contrato de seguro de bienes agrícolas.
+
+RESULTANDO: Que la parte dispositiva de la resolución judicial recurrida dice: EL TRIBUNAL ACUERDA EL SIGUIENTE FALLO: Declarar sin lugar la demanda establecida por la Cooperativa de Créditos y Servicios Nguyen Van Troi, contra la Empresa de Seguros Nacionales, Unidad Empresarial de Base de Santiago de Cuba, sin imposición de costas procesales.
+
+RESULTANDO: Que, contra la expresada sentencia, la parte recurrente estableció recurso de casación dentro del término legal, elevándose las actuaciones a esta sala, previo emplazamiento de las partes, para que se personaran a sostener u oponerse al recurso, lo cual fue verificado por ambas.
+
+RESULTANDO: Que el recurso interpuesto consta de dos motivos; el primero, al amparo del ordinal uno del artículo seiscientos treinta de la Ley de procedimiento civil, administrativo, laboral y económico, que acusa infringidos los artículos veintisiete y del cuarenta y seis al cincuenta y ocho, todos del decreto ley doscientos sesenta y tres, “Del contrato de seguro”, en relación con el Manual técnico de seguros, bienes agrícolas y pecuarios, el capítulo ocho sobre las obligaciones de la aseguradora, en el concepto de que: La sala obró con violación del principio de legalidad, al basar su decisión en una norma de Derecho no aplicable al caso; la entidad aseguradora no contestó al aviso previo realizado por el presidente de la cooperativa y no mostró su interés en pagar el daño causado; en cada póliza, la aseguradora suscribe el contrato por un año, que es válido para un ciclo productivo, en el caso, para la campaña dos mil quince dos mil dieciséis, y el tribunal apreció que fue indemnizada en la campaña dos mil catorce dos mil quince, razón por la cual se demuestra que dicha obligación no está en correspondencia con la pretensión porque no se ha reclamado pago por cobertura anterior a marzo de dos mil quince, solo la indemnización correspondiente a la cosecha de dos mil quince.
+
+RESULTANDO: Que el segundo motivo de que consta el recurso, con amparo en el ordinal noveno del artículo seiscientos treinta de la Ley de procedimiento civil, administrativo, laboral y económico, señala infringido el artículo setecientos setenta y ocho de la ley de trámites, en el concepto de que: La sala realiza una interpretación errónea del acápite dos punto dos del Manual técnico, debido a que limita sus efectos, por restringir el proceso de seguimiento de la póliza de seguro, al reflejar que la reclamante efectuó la liquidación de la cosecha sin avisar a la aseguradora, como está obligada, a fin de que esta pudiera verificar la realidad de los rendimientos declarados, cuando, por la existencia de indicios de siniestro provocado por la intensa sequía que estaba afectando el fruto, presentó la reclamación a la aseguradora y se personó en las áreas de producción el inspector de Intermar para realizar la tasación del daño; se entregó certificación por intensa sequía durante el período de fructificación, en septiembre de dos mil quince, se entregó la liquidación de la cosecha a la aseguradora y, en varias ocasiones, interesó el pago de la indemnización, por lo que la aseguradora estaba avisada de las consecuencias ocasionadas por la sequía y ella cumplió con el procedimiento establecido; que para que surta efecto la póliza, se debe realizar la reclamación antes del inicio de la cosecha, acción que cumplió después de la floración del mango.
+
+RESULTANDO: Que, admitido el recurso y no solicitada la celebración de vista, se declaró el proceso concluso para dictar sentencia.
+
+LA SALA DE LO ECONÓMICO DEL TRIBUNAL SUPREMO POPULAR RESOLVIÓ:
+
+CONSIDERANDO: Que los dos motivos del recurso, aunque con amparos diferentes, deben resolverse íntegramente, pues, al analizar los aspectos controvertidos en el proceso tramitado en la instancia, se aprecia que no pueden prosperar, pues se constata que la cooperativa recurrente aseguró de forma colectiva la producción de mango para la campaña dos mil quince dos mil dieciséis, mediante la póliza de seguro de bienes agrícolas, en la modalidad de rendimiento, con un período de vigencia desde el diecisiete de marzo de dos mil quince hasta el diecisiete de marzo de dos mil dieciséis, sin embargo, quedó probado que, a solo diez días de firmado el contrato de seguro, exactamente el veintisiete de marzo de dos mil quince, la asegurada reclamó por el riesgo sequía, suceso que, por su naturaleza, no aconteció dentro del período de vigencia de la póliza, ni tampoco podía en ese momento verificarse el resultado de la modalidad asegurada, consistente en el rendimiento de la cosecha, presupuesto indispensable para cumplir la prestación reclamada, a lo que se agrega que la aseguradora había indemnizado la cosecha del período anterior por sequía y, además, por la presencia de plagas y enfermedades, con la firma de los correspondientes “relevos de responsabilidad” que abarcan la vigencia del contrato precedente, por lo que, de acuerdo con lo regulado en el artículo cuarenta y nueve del decreto ley doscientos sesenta y tres, de dos mil ocho, “Del contrato de seguro”, como norma especial reguladora de las relaciones establecidas al amparo de este tipo de contrato, procede el rechazo de la pretensión deducida oportunamente.
+
+EL TRIBUNAL ACUERDA EL SIGUIENTE FALLO: Declarar sin lugar el recurso establecido. Con imposición de costas procesales.
+
+Jueces: Orlando González García, Kenia M. Valdés Rosabal, Lucrecia Duarte Duarte y Sonia Villalonga Pérez
