@@ -1,0 +1,44 @@
+---
+court: "Tribunal Supremo Popular"
+date: 2016-06-30
+number: "Sentencia No. 510"
+url: "https://web.archive.org/web/20260508160825/http://www.tsp.gob.cu/sites/default/files/documentos/2016boletin_0.pdf"
+source: "Boletín del Tribunal Supremo Popular 2016 (copia del Internet Archive de http://www.tsp.gob.cu/sites/default/files/documentos/2016boletin_0.pdf)"
+original_url: "http://www.tsp.gob.cu/sites/default/files/documentos/2016boletin_0.pdf"
+sala: "Sala de lo Civil y de lo Administrativo"
+materia: "Materia Civil"
+topic: "Ausencia de testigo idóneo"
+ponente: "Isabel I. Arredondo Suárez"
+---
+
+# Sentencia No. 510, de 30 de junio de 2016, Sala de lo Civil y de lo Administrativo
+
+**Ausencia de testigo idóneo**
+
+Se configura la falta apuntada, sin la presencia de un testigo idóneo designado libremente por la compareciente para que la asistiera en la referida autorización.
+
+VISTO: Por la Sala de lo Civil y de lo Administrativo del Tribunal Supremo Popular, el recurso de casación en materia civil, interpuesto por BDH, mecánico y vecino de x, Bayamo, Granma, representado por la letrada MMCF, contra la sentencia número ciento veinte, de treinta de noviembre de dos mil quince, dictada por la Sala de lo Civil, de lo Administrativo y de lo Laboral del Tribunal Provincial Popular de Granma, en el proceso civil ordinario número sesenta y nueve, de dos mil quince, sobre nulidad de testamento notarial, promovido por el ahora recurrente, contra MPG, ama de casa y vecina de x, y contra EAR y OASA, notarias con sede en Bayamo, en solicitud de que se declare nulo el acto de última voluntad, contenido en el testamento número ciento ocho, otorgado el dos de febrero de dos mil uno, por MHB.
+
+RESULTANDO: Que la parte dispositiva de la sentencia recurrida dice: EL TRIBUNAL ACUERDA EL SIGUIENTE FALLO: Declarar sin lugar la demanda establecida por BDHA. Sin imposición de costas procesales.
+
+RESULTANDO: Que, contra la expresada sentencia, la parte recurrente estableció recurso de casación, dentro del término legal, que fue elevado a esta sala y admitido, por lo que se hace constar que la parte recurrente se personó en tiempo y forma y, también, la parte no recurrente, MPG, representada por la letrada ASA, no así EAR ni OASA.
+
+RESULTANDO: Que el recurso consta de tres motivos, de los cuales, dada la forma en que se resuelve, solo se relaciona el primero, invocado al amparo del ordinal noveno del artículo seiscientos treinta de la Ley de procedimiento civil, administrativo, laboral y económico, en el que se acusa infringido el artículo doscientos noventa y cuatro, en relación con el doscientos ochenta y uno, apartado cuatro, en el concepto sucinto de que se ha apreciado con error la prueba documental pública, consistente en la copia del testamento notarial impugnado, que otorgara MHBB, a favor de MPG, donde se hacen constar los datos y número de testigos instrumentales, resultando ser solo dos de ellos los que comparecieron a dicho acto, prueba que interesara para demostrar que no compareció otro para firmar el testamento a elección de la testadora, con el objetivo de asistirla por ser ciega, independiente a los testigos requeridos por ley para ello, sin embargo, la sentencia narra que no existe informalidad porque uno de los testigos instrumentales firmó a ruego de la testadora, ante la imposibilidad de hacerlo ella, situación que se prevé para el caso en que le falten los dedos pulgares al compareciente, que no es el caso bajo examen, siendo el artículo treinta y ocho el que se ajusta al asunto y exige ese testigo idóneo independiente, documento que, de conjunto con las testificales practicadas a su instancia, corrobora que la testadora estaba ciega al momento del otorgamiento, incluso, admitido así en la comparecencia por la beneficiada del testamento, según acta registrada en la página veintiocho de las actuaciones, y prueba que se omitió la exigencia legal de que ha de comparecer un testigo idóneo para firmar a elección de la testadora, independiente a los dos requeridos para la autorización del testamento; por lo que estima que la sentencia dictada no se ajusta a Derecho y debe revocarse.
+
+RESULTANDO: Que, solicitada vista, se señaló fecha para su celebración y se efectuó en la forma que aparece en el acta levantada al efecto.
+
+LA SALA DE LO CIVIL Y DE LO ADMINISTRATIVO DEL TRIBUNAL SUPREMO PO­PULAR RESOLVIÓ:
+
+CONSIDERANDO: Que el motivo primero del recurso, con sustento en el apartado nueve del artículo seiscientos treinta de la Ley de procedimiento civil, administrativo, laboral y económico, debe prosperar porque resulta inconsecuente que la sala de instancia se desentienda de lo testimoniado por los testigos examinados a ruego de quien ahora recurre, los que adveraron, a presencia judicial, el contenido de los documentos privados aportados por este, por demás no impugnados y, en especial, de los términos de lo alegado por la otrora demandada, durante la celebración del acto de comparecencia convocado, y es que entre los efectos positivos derivados de tal espacio de intercambio entre el tribunal y las partes, que propicia la instrucción número doscientos diecisiete, de diecisiete de julio de dos mil doce, del Consejo de Gobierno del Tribunal Supremo Popular, figura, conforme prevé el apartado decimosexto de la Metodología para la com­par­ec­ encia, que se convoca a tenor del artículo cuarenta y dos de la ley instrumental, en el que las cuestiones admitidas por las partes en este acto quedarán exentas de probanza, previsión a la que no se ajustó el órgano juzgador, que venía obligado a integrar, como parte del razonamiento lógico-jurídico en que sustentaba su decisión, la información en cuestión, en particular el reconocimiento liso y llano de que la testadora era ciega al momento de otorgar los actos de última voluntad que se impugnan, de lo que sigue entender que se configura la falta apuntada, perfeccionado como consta en el aludido documento notarial, sin la presencia de un testigo idóneo designado libremente por la compareciente para que la asistiera en la referida autorización y firmara, necesariamente, distinto a los que concurrieron como instrumentales y, siendo así, hay que concluir que el fallo se sostiene en errónea apreciación de pruebas por parte de los juzgadores, lo que pone de manifiesto, inequívocamente, la infracción denunciada, y determina que se estime el motivo examinado y, sin entrar a resolver los otros propuestos, se acoge el recurso y se casa la sentencia interpelada.
+
+EL TRIBUNAL ACUERDA EL SIGUIENTE FALLO: Declarar con lugar el recurso de casación y, en consecuencia, se anula la sentencia interpelada. Sin costas.
+
+SEGUNDA SENTENCIA VISTO: Por la Sala de lo Civil y de lo Administrativo del Tribunal Supremo Popular, el pro­ceso civil ordinario número sesenta y nueve, de dos mil quince, sobre nulidad de testamento notarial, establecido ante la Sala de lo Civil, de lo Administrativo y de lo Laboral del Tribunal Provincial Popular de Granma, por BDH, cuyas generales constan expuestas, representado por la letrada AVC, contra MPG, de las generales consignadas, representada por el letrado JMZA, y contra EAR y OASA, notarias con sede en la Unidad Notarial de Bayamo, en rebeldía; proceso que pende de dictarse sentencia por haber sido anulada, por la precedente de casación, la que dictó la mencionada sala.
+
+DANDO por reproducidos los resultando de la sentencia de casación.
+
+CONSIDERANDO: Que, por los propios fundamentos expuestos en el considerando de la sentencia de casación que, en lo pertinente, también se da por reproducido, y valoradas las pruebas practicadas en el proceso, de conformidad con la eficacia que les conceden las normas que las rigen, por separado y de conjunto, con arreglo a los principios de la ciencia y la razón, se encuentra acreditado que la testadora era ciega al momento de otorgar los actos de última voluntad, circunstancia que determinaba, para la adecuada documentación de acto, por naturaleza formal y solemne, que se exigiera la presencia de testigo adicional, distinto a los dos que acudieron como instrumentales, por lo que, con aplicación de lo previsto en el artículo treinta y ocho de la resolución número setenta, de mil novecientos noventa y dos, que reglamenta la Ley de las notarías estatales, procede resolver como se dirá.
+
+EL TRIBUNAL ACUERDA EL SIGUIENTE FALLO: Declarar con lugar la demanda establecida por BDHA; en consecuencia, se declara la nulidad del acto de última voluntad, contenido en el testamento notarial número ciento ocho, otorgado el dos de febrero de dos mil uno, por MHBB, ante la fedataria EAR. Líbrense los testimonios correspondientes a los efectos de la ejecutoria de la presente. Sin imposición de costas.
+
+Ponente: Isabel I. Arredondo Suárez Jueces: Carlos M. Díaz Tenreiro y Milagros Begué Martínez
