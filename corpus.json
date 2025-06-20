@@ -1,0 +1,11 @@
+{
+  "path": "cuba/national/caselaw",
+  "name": "Cuba: case law",
+  "language": "es",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "cu/national/caselaw",
+  "coverage": "1,089 sentencias of the Tribunal Supremo Popular and 102 Consejo de Gobierno dictámenes and instrucciones, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
